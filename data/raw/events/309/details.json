@@ -6,7 +6,7 @@
   "program_abbreviation": "fll_challenge",
   "description": "",
   "capacity": 18,
-  "total_registered": 17,
+  "total_registered": 18,
   "level": {
     "id": 166,
     "name": "NorCal FLL Founders Edition 2026 Event Level",
@@ -19,12 +19,12 @@
     "standard_model": true,
     "season": 109
   },
-  "event_status": "open",
-  "event_status_display": "Open",
-  "status_v2": "open",
+  "event_status": "closed",
+  "event_status_display": "Closed",
+  "status_v2": "closed",
   "event_day_phase": "check_in",
   "get_event_day_phase_display": "Check-in / Pre-start",
-  "registered": 17,
+  "registered": 18,
   "total_reserved": 0,
   "start_time": "2026-11-15T08:00:00-08:00",
   "end_time": "2026-11-15T18:00:00-08:00",
@@ -54,8 +54,8 @@
   "website_uri": "/en/event/309/",
   "volunteer_website": "https://mylumi.playingatlearning.org/en/event/309/#volunteer",
   "team_stats": {
-    "teams": 17,
-    "students": 77,
+    "teams": 18,
+    "students": 79,
     "cities": [
       "hillsborough",
       "menlo park",
@@ -64,6 +64,7 @@
       "fremont",
       "saratoga",
       "milpitas",
+      "santa clara",
       "san carlos",
       "cupertino",
       "san ramon",
@@ -71,7 +72,7 @@
       "sunnyvale",
       "palo alto"
     ],
-    "rookies": 7
+    "rookies": 8
   },
   "event_day_visible": false,
   "season_public": {

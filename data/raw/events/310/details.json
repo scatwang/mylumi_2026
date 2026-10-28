@@ -61,12 +61,12 @@
   "volunteer_website": "https://mylumi.playingatlearning.org/en/event/310/#volunteer",
   "team_stats": {
     "teams": 18,
-    "students": 91,
+    "students": 88,
     "cities": [
       "santa clara",
+      "san jose",
       "cupertino",
       "palo alto",
-      "san jose",
       "san ramon",
       "fremont",
       "saratoga",
@@ -76,7 +76,7 @@
       "el dorado hills",
       "sunnyvale"
     ],
-    "rookies": 7
+    "rookies": 6
   },
   "event_day_visible": false,
   "season_public": {

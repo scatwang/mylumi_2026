@@ -6,14 +6,14 @@
 
 ## 📊 数据总览
 
-已成功爬取并解析 **141 场比赛**，覆盖 2023 ~ 2026 四个赛季（包括 Challenge 与 Explore 两大组别）：
+已成功爬取并解析 **144 场比赛**，覆盖 2023 ~ 2026 四个赛季（包括 Challenge、Explore 与 Future 组别）：
 
 | 数据表 | 记录数 | 说明 |
 | :--- | :--- | :--- |
-| **`events`** | **141** | 过去及现在的所有赛事（ID、名称、赛季、状态、时间、地点、容量等） |
+| **`events`** | **144** | 过去及现在的所有赛事（ID、名称、赛季、状态、时间、地点、容量等） |
 | **`scores`** | **1,185** | 各赛事机器得分（排名、单轮得分 Round 1~4、最高分 Highest、裁判评价等） |
 | **`awards`** | **542** | 获奖信息（冠军奖、核心奖项、组别、获奖队伍/个人、机构、城市） |
-| **`event_teams`** | **1,825** | 各赛事参赛队伍名单、队伍编号、名称、晋级情况（Advancement） |
+| **`event_teams`** | **2,043** | 各赛事参赛队伍名单、队伍编号、名称、晋级情况（Advancement） |
 | **`schedules`** | **6,261** | 比赛及裁判面试日程（时间、场地/房间、时长、练习赛标识等） |
 | **`seasons`** | **6** | 赛季元数据（年度、赛季名称、赛事总数、Logo路径等） |
 
@@ -24,7 +24,8 @@
 - **`2024 - SUBMERGED (Explore)`**: 17 场
 - **`2025 - UNEARTHED (Challenge)`**: 31 场
 - **`2025 - UNEARTHED (Explore)`**: 9 场
-- **`2026 - BIOGLOW (Challenge)`** (当前赛季): 14 场
+- **`2026 - BIOGLOW (Challenge)`** (当前赛季): 15 场
+- **`2026 - BIOGLOW (Future Edition)`**: 2 场
 
 ---
 
@@ -139,7 +140,7 @@ python3 analyze_historical_leaderboard.py
 ```
 
 - **数据产出**:
-  - `data/historical_leaderboard.json` (1,337 支历史战队全量档案与战力指标)
+  - `data/historical_leaderboard.json` (1,364 支历史战队全量档案与战力指标)
   - `web/leaderboard_data.js` (前端毫秒级交互数据集)
   - `HISTORICAL_LEADERBOARD_REPORT.md` (详实的可视化数据分析报告)
 - **Web 可视化面板**:

@@ -1,4 +1,101 @@
 {
-  "count": 0,
-  "results": []
+  "count": 8,
+  "results": [
+    {
+      "id": 2378,
+      "team": {
+        "id": 2675,
+        "number": 17494,
+        "name": "BioBots",
+        "city": "Santa Clara",
+        "org_name": "Cabrillo Middle School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2285,
+      "team": {
+        "id": 2702,
+        "number": 48793,
+        "name": "Mountain House",
+        "city": "Mountain House",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2339,
+      "team": {
+        "id": 2737,
+        "number": 61139,
+        "name": "Lightning Squad",
+        "city": "Folsom",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2414,
+      "team": {
+        "id": 2781,
+        "number": 68040,
+        "name": "MH Quantum",
+        "city": "Mountain House",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2482,
+      "team": {
+        "id": 2799,
+        "number": 71252,
+        "name": "CrossWired",
+        "city": "Modesto",
+        "org_name": "Big Valley Christian"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2477,
+      "team": {
+        "id": 2819,
+        "number": 71435,
+        "name": "Servo Dei",
+        "city": "Ceres",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2328,
+      "team": {
+        "id": 2829,
+        "number": 71772,
+        "name": "Quantum (A to Z) Square",
+        "city": "Dublin",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2458,
+      "team": {
+        "id": 2839,
+        "number": 72684,
+        "name": "ThunderBots",
+        "city": "Mountain House",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    }
+  ]
 }

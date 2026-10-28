@@ -1,105 +1,105 @@
 {
-  "total_teams": 530,
-  "total_unique_cities": 72,
-  "total_unique_orgs": 108,
+  "total_teams": 549,
+  "total_unique_cities": 76,
+  "total_unique_orgs": 119,
   "program_stats": [
     {
       "program": "FIRST LEGO League: Challenge",
-      "count": 354,
-      "pct": 66.79
+      "count": 367,
+      "pct": 66.85
     },
     {
       "program": "FIRST LEGO League: Explore",
-      "count": 120,
-      "pct": 22.64
+      "count": 122,
+      "pct": 22.22
     },
     {
       "program": "FIRST LEGO League: Future Edition 3-5",
-      "count": 28,
+      "count": 29,
       "pct": 5.28
     },
     {
       "program": "FIRST LEGO League: Future Edition 6-8",
-      "count": 25,
-      "pct": 4.72
+      "count": 27,
+      "pct": 4.92
     },
     {
       "program": "FIRST LEGO League: Future Edition K-2",
-      "count": 3,
-      "pct": 0.57
+      "count": 4,
+      "pct": 0.73
     }
   ],
   "status_stats": [
     {
       "status": "good",
-      "count": 203,
-      "pct": 38.3
+      "count": 247,
+      "pct": 44.99
     },
     {
       "status": "waiting_invites",
       "count": 175,
-      "pct": 33.02
+      "pct": 31.88
     },
     {
       "status": "pending_fingerprinting",
-      "count": 84,
-      "pct": 15.85
+      "count": 67,
+      "pct": 12.2
     },
     {
       "status": "waiting_members",
-      "count": 30,
-      "pct": 5.66
+      "count": 21,
+      "pct": 3.83
     },
     {
       "status": "pending_national_screening",
-      "count": 21,
-      "pct": 3.96
+      "count": 17,
+      "pct": 3.1
     },
     {
       "status": "waiting_jotform",
-      "count": 11,
-      "pct": 2.08
+      "count": 16,
+      "pct": 2.91
     },
     {
       "status": "roster_overload",
       "count": 6,
-      "pct": 1.13
+      "pct": 1.09
     }
   ],
   "compliance_stats": {
     "screening": {
-      "good_count": 333,
-      "good_pct": 62.83,
-      "fail_count": 197,
-      "fail_pct": 37.17,
+      "good_count": 372,
+      "good_pct": 67.76,
+      "fail_count": 177,
+      "fail_pct": 32.24,
       "other_count": 0
     },
     "fingerprinting": {
-      "good_count": 286,
-      "good_pct": 53.96,
-      "fail_count": 244,
-      "fail_pct": 46.04,
+      "good_count": 319,
+      "good_pct": 58.11,
+      "fail_count": 230,
+      "fail_pct": 41.89,
       "other_count": 0
     },
     "coaches": {
-      "good_count": 423,
-      "good_pct": 79.81,
-      "fail_count": 107,
-      "fail_pct": 20.19,
+      "good_count": 452,
+      "good_pct": 82.33,
+      "fail_count": 97,
+      "fail_pct": 17.67,
       "other_count": 0
     },
     "roster_status": {
-      "good_count": 260,
-      "good_pct": 49.06,
-      "fail_count": 270,
-      "fail_pct": 50.94,
+      "good_count": 297,
+      "good_pct": 54.1,
+      "fail_count": 252,
+      "fail_pct": 45.9,
       "other_count": 0
     },
     "agreements": {
-      "good_count": 348,
-      "good_pct": 65.66,
-      "fail_count": 182,
-      "fail_pct": 34.34,
+      "good_count": 390,
+      "good_pct": 71.04,
+      "fail_count": 159,
+      "fail_pct": 28.96,
       "other_count": 0
     }
   },
@@ -107,519 +107,521 @@
     {
       "city": "Oakland",
       "count": 84,
-      "pct": 15.85
+      "pct": 15.3
     },
     {
       "city": "Piedmont",
       "count": 70,
-      "pct": 13.21
+      "pct": 12.75
     },
     {
       "city": "San Jose",
-      "count": 54,
-      "pct": 10.19
+      "count": 55,
+      "pct": 10.02
     },
     {
       "city": "Fremont",
-      "count": 44,
-      "pct": 8.3
+      "count": 50,
+      "pct": 9.11
     },
     {
       "city": "Santa Clara",
       "count": 27,
-      "pct": 5.09
+      "pct": 4.92
     },
     {
       "city": "San Francisco",
       "count": 23,
-      "pct": 4.34
+      "pct": 4.19
     },
     {
       "city": "Mountain View",
       "count": 22,
-      "pct": 4.15
+      "pct": 4.01
     },
     {
       "city": "Dublin",
       "count": 17,
-      "pct": 3.21
+      "pct": 3.1
     },
     {
       "city": "Sunnyvale",
       "count": 16,
-      "pct": 3.02
+      "pct": 2.91
     },
     {
       "city": "Saratoga",
       "count": 16,
-      "pct": 3.02
+      "pct": 2.91
     },
     {
       "city": "Cupertino",
-      "count": 14,
-      "pct": 2.64
+      "count": 15,
+      "pct": 2.73
     },
     {
       "city": "Folsom",
       "count": 11,
-      "pct": 2.08
+      "pct": 2.0
     },
     {
       "city": "Pleasanton",
-      "count": 10,
-      "pct": 1.89
+      "count": 11,
+      "pct": 2.0
     },
     {
       "city": "Los Altos",
       "count": 7,
-      "pct": 1.32
+      "pct": 1.28
     },
     {
       "city": "San Ramon",
       "count": 7,
-      "pct": 1.32
+      "pct": 1.28
     },
     {
       "city": "Mountain House",
       "count": 6,
-      "pct": 1.13
+      "pct": 1.09
+    },
+    {
+      "city": "Palo Alto",
+      "count": 6,
+      "pct": 1.09
     },
     {
       "city": "Sacramento",
       "count": 5,
-      "pct": 0.94
+      "pct": 0.91
     },
     {
       "city": "El Dorado Hills",
       "count": 5,
-      "pct": 0.94
+      "pct": 0.91
     },
     {
       "city": "Milpitas",
       "count": 5,
-      "pct": 0.94
-    },
-    {
-      "city": "Palo Alto",
-      "count": 5,
-      "pct": 0.94
+      "pct": 0.91
     }
   ],
   "region_summary": [
     {
       "region": "东湾 (East Bay)",
-      "count": 263,
-      "pct": 49.62
+      "count": 273,
+      "pct": 49.73
     },
     {
       "region": "南湾 / 硅谷 (South Bay)",
-      "count": 179,
-      "pct": 33.77
+      "count": 182,
+      "pct": 33.15
     },
     {
       "region": "半岛与旧金山 (Peninsula & SF)",
-      "count": 47,
-      "pct": 8.87
+      "count": 48,
+      "pct": 8.74
     },
     {
       "region": "首府圈与中谷 (Sacramento & Valley)",
-      "count": 39,
-      "pct": 7.36
+      "count": 40,
+      "pct": 7.29
+    },
+    {
+      "region": "其他 / 外围区域 (Other)",
+      "count": 5,
+      "pct": 0.91
     },
     {
       "region": "北湾 (North Bay)",
       "count": 1,
-      "pct": 0.19
-    },
-    {
-      "region": "其他 / 外围区域 (Other)",
-      "count": 1,
-      "pct": 0.19
+      "pct": 0.18
     }
   ],
   "challenge_region_summary": [
     {
       "region": "南湾 / 硅谷 (South Bay)",
-      "count": 144,
-      "pct": 40.68
+      "count": 146,
+      "pct": 39.78
     },
     {
       "region": "东湾 (East Bay)",
-      "count": 140,
-      "pct": 39.55
+      "count": 146,
+      "pct": 39.78
     },
     {
       "region": "半岛与旧金山 (Peninsula & SF)",
-      "count": 39,
-      "pct": 11.02
+      "count": 40,
+      "pct": 10.9
     },
     {
       "region": "首府圈与中谷 (Sacramento & Valley)",
-      "count": 30,
-      "pct": 8.47
+      "count": 31,
+      "pct": 8.45
+    },
+    {
+      "region": "其他 / 外围区域 (Other)",
+      "count": 3,
+      "pct": 0.82
     },
     {
       "region": "北湾 (North Bay)",
       "count": 1,
-      "pct": 0.28
+      "pct": 0.27
     }
   ],
   "top_orgs": [
     {
       "org_name": "Family/Community",
-      "count": 207,
-      "pct": 39.06
+      "count": 214,
+      "pct": 38.98
     },
     {
       "org_name": "Piedmont Makers",
       "count": 136,
-      "pct": 25.66
+      "pct": 24.77
     },
     {
       "org_name": "Cabrillo Middle School",
       "count": 12,
-      "pct": 2.26
+      "pct": 2.19
     },
     {
       "org_name": "Town School for Boys",
       "count": 8,
-      "pct": 1.51
+      "pct": 1.46
+    },
+    {
+      "org_name": "Home School",
+      "count": 8,
+      "pct": 1.46
     },
     {
       "org_name": "Argonaut Elementary",
       "count": 8,
-      "pct": 1.51
-    },
-    {
-      "org_name": "Home School",
-      "count": 7,
-      "pct": 1.32
+      "pct": 1.46
     },
     {
       "org_name": "Tom Matsumoto Elementary",
       "count": 7,
-      "pct": 1.32
+      "pct": 1.28
     },
     {
       "org_name": "San Francisco Day School",
       "count": 5,
-      "pct": 0.94
+      "pct": 0.91
     },
     {
       "org_name": "Foothill Elementary",
       "count": 5,
-      "pct": 0.94
+      "pct": 0.91
     },
     {
       "org_name": "Nueva School",
       "count": 4,
-      "pct": 0.75
+      "pct": 0.73
     },
     {
       "org_name": "Piedmont makers",
       "count": 4,
-      "pct": 0.75
+      "pct": 0.73
     },
     {
       "org_name": "Ohlone Elementary",
       "count": 3,
-      "pct": 0.57
+      "pct": 0.55
     },
     {
       "org_name": "Quarry Lane School",
       "count": 3,
-      "pct": 0.57
+      "pct": 0.55
     },
     {
       "org_name": "Don Callejon",
       "count": 3,
-      "pct": 0.57
+      "pct": 0.55
     },
     {
       "org_name": "Holy Family School",
       "count": 3,
-      "pct": 0.57
+      "pct": 0.55
     },
     {
       "org_name": "Crittenden Middle School",
       "count": 2,
-      "pct": 0.38
+      "pct": 0.36
     },
     {
       "org_name": "Sacramento Country Day School",
       "count": 2,
-      "pct": 0.38
+      "pct": 0.36
     },
     {
       "org_name": "St. Gabriel School",
       "count": 2,
-      "pct": 0.38
+      "pct": 0.36
     },
     {
       "org_name": "Code Ninjas",
       "count": 2,
-      "pct": 0.38
+      "pct": 0.36
     },
     {
       "org_name": "Mckinley Elementary",
       "count": 2,
-      "pct": 0.38
+      "pct": 0.36
     }
   ],
   "org_category_stats": [
     {
       "category": "Family/Community",
-      "count": 215,
-      "pct": 40.57
+      "count": 222,
+      "pct": 40.44
     },
     {
       "category": "Piedmont Makers",
       "count": 146,
-      "pct": 27.55
+      "pct": 26.59
     },
     {
       "category": "School / Academic Institution",
-      "count": 143,
-      "pct": 26.98
+      "count": 154,
+      "pct": 28.05
     },
     {
       "category": "Other / Private Org",
-      "count": 26,
-      "pct": 4.91
+      "count": 27,
+      "pct": 4.92
     }
   ],
   "coaches_stats": [
     {
       "coaches_count": 0,
-      "teams": 19,
-      "pct": 3.58
+      "teams": 11,
+      "pct": 2.0
     },
     {
       "coaches_count": 1,
-      "teams": 70,
-      "pct": 13.21
+      "teams": 68,
+      "pct": 12.39
     },
     {
       "coaches_count": 2,
-      "teams": 426,
-      "pct": 80.38
+      "teams": 455,
+      "pct": 82.88
     },
     {
       "coaches_count": 3,
       "teams": 15,
-      "pct": 2.83
+      "pct": 2.73
     }
   ],
   "number_stats": {
     "min": 445,
-    "max": 600743,
-    "median": 67947,
-    "mean": 93919.9
+    "max": 600807,
+    "median": 68910,
+    "mean": 95497.9
   },
   "number_buckets": [
     {
       "range_label": "< 10,000 (Veteran/Early Teams)",
       "count": 17,
-      "pct": 3.21
+      "pct": 3.1
     },
     {
       "range_label": "10,000 - 29,999 (Established Teams)",
       "count": 60,
-      "pct": 11.32
+      "pct": 10.93
     },
     {
       "range_label": "30,000 - 49,999 (Mid-Era Teams)",
-      "count": 100,
-      "pct": 18.87
+      "count": 102,
+      "pct": 18.58
     },
     {
       "range_label": "50,000 - 64,999 (Recent Teams 2021-2023)",
       "count": 48,
-      "pct": 9.06
+      "pct": 8.74
     },
     {
       "range_label": "65,000 - 74,999 (New Teams 2024-2025)",
-      "count": 140,
-      "pct": 26.42
+      "count": 144,
+      "pct": 26.23
     },
     {
       "range_label": ">= 75,000 (Brand New Teams 2025-2026)",
-      "count": 165,
-      "pct": 31.13
+      "count": 178,
+      "pct": 32.42
     }
   ],
   "prog_status_breakdown": {
     "FIRST LEGO League: Challenge": {
-      "total": 354,
-      "ready_good": 183,
-      "ready_good_pct": 51.69,
+      "total": 367,
+      "ready_good": 214,
+      "ready_good_pct": 58.31,
       "status_details": {
-        "pending_national_screening": 16,
-        "waiting_invites": 77,
-        "good": 183,
-        "pending_fingerprinting": 43,
-        "waiting_jotform": 9,
-        "waiting_members": 20,
-        "roster_overload": 6
+        "pending_national_screening": 13,
+        "good": 214,
+        "roster_overload": 5,
+        "pending_fingerprinting": 31,
+        "waiting_invites": 78,
+        "waiting_members": 13,
+        "waiting_jotform": 13
       }
     },
     "FIRST LEGO League: Explore": {
-      "total": 120,
+      "total": 122,
       "ready_good": 3,
-      "ready_good_pct": 2.5,
+      "ready_good_pct": 2.46,
       "status_details": {
-        "waiting_invites": 81,
-        "pending_fingerprinting": 27,
+        "waiting_invites": 79,
+        "pending_fingerprinting": 31,
         "waiting_members": 5,
         "pending_national_screening": 4,
         "good": 3
       }
     },
     "FIRST LEGO League: Future Edition K-2": {
-      "total": 3,
+      "total": 4,
       "ready_good": 0,
       "ready_good_pct": 0.0,
       "status_details": {
-        "waiting_invites": 2,
+        "waiting_invites": 3,
         "pending_fingerprinting": 1
       }
     },
     "FIRST LEGO League: Future Edition 3-5": {
-      "total": 28,
-      "ready_good": 6,
-      "ready_good_pct": 21.43,
+      "total": 29,
+      "ready_good": 10,
+      "ready_good_pct": 34.48,
       "status_details": {
-        "pending_national_screening": 1,
-        "pending_fingerprinting": 6,
-        "good": 6,
+        "good": 10,
+        "pending_fingerprinting": 4,
         "waiting_invites": 11,
-        "waiting_members": 3,
+        "waiting_members": 2,
+        "roster_overload": 1,
         "waiting_jotform": 1
       }
     },
     "FIRST LEGO League: Future Edition 6-8": {
-      "total": 25,
-      "ready_good": 11,
-      "ready_good_pct": 44.0,
+      "total": 27,
+      "ready_good": 20,
+      "ready_good_pct": 74.07,
       "status_details": {
         "waiting_invites": 4,
-        "good": 11,
-        "pending_fingerprinting": 7,
-        "waiting_members": 2,
-        "waiting_jotform": 1
+        "good": 20,
+        "waiting_jotform": 2,
+        "waiting_members": 1
       }
     }
   },
   "org_status_breakdown": {
     "School / Academic Institution": {
-      "total": 143,
-      "ready_good": 74,
-      "ready_good_pct": 51.75,
+      "total": 154,
+      "ready_good": 90,
+      "ready_good_pct": 58.44,
       "status_details": {
-        "pending_national_screening": 7,
-        "waiting_invites": 22,
-        "good": 74,
-        "pending_fingerprinting": 20,
-        "waiting_members": 14,
-        "roster_overload": 4,
-        "waiting_jotform": 2
+        "pending_national_screening": 9,
+        "good": 90,
+        "roster_overload": 3,
+        "pending_fingerprinting": 15,
+        "waiting_invites": 23,
+        "waiting_members": 8,
+        "waiting_jotform": 6
       }
     },
     "Other / Private Org": {
-      "total": 26,
-      "ready_good": 8,
-      "ready_good_pct": 30.77,
+      "total": 27,
+      "ready_good": 13,
+      "ready_good_pct": 48.15,
       "status_details": {
-        "waiting_invites": 8,
-        "waiting_members": 4,
+        "good": 13,
+        "waiting_members": 3,
+        "waiting_invites": 6,
+        "pending_fingerprinting": 3,
         "pending_national_screening": 1,
-        "waiting_jotform": 1,
-        "pending_fingerprinting": 4,
-        "good": 8
+        "waiting_jotform": 1
       }
     },
     "Family/Community": {
-      "total": 215,
-      "ready_good": 119,
-      "ready_good_pct": 55.35,
+      "total": 222,
+      "ready_good": 140,
+      "ready_good_pct": 63.06,
       "status_details": {
-        "waiting_jotform": 8,
-        "waiting_members": 11,
-        "waiting_invites": 33,
-        "pending_fingerprinting": 30,
-        "good": 119,
-        "pending_national_screening": 12,
-        "roster_overload": 2
+        "good": 140,
+        "waiting_members": 10,
+        "waiting_invites": 27,
+        "pending_fingerprinting": 26,
+        "pending_national_screening": 7,
+        "waiting_jotform": 9,
+        "roster_overload": 3
       }
     },
     "Piedmont Makers": {
       "total": 146,
-      "ready_good": 2,
-      "ready_good_pct": 1.37,
+      "ready_good": 4,
+      "ready_good_pct": 2.74,
       "status_details": {
-        "waiting_invites": 112,
-        "pending_fingerprinting": 30,
-        "waiting_members": 1,
-        "pending_national_screening": 1,
-        "good": 2
+        "waiting_invites": 119,
+        "pending_fingerprinting": 23,
+        "good": 4
       }
     }
   },
-  "registered_events_teams": 169,
+  "registered_events_teams": 218,
   "advancements_breakdown": {
-    "none": 530
+    "none": 549
   },
   "history_summary": {
-    "teams_with_history_count": 282,
-    "teams_with_history_pct": 53.21,
-    "teams_with_scores_count": 205,
-    "teams_with_scores_pct": 38.68,
-    "teams_with_awards_count": 86,
-    "teams_with_awards_pct": 16.23,
+    "teams_with_history_count": 305,
+    "teams_with_history_pct": 55.56,
+    "teams_with_scores_count": 207,
+    "teams_with_scores_pct": 37.7,
+    "teams_with_awards_count": 87,
+    "teams_with_awards_pct": 15.85,
     "teams_with_advancements_count": 70,
     "teams_with_championship_count": 73,
     "experience_tier_stats": [
       {
         "tier": "Rookie (新队伍)",
-        "count": 248,
-        "pct": 46.79
+        "count": 244,
+        "pct": 44.44
       },
       {
         "tier": "Veteran (老牌强队)",
-        "count": 178,
-        "pct": 33.58
+        "count": 186,
+        "pct": 33.88
       },
       {
         "tier": "Experienced (有参赛经验)",
-        "count": 104,
-        "pct": 19.62
+        "count": 119,
+        "pct": 21.68
       }
     ],
     "score_tier_stats": [
       {
         "tier": "暂无得分记录",
-        "count": 325,
-        "pct": 61.32
+        "count": 342,
+        "pct": 62.3
       },
       {
         "tier": "<300 (入门发展)",
-        "count": 130,
-        "pct": 24.53
+        "count": 132,
+        "pct": 24.04
       },
       {
         "tier": "300-399 (中坚晋级)",
         "count": 56,
-        "pct": 10.57
+        "pct": 10.2
       },
       {
         "tier": "400-499 (一档强队)",
         "count": 15,
-        "pct": 2.83
+        "pct": 2.73
       },
       {
         "tier": "500+ (争冠顶尖)",
         "count": 4,
-        "pct": 0.75
+        "pct": 0.73
       }
     ],
     "top_scoring_teams": [
@@ -682,7 +684,7 @@
       },
       {
         "number": 17494,
-        "name": "17494",
+        "name": "BioBots",
         "city": "Santa Clara",
         "region": "南湾 / 硅谷 (South Bay)",
         "program": "FIRST LEGO League: Challenge",
@@ -969,7 +971,7 @@
       },
       {
         "number": 4978,
-        "name": "4978",
+        "name": "The Loraxes",
         "city": "Santa Clara",
         "region": "南湾 / 硅谷 (South Bay)",
         "program": "FIRST LEGO League: Challenge",
@@ -1074,7 +1076,7 @@
       },
       {
         "number": 4979,
-        "name": "4979",
+        "name": "Dirt Detectors",
         "city": "Santa Clara",
         "region": "南湾 / 硅谷 (South Bay)",
         "awards_count": 4,
@@ -1194,7 +1196,7 @@
       },
       {
         "number": 4416,
-        "name": "4416",
+        "name": "F1L Racers",
         "city": "Santa Clara",
         "region": "南湾 / 硅谷 (South Bay)",
         "awards_count": 3,
@@ -1214,7 +1216,7 @@
       },
       {
         "number": 7052,
-        "name": "Dynamite Dinosaurs",
+        "name": "BioBees",
         "city": "San Francisco",
         "region": "半岛与旧金山 (Peninsula & SF)",
         "awards_count": 3,
@@ -1234,7 +1236,7 @@
       },
       {
         "number": 25572,
-        "name": "25572",
+        "name": "Team Monkeys",
         "city": "Santa Clara",
         "region": "南湾 / 硅谷 (South Bay)",
         "awards_count": 3,
@@ -1295,62 +1297,62 @@
     ],
     "readiness_by_exp": {
       "Veteran (老牌强队)": {
-        "total": 178,
-        "ready_count": 121,
-        "ready_pct": 67.98
+        "total": 186,
+        "ready_count": 142,
+        "ready_pct": 76.34
       },
       "Experienced (有参赛经验)": {
-        "total": 104,
-        "ready_count": 66,
-        "ready_pct": 63.46
+        "total": 119,
+        "ready_count": 87,
+        "ready_pct": 73.11
       },
       "Rookie (新队伍)": {
-        "total": 248,
-        "ready_count": 16,
-        "ready_pct": 6.45
+        "total": 244,
+        "ready_count": 18,
+        "ready_pct": 7.38
       }
     },
     "regional_history_summary": [
       {
         "region": "东湾 (East Bay)",
-        "total_teams": 263,
+        "total_teams": 273,
         "veterans": 63,
-        "veteran_pct": 23.95,
+        "veteran_pct": 23.08,
         "elite_scorers_400plus": 2
       },
       {
         "region": "南湾 / 硅谷 (South Bay)",
-        "total_teams": 179,
-        "veterans": 70,
-        "veteran_pct": 39.11,
+        "total_teams": 182,
+        "veterans": 71,
+        "veteran_pct": 39.01,
         "elite_scorers_400plus": 10
       },
       {
         "region": "半岛与旧金山 (Peninsula & SF)",
-        "total_teams": 47,
-        "veterans": 25,
-        "veteran_pct": 53.19,
+        "total_teams": 48,
+        "veterans": 29,
+        "veteran_pct": 60.42,
         "elite_scorers_400plus": 3
       },
       {
         "region": "首府圈与中谷 (Sacramento & Valley)",
-        "total_teams": 39,
-        "veterans": 19,
-        "veteran_pct": 48.72,
+        "total_teams": 40,
+        "veterans": 22,
+        "veteran_pct": 55.0,
         "elite_scorers_400plus": 4
+      },
+      {
+        "region": "其他 / 外围区域 (Other)",
+        "total_teams": 5,
+        "veterans": 0,
+        "veteran_pct": 0.0,
+        "elite_scorers_400plus": 0
       },
       {
         "region": "北湾 (North Bay)",
         "total_teams": 1,
         "veterans": 1,
         "veteran_pct": 100.0,
-        "elite_scorers_400plus": 0
-      },
-      {
-        "region": "其他 / 外围区域 (Other)",
-        "total_teams": 1,
-        "veterans": 0,
-        "veteran_pct": 0.0,
         "elite_scorers_400plus": 0
       }
     ]

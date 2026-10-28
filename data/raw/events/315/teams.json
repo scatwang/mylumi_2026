@@ -1,6 +1,18 @@
 {
-  "count": 5,
+  "count": 9,
   "results": [
+    {
+      "id": 2483,
+      "team": {
+        "id": 2907,
+        "number": 600061,
+        "name": " Blitz Bots ",
+        "city": "Sunnyvale",
+        "org_name": "Stratford Middle School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
     {
       "id": 2392,
       "team": {
@@ -9,6 +21,30 @@
         "name": "Master Builders",
         "city": "Santa Clara",
         "org_name": "Stratford Middle School, Harker"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2433,
+      "team": {
+        "id": 2908,
+        "number": 600121,
+        "name": "DCADS Robo Cubs",
+        "city": "Santa Clara",
+        "org_name": "Don Callejon"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2465,
+      "team": {
+        "id": 2910,
+        "number": 600178,
+        "name": "Gear Grinders",
+        "city": "Fremont",
+        "org_name": "Family/Community"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false
@@ -26,11 +62,23 @@
       "advancing_wait_list": false
     },
     {
+      "id": 2462,
+      "team": {
+        "id": 2941,
+        "number": 600445,
+        "name": "SaveTheWorld2027",
+        "city": "Fremont",
+        "org_name": "John M. Horner Middle"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
       "id": 2423,
       "team": {
         "id": 2919,
         "number": 600480,
-        "name": "Relic Raiders",
+        "name": "Mike Wazowskis",
         "city": "San Jose",
         "org_name": "Bret Harte Middle"
       },

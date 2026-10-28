@@ -1,14 +1,14 @@
 {
   "event_id": 308,
   "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - NOV 15 The Play Space, San Jose",
-  "count": 11,
+  "count": 12,
   "teams": [
     {
       "id": 2280,
       "team": {
         "id": 2660,
         "number": 2848,
-        "name": "2848",
+        "name": "Glowbal Guardians ",
         "city": "Santa Clara",
         "org_name": "Cabrillo Middle School"
       },
@@ -32,7 +32,7 @@
       "team": {
         "id": 2676,
         "number": 25571,
-        "name": "25571",
+        "name": "Hungry Hungry Hippos",
         "city": "Santa Clara",
         "org_name": "Cabrillo Middle School"
       },
@@ -71,6 +71,18 @@
         "name": "Beach Bananas",
         "city": "Piedmont",
         "org_name": "Piedmont Makers"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2487,
+      "team": {
+        "id": 2762,
+        "number": 65801,
+        "name": "The Lego Ducks",
+        "city": "Pleasanton",
+        "org_name": "Family/Community"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false

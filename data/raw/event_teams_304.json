@@ -1,8 +1,20 @@
 {
   "event_id": 304,
   "event_name": "2026 NorCal FLL Challenge BIOGLOW QT- SF Day School",
-  "count": 7,
+  "count": 10,
   "teams": [
+    {
+      "id": 2447,
+      "team": {
+        "id": 2713,
+        "number": 53591,
+        "name": "Tiger Robotics 2",
+        "city": "San Francisco",
+        "org_name": "Town School for Boys"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
     {
       "id": 2426,
       "team": {
@@ -56,7 +68,7 @@
       "team": {
         "id": 2606,
         "number": 75446,
-        "name": "St Thomas More",
+        "name": "Bronco Bots",
         "city": "San Francisco",
         "org_name": "St Thomas More Elementary School"
       },
@@ -76,6 +88,18 @@
       "advancing_wait_list": false
     },
     {
+      "id": 2501,
+      "team": {
+        "id": 2633,
+        "number": 76108,
+        "name": "PinkOreos!",
+        "city": "Sunnyvale",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
       "id": 2441,
       "team": {
         "id": 2972,
@@ -83,6 +107,18 @@
         "name": "The Legends Foothill",
         "city": "Saratoga",
         "org_name": "Foothill Elementary"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2454,
+      "team": {
+        "id": 2975,
+        "number": 77242,
+        "name": "Tiger Robotics 8",
+        "city": "SAN FRANCISCO",
+        "org_name": "Town School for Boys"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false

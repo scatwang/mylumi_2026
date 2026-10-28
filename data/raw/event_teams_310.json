@@ -8,9 +8,21 @@
       "team": {
         "id": 2661,
         "number": 4416,
-        "name": "4416",
+        "name": "F1L Racers",
         "city": "Santa Clara",
         "org_name": "Cabrillo Middle School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2470,
+      "team": {
+        "id": 2990,
+        "number": 58666,
+        "name": "Allstars Jaguars",
+        "city": "San Jose",
+        "org_name": "Allstars United Education Foundation"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false
@@ -179,18 +191,6 @@
         "name": "PentaBotz1",
         "city": "El Dorado Hills",
         "org_name": "Sutter Middle, Winston Churchill Middle"
-      },
-      "advancing_to_next_level": false,
-      "advancing_wait_list": false
-    },
-    {
-      "id": 2407,
-      "team": {
-        "id": 3028,
-        "number": 76254,
-        "name": "Chocolate Frogs",
-        "city": "Cupertino",
-        "org_name": "Family/Community"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false

@@ -19,9 +19,9 @@
     "standard_model": true,
     "season": 109
   },
-  "event_status": "open",
-  "event_status_display": "Open",
-  "status_v2": "open",
+  "event_status": "closed",
+  "event_status_display": "Closed",
+  "status_v2": "closed",
   "event_day_phase": "check_in",
   "get_event_day_phase_display": "Check-in / Pre-start",
   "registered": 16,

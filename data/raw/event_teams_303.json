@@ -1,14 +1,14 @@
 {
   "event_id": 303,
   "event_name": "2026 NorCal FLL Challenge BIOGLOW QT -  Beyer High School, Modesto",
-  "count": 5,
+  "count": 8,
   "teams": [
     {
       "id": 2378,
       "team": {
         "id": 2675,
         "number": 17494,
-        "name": "17494",
+        "name": "BioBots",
         "city": "Santa Clara",
         "org_name": "Cabrillo Middle School"
       },
@@ -52,12 +52,48 @@
       "advancing_wait_list": false
     },
     {
+      "id": 2482,
+      "team": {
+        "id": 2799,
+        "number": 71252,
+        "name": "CrossWired",
+        "city": "Modesto",
+        "org_name": "Big Valley Christian"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2477,
+      "team": {
+        "id": 2819,
+        "number": 71435,
+        "name": "Servo Dei",
+        "city": "Ceres",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
       "id": 2328,
       "team": {
         "id": 2829,
         "number": 71772,
         "name": "Quantum (A to Z) Square",
         "city": "Dublin",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2458,
+      "team": {
+        "id": 2839,
+        "number": 72684,
+        "name": "ThunderBots",
+        "city": "Mountain House",
         "org_name": "Family/Community"
       },
       "advancing_to_next_level": false,

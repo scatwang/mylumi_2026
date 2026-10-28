@@ -1,7 +1,7 @@
 {
   "event_id": 309,
   "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - Nueva School, San Mateo",
-  "count": 17,
+  "count": 18,
   "teams": [
     {
       "id": 2273,
@@ -56,7 +56,7 @@
       "team": {
         "id": 2748,
         "number": 65193,
-        "name": "Bricks Bot Quantum",
+        "name": "Quantum Bricks Bots",
         "city": "San Mateo",
         "org_name": "Family/Community"
       },
@@ -118,6 +118,18 @@
         "number": 74094,
         "name": "Cre8tors",
         "city": "Milpitas",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2446,
+      "team": {
+        "id": 2881,
+        "number": 75317,
+        "name": "TechTigers01",
+        "city": "Santa Clara",
         "org_name": "Family/Community"
       },
       "advancing_to_next_level": false,

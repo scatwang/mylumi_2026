@@ -1,7 +1,7 @@
 {
   "event_id": 314,
   "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - Pleasant Grove High School, Elk Grove",
-  "count": 6,
+  "count": 13,
   "teams": [
     {
       "id": 2307,
@@ -16,6 +16,30 @@
       "advancing_wait_list": false
     },
     {
+      "id": 2497,
+      "team": {
+        "id": 2704,
+        "number": 52305,
+        "name": "Master Oogway",
+        "city": "Pleasanton",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2500,
+      "team": {
+        "id": 2996,
+        "number": 61351,
+        "name": "RRR Rockets",
+        "city": "Lathrop",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
       "id": 2412,
       "team": {
         "id": 2743,
@@ -23,6 +47,30 @@
         "name": "Circuit Breakers",
         "city": "Tracy",
         "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2478,
+      "team": {
+        "id": 2768,
+        "number": 66342,
+        "name": "CheddarRaptors",
+        "city": "El Dorado Hills",
+        "org_name": "Lakeview Elementary, Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2499,
+      "team": {
+        "id": 2777,
+        "number": 67074,
+        "name": "Rad_Robos",
+        "city": "Roseville",
+        "org_name": "Granite Oaks Middle, Paso Verde, Natomas Pacific Pathways Prep Middle"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false
@@ -64,12 +112,48 @@
       "advancing_wait_list": false
     },
     {
+      "id": 2498,
+      "team": {
+        "id": 2614,
+        "number": 75631,
+        "name": "Master Oogway",
+        "city": "Pleasanton",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
       "id": 2324,
       "team": {
         "id": 2624,
         "number": 75809,
         "name": "CyberBots",
         "city": "San Jose",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2492,
+      "team": {
+        "id": 2922,
+        "number": 75874,
+        "name": "ABotTime",
+        "city": "Mountain House",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2476,
+      "team": {
+        "id": 2627,
+        "number": 75882,
+        "name": "Rainforest Rangers",
+        "city": "Folsom",
         "org_name": "Family/Community"
       },
       "advancing_to_next_level": false,

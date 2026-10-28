@@ -1,14 +1,14 @@
 {
   "event_id": 312,
   "event_name": "2026 NorCal FLL Challenge BIOGLOW QT  - Lowell High School, San Francisco",
-  "count": 11,
+  "count": 15,
   "teams": [
     {
       "id": 2275,
       "team": {
         "id": 2665,
         "number": 7052,
-        "name": "Dynamite Dinosaurs",
+        "name": "BioBees",
         "city": "San Francisco",
         "org_name": "St. Gabriel School"
       },
@@ -20,7 +20,7 @@
       "team": {
         "id": 2667,
         "number": 7453,
-        "name": "ChronoCrafters",
+        "name": "Harmonic Hummingbirds",
         "city": "San Francisco",
         "org_name": "St. Gabriel School"
       },
@@ -100,6 +100,18 @@
       "advancing_wait_list": false
     },
     {
+      "id": 2460,
+      "team": {
+        "id": 2834,
+        "number": 72207,
+        "name": "Digital Circuits",
+        "city": "San Francisco",
+        "org_name": "St Cecilia School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
       "id": 2438,
       "team": {
         "id": 2937,
@@ -124,12 +136,48 @@
       "advancing_wait_list": false
     },
     {
+      "id": 2461,
+      "team": {
+        "id": 2849,
+        "number": 72979,
+        "name": "Space Invaders",
+        "city": "San Francisco",
+        "org_name": "St Cecilia School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2472,
+      "team": {
+        "id": 2851,
+        "number": 73059,
+        "name": "LegoBots",
+        "city": "Cupertino",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
       "id": 2440,
       "team": {
         "id": 2938,
         "number": 75135,
         "name": "Robotic Dragons - SBR",
         "city": "Sunnyvale",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2445,
+      "team": {
+        "id": 2635,
+        "number": 76167,
+        "name": "THE Bots",
+        "city": "Los Gatos",
         "org_name": "Family/Community"
       },
       "advancing_to_next_level": false,

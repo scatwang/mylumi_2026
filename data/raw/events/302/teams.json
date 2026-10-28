@@ -1,4 +1,137 @@
 {
-  "count": 0,
-  "results": []
+  "count": 11,
+  "results": [
+    {
+      "id": 2359,
+      "team": {
+        "id": 2693,
+        "number": 37811,
+        "name": "Owls",
+        "city": "Danville",
+        "org_name": "Athenian School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2365,
+      "team": {
+        "id": 2894,
+        "number": 47206,
+        "name": "Owlz",
+        "city": "Danville",
+        "org_name": "Athenian School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2333,
+      "team": {
+        "id": 2708,
+        "number": 52522,
+        "name": "Parachuting Penguins",
+        "city": "San Ramon",
+        "org_name": "Home School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2384,
+      "team": {
+        "id": 2767,
+        "number": 66292,
+        "name": "CookieBots",
+        "city": "Danville",
+        "org_name": "Girl Scouts"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2400,
+      "team": {
+        "id": 2818,
+        "number": 71427,
+        "name": "Shark Masters",
+        "city": "Pleasanton",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2351,
+      "team": {
+        "id": 2828,
+        "number": 71771,
+        "name": "Quantum Big Macs = Big Backs",
+        "city": "Dublin",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2428,
+      "team": {
+        "id": 2830,
+        "number": 71804,
+        "name": "Astrobot",
+        "city": "Mountain House",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2409,
+      "team": {
+        "id": 2862,
+        "number": 74706,
+        "name": "Hexa-Gears",
+        "city": "Newark",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2363,
+      "team": {
+        "id": 2866,
+        "number": 75126,
+        "name": "Cyberx Mutants",
+        "city": "Union City",
+        "org_name": "Union City Robotics"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2281,
+      "team": {
+        "id": 2612,
+        "number": 75564,
+        "name": "Spidey Bots",
+        "city": "Dublin",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2393,
+      "team": {
+        "id": 2879,
+        "number": 76031,
+        "name": "Builder Bots",
+        "city": "Richmond",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    }
+  ]
 }

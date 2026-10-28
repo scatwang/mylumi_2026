@@ -1,4 +1,125 @@
 {
-  "count": 0,
-  "results": []
+  "count": 10,
+  "results": [
+    {
+      "id": 2447,
+      "team": {
+        "id": 2713,
+        "number": 53591,
+        "name": "Tiger Robotics 2",
+        "city": "San Francisco",
+        "org_name": "Town School for Boys"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2426,
+      "team": {
+        "id": 2719,
+        "number": 56271,
+        "name": "BioClucks",
+        "city": "Albany",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2379,
+      "team": {
+        "id": 2722,
+        "number": 57382,
+        "name": "RoboRise",
+        "city": "Foster City",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2399,
+      "team": {
+        "id": 2820,
+        "number": 71480,
+        "name": "Westlake Robotics ",
+        "city": "Oakland",
+        "org_name": "Westlake Middle"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2403,
+      "team": {
+        "id": 2821,
+        "number": 71481,
+        "name": "Westlake Robotics Soar",
+        "city": "Oakland",
+        "org_name": "Westlake Middle"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2425,
+      "team": {
+        "id": 2606,
+        "number": 75446,
+        "name": "Bronco Bots",
+        "city": "San Francisco",
+        "org_name": "St Thomas More Elementary School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2305,
+      "team": {
+        "id": 2622,
+        "number": 75798,
+        "name": "Shark Bytes",
+        "city": "Cupertino",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2501,
+      "team": {
+        "id": 2633,
+        "number": 76108,
+        "name": "PinkOreos!",
+        "city": "Sunnyvale",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2441,
+      "team": {
+        "id": 2972,
+        "number": 76441,
+        "name": "The Legends Foothill",
+        "city": "Saratoga",
+        "org_name": "Foothill Elementary"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2454,
+      "team": {
+        "id": 2975,
+        "number": 77242,
+        "name": "Tiger Robotics 8",
+        "city": "SAN FRANCISCO",
+        "org_name": "Town School for Boys"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    }
+  ]
 }

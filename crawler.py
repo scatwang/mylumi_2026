@@ -97,12 +97,11 @@ class MyLumiCrawler:
 
         logger.info("Fetching active events list...")
         active_path = self.raw_dir / "events_active.json"
-        if self.force or not active_path.exists():
-            active_events = fetch_url(f"{BASE_URL}/api/event/")
-            if active_events:
-                self._save_json(active_path, active_events)
-                logger.info("Saved %d active events to %s", len(active_events), active_path)
-        else:
+        active_events = fetch_url(f"{BASE_URL}/api/event/")
+        if active_events:
+            self._save_json(active_path, active_events)
+            logger.info("Saved %d active events to %s", len(active_events), active_path)
+        elif active_path.exists():
             with open(active_path, "r", encoding="utf-8") as f:
                 active_events = json.load(f)
 
@@ -166,7 +165,7 @@ class MyLumiCrawler:
         logger.info("Total events to crawl: %d (ID range: %d to %d)", len(all_ids), min(all_ids), max(all_ids))
         return all_ids
 
-    def crawl_event(self, event_id: int):
+    def crawl_event(self, event_id: int, is_active: bool = False):
         """
         Crawl all sub-endpoints for a single event:
         - details (/api/event/{id}/)
@@ -188,7 +187,7 @@ class MyLumiCrawler:
         # 1. Fetch fixed endpoints
         for fname, url in endpoints:
             fpath = event_dir / fname
-            if not self.force and fpath.exists():
+            if not self.force and not (is_active and fname == "details.json") and fpath.exists():
                 continue
             data = fetch_url(url)
             if data is not None:
@@ -198,7 +197,7 @@ class MyLumiCrawler:
 
         # 2. Fetch teams (handling pagination)
         teams_path = event_dir / "teams.json"
-        if self.force or not teams_path.exists():
+        if self.force or is_active or not teams_path.exists():
             all_teams_results = []
             next_url = f"{BASE_URL}/api/event/{event_id}/teams/"
             total_count = 0
@@ -228,6 +227,7 @@ class MyLumiCrawler:
         logger.info("Starting MyLumi crawler...")
         seasons, active_events, archive_events = self.crawl_metadata()
         all_ids = self.discover_all_event_ids(active_events, archive_events)
+        active_ids = {e["id"] for e in active_events if "id" in e}
 
         logger.info("Downloading data for %d events using %d worker threads...", len(all_ids), self.workers)
 
@@ -235,7 +235,7 @@ class MyLumiCrawler:
         total = len(all_ids)
 
         with concurrent.futures.ThreadPoolExecutor(max_workers=self.workers) as executor:
-            future_to_id = {executor.submit(self.crawl_event, eid): eid for eid in all_ids}
+            future_to_id = {executor.submit(self.crawl_event, eid, (eid in active_ids)): eid for eid in all_ids}
             for future in concurrent.futures.as_completed(future_to_id):
                 eid = future_to_id[future]
                 try:

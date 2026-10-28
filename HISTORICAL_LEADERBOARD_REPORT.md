@@ -1,6 +1,6 @@
 # NorCal FLL 历史全部队伍战力排行榜与 2026 赛季未报名强队洞察报告
 
-> **生成时间**: 2026-10-08 | **历史全量队伍**: 1347 支 | **已报名**: 169 支 | **未报名**: 1178 支
+> **生成时间**: 2026-10-08 | **历史全量队伍**: 1364 支 | **已报名**: 218 支 | **未报名**: 1146 支
 
 ---
 
@@ -108,7 +108,7 @@
 | **#60868** | iBots | **515.0 分** | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) | 🏆 x2 | 🟢 已报 #306 |
 | **#60085** | Lego Artisans | **515.0 分** | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) | 🏆 x1 | 🟢 已报 #310 |
 | **#52070** | Smilodon | **505.0 分** | 2023 - MASTERPIECE (Challenge) | 🏆 x0 | 🔴 **尚未报名** |
-| **#17494** | 17494 | **505.0 分** | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) | 🏆 x0 | 🟢 已报 #303 |
+| **#17494** | BioBots | **505.0 分** | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) | 🏆 x0 | 🟢 已报 #303 |
 | **#68861** | Technic Pythons | **500.0 分** | 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge) | 🏆 x1 | 🔴 **尚未报名** |
 | **#62314** | Cyber Sharks | **500.0 分** | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge) | 🏆 x1 | 🔴 **尚未报名** |
 | **#60151** | Best Bees | **500.0 分** | 2023 - MASTERPIECE (Challenge) | 🏆 x0 | 🔴 **尚未报名** |
@@ -124,7 +124,7 @@
 | #4 | **#54977** | Menlo Park Narleaotters | Menlo Park | **425.0分** | Tier S (霸主/夺冠热门) | #309 None |
 | #6 | **#60085** | Lego Artisans | Cupertino | **515.0分** | Tier S (霸主/夺冠热门) | #310 Palo Alto |
 | #15 | **#64638** | Brain Bots | San Jose | **540.0分** | Tier S (霸主/夺冠热门) | #312 San Francisco |
-| #18 | **#4979** | 4979 | Santa Clara | **380.0分** | Tier S (霸主/夺冠热门) | #306 None |
+| #18 | **#4979** | Dirt Detectors | Santa Clara | **380.0分** | Tier S (霸主/夺冠热门) | #306 None |
 | #22 | **#57382** | RoboRise | Foster City | **435.0分** | Tier S (霸主/夺冠热门) | #304 San Francisco |
 | #27 | **#66820** | W Robotics | Cupertino | **410.0分** | Tier S (霸主/夺冠热门) | #311 East Palo Alto |
 | #29 | **#68202** | Curious Earthlings | Fremont | **375.0分** | Tier S (霸主/夺冠热门) | #307 None |
@@ -132,5 +132,5 @@
 | #36 | **#52363** | TerraBytes | San Jose | **450.0分** | Tier S (霸主/夺冠热门) | #311 East Palo Alto |
 | #47 | **#65258** | CrypticButterflies | San Jose | **485.0分** | Tier A (种子强队/劲旅) | #306 None |
 | #48 | **#65020** | The Golden Huskies | Palo Alto | **375.0分** | Tier A (种子强队/劲旅) | #310 Palo Alto |
-| #50 | **#7052** | Dynamite Dinosaurs | San Francisco | **345.0分** | Tier A (种子强队/劲旅) | #312 San Francisco |
-| #53 | **#4978** | 4978 | Santa Clara | **390.0分** | Tier A (种子强队/劲旅) | #305 Sunnyvale |
+| #50 | **#7052** | BioBees | San Francisco | **345.0分** | Tier A (种子强队/劲旅) | #312 San Francisco |
+| #53 | **#4978** | The Loraxes | Santa Clara | **390.0分** | Tier A (种子强队/劲旅) | #305 Sunnyvale |

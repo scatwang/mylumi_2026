@@ -1,8 +1,20 @@
 {
   "event_id": 315,
-  "event_name": "2026 NorCal FLL FUTURE BIOGLOW Event - NOV 22 The Play Space, San Jose",
-  "count": 6,
+  "event_name": "2026 NorCal FLL 6-8 FUTURE BIOGLOW Event - NOV 22 The Play Space, San Jose",
+  "count": 9,
   "teams": [
+    {
+      "id": 2483,
+      "team": {
+        "id": 2907,
+        "number": 600061,
+        "name": " Blitz Bots ",
+        "city": "Sunnyvale",
+        "org_name": "Stratford Middle School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
     {
       "id": 2392,
       "team": {
@@ -28,6 +40,18 @@
       "advancing_wait_list": false
     },
     {
+      "id": 2465,
+      "team": {
+        "id": 2910,
+        "number": 600178,
+        "name": "Gear Grinders",
+        "city": "Fremont",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
       "id": 2415,
       "team": {
         "id": 2915,
@@ -35,6 +59,18 @@
         "name": "RoboNova",
         "city": "Fremont",
         "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2462,
+      "team": {
+        "id": 2941,
+        "number": 600445,
+        "name": "SaveTheWorld2027",
+        "city": "Fremont",
+        "org_name": "John M. Horner Middle"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false

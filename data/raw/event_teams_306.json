@@ -1,14 +1,14 @@
 {
   "event_id": 306,
   "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - San Francisco Bay University, Fremont",
-  "count": 16,
+  "count": 18,
   "teams": [
     {
       "id": 2366,
       "team": {
         "id": 2659,
         "number": 2847,
-        "name": "2847",
+        "name": "The Rootvis",
         "city": "Santa Clara",
         "org_name": "Cabrillo Middle School"
       },
@@ -20,9 +20,21 @@
       "team": {
         "id": 2664,
         "number": 4979,
-        "name": "4979",
+        "name": "Dirt Detectors",
         "city": "Santa Clara",
         "org_name": "Cabrillo Middle School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2464,
+      "team": {
+        "id": 2669,
+        "number": 9726,
+        "name": "Biobots",
+        "city": "Santa Clara",
+        "org_name": "Monticello Academy"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false
@@ -44,7 +56,7 @@
       "team": {
         "id": 2673,
         "number": 17492,
-        "name": "17492",
+        "name": "Dashing Dachshunds",
         "city": "Santa Clara",
         "org_name": "Cabrillo Middle School"
       },
@@ -118,6 +130,18 @@
         "number": 67854,
         "name": "Superstars",
         "city": "fremont",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2466,
+      "team": {
+        "id": 2856,
+        "number": 73526,
+        "name": "Evergreen Mangoes",
+        "city": "San Jose",
         "org_name": "Family/Community"
       },
       "advancing_to_next_level": false,

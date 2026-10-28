@@ -2,8 +2,20 @@
   "301": {
     "event_id": 301,
     "event_name": "2026 NorCal FLL Challenge BIOGLOW QT – St. Martin of Tours, San Jose",
-    "count": 10,
+    "count": 14,
     "teams": [
+      {
+        "id": 2502,
+        "team": {
+          "id": 2657,
+          "number": 461,
+          "name": "Terminatorz",
+          "city": "Morgan Hill",
+          "org_name": "Britton Middle School"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
       {
         "id": 2290,
         "team": {
@@ -21,7 +33,7 @@
         "team": {
           "id": 2674,
           "number": 17493,
-          "name": "17493",
+          "name": "Johnson",
           "city": "Santa Clara",
           "org_name": "Cabrillo Middle School"
         },
@@ -36,6 +48,30 @@
           "name": "SuperChargers ",
           "city": "San Jose",
           "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2455,
+        "team": {
+          "id": 2733,
+          "number": 60956,
+          "name": "Guardians of the Galax-trees",
+          "city": "San Jose",
+          "org_name": "St Martin of Tours School"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2456,
+        "team": {
+          "id": 2736,
+          "number": 60987,
+          "name": "Freshly Minted Freedom Glow Frogs",
+          "city": "San Jose",
+          "org_name": "St Martin of Tours School"
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
@@ -72,6 +108,18 @@
           "name": "TechnoTigers",
           "city": "Mountain View",
           "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2481,
+        "team": {
+          "id": 3003,
+          "number": 76444,
+          "name": "Blue Bots",
+          "city": "Saratoga",
+          "org_name": "Foothill Elementary"
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
@@ -244,7 +292,7 @@
         "team": {
           "id": 2612,
           "number": 75564,
-          "name": "Geometry Dash",
+          "name": "Spidey Bots",
           "city": "Dublin",
           "org_name": "Family/Community"
         },
@@ -268,14 +316,14 @@
   "303": {
     "event_id": 303,
     "event_name": "2026 NorCal FLL Challenge BIOGLOW QT -  Beyer High School, Modesto",
-    "count": 5,
+    "count": 8,
     "teams": [
       {
         "id": 2378,
         "team": {
           "id": 2675,
           "number": 17494,
-          "name": "17494",
+          "name": "BioBots",
           "city": "Santa Clara",
           "org_name": "Cabrillo Middle School"
         },
@@ -319,6 +367,30 @@
         "advancing_wait_list": false
       },
       {
+        "id": 2482,
+        "team": {
+          "id": 2799,
+          "number": 71252,
+          "name": "CrossWired",
+          "city": "Modesto",
+          "org_name": "Big Valley Christian"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2477,
+        "team": {
+          "id": 2819,
+          "number": 71435,
+          "name": "Servo Dei",
+          "city": "Ceres",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
         "id": 2328,
         "team": {
           "id": 2829,
@@ -329,14 +401,38 @@
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
+      },
+      {
+        "id": 2458,
+        "team": {
+          "id": 2839,
+          "number": 72684,
+          "name": "ThunderBots",
+          "city": "Mountain House",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
       }
     ]
   },
   "304": {
     "event_id": 304,
     "event_name": "2026 NorCal FLL Challenge BIOGLOW QT- SF Day School",
-    "count": 7,
+    "count": 10,
     "teams": [
+      {
+        "id": 2447,
+        "team": {
+          "id": 2713,
+          "number": 53591,
+          "name": "Tiger Robotics 2",
+          "city": "San Francisco",
+          "org_name": "Town School for Boys"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
       {
         "id": 2426,
         "team": {
@@ -390,7 +486,7 @@
         "team": {
           "id": 2606,
           "number": 75446,
-          "name": "St Thomas More",
+          "name": "Bronco Bots",
           "city": "San Francisco",
           "org_name": "St Thomas More Elementary School"
         },
@@ -410,6 +506,18 @@
         "advancing_wait_list": false
       },
       {
+        "id": 2501,
+        "team": {
+          "id": 2633,
+          "number": 76108,
+          "name": "PinkOreos!",
+          "city": "Sunnyvale",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
         "id": 2441,
         "team": {
           "id": 2972,
@@ -417,6 +525,18 @@
           "name": "The Legends Foothill",
           "city": "Saratoga",
           "org_name": "Foothill Elementary"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2454,
+        "team": {
+          "id": 2975,
+          "number": 77242,
+          "name": "Tiger Robotics 8",
+          "city": "SAN FRANCISCO",
+          "org_name": "Town School for Boys"
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
@@ -445,7 +565,7 @@
         "team": {
           "id": 2663,
           "number": 4978,
-          "name": "4978",
+          "name": "The Loraxes",
           "city": "Santa Clara",
           "org_name": "Cabrillo Middle School"
         },
@@ -481,7 +601,7 @@
         "team": {
           "id": 2677,
           "number": 25572,
-          "name": "25572",
+          "name": "Team Monkeys",
           "city": "Santa Clara",
           "org_name": "Cabrillo Middle School"
         },
@@ -493,7 +613,7 @@
         "team": {
           "id": 2678,
           "number": 25573,
-          "name": "25573",
+          "name": "Sharknados",
           "city": "Santa Clara",
           "org_name": "Cabrillo Middle School"
         },
@@ -625,14 +745,14 @@
   "306": {
     "event_id": 306,
     "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - San Francisco Bay University, Fremont",
-    "count": 16,
+    "count": 18,
     "teams": [
       {
         "id": 2366,
         "team": {
           "id": 2659,
           "number": 2847,
-          "name": "2847",
+          "name": "The Rootvis",
           "city": "Santa Clara",
           "org_name": "Cabrillo Middle School"
         },
@@ -644,9 +764,21 @@
         "team": {
           "id": 2664,
           "number": 4979,
-          "name": "4979",
+          "name": "Dirt Detectors",
           "city": "Santa Clara",
           "org_name": "Cabrillo Middle School"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2464,
+        "team": {
+          "id": 2669,
+          "number": 9726,
+          "name": "Biobots",
+          "city": "Santa Clara",
+          "org_name": "Monticello Academy"
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
@@ -668,7 +800,7 @@
         "team": {
           "id": 2673,
           "number": 17492,
-          "name": "17492",
+          "name": "Dashing Dachshunds",
           "city": "Santa Clara",
           "org_name": "Cabrillo Middle School"
         },
@@ -742,6 +874,18 @@
           "number": 67854,
           "name": "Superstars",
           "city": "fremont",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2466,
+        "team": {
+          "id": 2856,
+          "number": 73526,
+          "name": "Evergreen Mangoes",
+          "city": "San Jose",
           "org_name": "Family/Community"
         },
         "advancing_to_next_level": false,
@@ -824,8 +968,56 @@
   "307": {
     "event_id": 307,
     "event_name": "2026 NorCal FLL Challenge BIOGLOW QT- SF Town School for Boys",
-    "count": 6,
+    "count": 18,
     "teams": [
+      {
+        "id": 2448,
+        "team": {
+          "id": 2891,
+          "number": 7460,
+          "name": "Tiger Robotics 4",
+          "city": "San Francisco",
+          "org_name": "Town School for Boys"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2449,
+        "team": {
+          "id": 2679,
+          "number": 29151,
+          "name": "Tiger Robotics 3",
+          "city": "San Francisco",
+          "org_name": "Town School for Boys"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2463,
+        "team": {
+          "id": 2687,
+          "number": 37484,
+          "name": "Nope",
+          "city": "Piedmont",
+          "org_name": "Piedmont Makers"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2450,
+        "team": {
+          "id": 2714,
+          "number": 53592,
+          "name": "Tiger Robotics 1",
+          "city": "San Francisco",
+          "org_name": "Town School for Boys"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
       {
         "id": 2298,
         "team": {
@@ -845,6 +1037,18 @@
           "number": 66219,
           "name": "CougarBots",
           "city": "Kentfield",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2490,
+        "team": {
+          "id": 2769,
+          "number": 66668,
+          "name": "Springer Legonauts",
+          "city": "MOUNTAIN VIEW",
           "org_name": "Family/Community"
         },
         "advancing_to_next_level": false,
@@ -875,6 +1079,18 @@
         "advancing_wait_list": false
       },
       {
+        "id": 2451,
+        "team": {
+          "id": 2976,
+          "number": 68218,
+          "name": "Tiger Robotics 5",
+          "city": "San Francisco",
+          "org_name": "Town School for Boys"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
         "id": 2352,
         "team": {
           "id": 2791,
@@ -882,6 +1098,30 @@
           "name": "Bulldog Bots",
           "city": "Fremont",
           "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2474,
+        "team": {
+          "id": 2825,
+          "number": 71616,
+          "name": "  dumbots",
+          "city": "Saratoga",
+          "org_name": "Saratoga Elementary"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2452,
+        "team": {
+          "id": 2977,
+          "number": 72904,
+          "name": "Tiger Robotics 6",
+          "city": "San Francisco",
+          "org_name": "Town School for Boys"
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
@@ -897,20 +1137,68 @@
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
+      },
+      {
+        "id": 2457,
+        "team": {
+          "id": 2641,
+          "number": 76238,
+          "name": "Lego Legends",
+          "city": "Campbell",
+          "org_name": "Stratford School - Santa Clara Pomeroy"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2503,
+        "team": {
+          "id": 2643,
+          "number": 76253,
+          "name": "Biomes",
+          "city": "San Jose",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2486,
+        "team": {
+          "id": 3071,
+          "number": 76443,
+          "name": "Robox",
+          "city": "Saratoga",
+          "org_name": "Foothill Elementary"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2453,
+        "team": {
+          "id": 2974,
+          "number": 77241,
+          "name": "Tiger Robotics 7",
+          "city": "San Francisco",
+          "org_name": "Town School for Boys"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
       }
     ]
   },
   "308": {
     "event_id": 308,
     "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - NOV 15 The Play Space, San Jose",
-    "count": 11,
+    "count": 12,
     "teams": [
       {
         "id": 2280,
         "team": {
           "id": 2660,
           "number": 2848,
-          "name": "2848",
+          "name": "Glowbal Guardians ",
           "city": "Santa Clara",
           "org_name": "Cabrillo Middle School"
         },
@@ -934,7 +1222,7 @@
         "team": {
           "id": 2676,
           "number": 25571,
-          "name": "25571",
+          "name": "Hungry Hungry Hippos",
           "city": "Santa Clara",
           "org_name": "Cabrillo Middle School"
         },
@@ -973,6 +1261,18 @@
           "name": "Beach Bananas",
           "city": "Piedmont",
           "org_name": "Piedmont Makers"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2487,
+        "team": {
+          "id": 2762,
+          "number": 65801,
+          "name": "The Lego Ducks",
+          "city": "Pleasanton",
+          "org_name": "Family/Community"
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
@@ -1042,7 +1342,7 @@
   "309": {
     "event_id": 309,
     "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - Nueva School, San Mateo",
-    "count": 17,
+    "count": 18,
     "teams": [
       {
         "id": 2273,
@@ -1097,7 +1397,7 @@
         "team": {
           "id": 2748,
           "number": 65193,
-          "name": "Bricks Bot Quantum",
+          "name": "Quantum Bricks Bots",
           "city": "San Mateo",
           "org_name": "Family/Community"
         },
@@ -1159,6 +1459,18 @@
           "number": 74094,
           "name": "Cre8tors",
           "city": "Milpitas",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2446,
+        "team": {
+          "id": 2881,
+          "number": 75317,
+          "name": "TechTigers01",
+          "city": "Santa Clara",
           "org_name": "Family/Community"
         },
         "advancing_to_next_level": false,
@@ -1260,9 +1572,21 @@
         "team": {
           "id": 2661,
           "number": 4416,
-          "name": "4416",
+          "name": "F1L Racers",
           "city": "Santa Clara",
           "org_name": "Cabrillo Middle School"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2470,
+        "team": {
+          "id": 2990,
+          "number": 58666,
+          "name": "Allstars Jaguars",
+          "city": "San Jose",
+          "org_name": "Allstars United Education Foundation"
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
@@ -1436,18 +1760,6 @@
         "advancing_wait_list": false
       },
       {
-        "id": 2407,
-        "team": {
-          "id": 3028,
-          "number": 76254,
-          "name": "Chocolate Frogs",
-          "city": "Cupertino",
-          "org_name": "Family/Community"
-        },
-        "advancing_to_next_level": false,
-        "advancing_wait_list": false
-      },
-      {
         "id": 2401,
         "team": {
           "id": 2654,
@@ -1476,8 +1788,20 @@
   "311": {
     "event_id": 311,
     "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - Girl Scouts at EPA Center, East Palo Alto",
-    "count": 15,
+    "count": 12,
     "teams": [
+      {
+        "id": 2473,
+        "team": {
+          "id": 2930,
+          "number": 5254,
+          "name": "EPAGlow",
+          "city": "East Palo Alto",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
       {
         "id": 2361,
         "team": {
@@ -1510,18 +1834,6 @@
           "name": "W Robotics",
           "city": "Cupertino",
           "org_name": "Leadways School"
-        },
-        "advancing_to_next_level": false,
-        "advancing_wait_list": false
-      },
-      {
-        "id": 2397,
-        "team": {
-          "id": 2798,
-          "number": 71232,
-          "name": "Aura100%",
-          "city": "San Jose",
-          "org_name": "Family/Community"
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
@@ -1587,30 +1899,6 @@
         "advancing_wait_list": false
       },
       {
-        "id": 2311,
-        "team": {
-          "id": 2614,
-          "number": 75631,
-          "name": "Master Oogway",
-          "city": "Pleasanton",
-          "org_name": "Family/Community"
-        },
-        "advancing_to_next_level": false,
-        "advancing_wait_list": false
-      },
-      {
-        "id": 2429,
-        "team": {
-          "id": 3014,
-          "number": 75632,
-          "name": "F1FIFA",
-          "city": "San Jose",
-          "org_name": "Family/Community"
-        },
-        "advancing_to_next_level": false,
-        "advancing_wait_list": false
-      },
-      {
         "id": 2364,
         "team": {
           "id": 2620,
@@ -1635,18 +1923,6 @@
         "advancing_wait_list": false
       },
       {
-        "id": 2402,
-        "team": {
-          "id": 2646,
-          "number": 76308,
-          "name": "Eco Explorers",
-          "city": "San Jose",
-          "org_name": "Family/Community"
-        },
-        "advancing_to_next_level": false,
-        "advancing_wait_list": false
-      },
-      {
         "id": 2367,
         "team": {
           "id": 2647,
@@ -1663,14 +1939,14 @@
   "312": {
     "event_id": 312,
     "event_name": "2026 NorCal FLL Challenge BIOGLOW QT  - Lowell High School, San Francisco",
-    "count": 11,
+    "count": 15,
     "teams": [
       {
         "id": 2275,
         "team": {
           "id": 2665,
           "number": 7052,
-          "name": "Dynamite Dinosaurs",
+          "name": "BioBees",
           "city": "San Francisco",
           "org_name": "St. Gabriel School"
         },
@@ -1682,7 +1958,7 @@
         "team": {
           "id": 2667,
           "number": 7453,
-          "name": "ChronoCrafters",
+          "name": "Harmonic Hummingbirds",
           "city": "San Francisco",
           "org_name": "St. Gabriel School"
         },
@@ -1762,6 +2038,18 @@
         "advancing_wait_list": false
       },
       {
+        "id": 2460,
+        "team": {
+          "id": 2834,
+          "number": 72207,
+          "name": "Digital Circuits",
+          "city": "San Francisco",
+          "org_name": "St Cecilia School"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
         "id": 2438,
         "team": {
           "id": 2937,
@@ -1786,6 +2074,30 @@
         "advancing_wait_list": false
       },
       {
+        "id": 2461,
+        "team": {
+          "id": 2849,
+          "number": 72979,
+          "name": "Space Invaders",
+          "city": "San Francisco",
+          "org_name": "St Cecilia School"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2472,
+        "team": {
+          "id": 2851,
+          "number": 73059,
+          "name": "LegoBots",
+          "city": "Cupertino",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
         "id": 2440,
         "team": {
           "id": 2938,
@@ -1796,13 +2108,25 @@
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
+      },
+      {
+        "id": 2445,
+        "team": {
+          "id": 2635,
+          "number": 76167,
+          "name": "THE Bots",
+          "city": "Los Gatos",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
       }
     ]
   },
   "313": {
     "event_id": 313,
     "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - BASIS Independent School, Dublin",
-    "count": 10,
+    "count": 14,
     "teams": [
       {
         "id": 2308,
@@ -1847,6 +2171,30 @@
           "number": 66163,
           "name": "Dino Nuggets (Ketchup)",
           "city": "Walnut Creek",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2488,
+        "team": {
+          "id": 2770,
+          "number": 66756,
+          "name": "Cryptobots",
+          "city": "Fremont",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2489,
+        "team": {
+          "id": 2785,
+          "number": 69000,
+          "name": "King Khai Robotics",
+          "city": "Alameda",
           "org_name": "Family/Community"
         },
         "advancing_to_next_level": false,
@@ -1923,13 +2271,37 @@
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
+      },
+      {
+        "id": 2471,
+        "team": {
+          "id": 3028,
+          "number": 76254,
+          "name": "Chocolate Frogs",
+          "city": "Cupertino",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2444,
+        "team": {
+          "id": 2956,
+          "number": 77089,
+          "name": "Team Ocean Reef",
+          "city": "Milpitas",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
       }
     ]
   },
   "314": {
     "event_id": 314,
     "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - Pleasant Grove High School, Elk Grove",
-    "count": 6,
+    "count": 13,
     "teams": [
       {
         "id": 2307,
@@ -1944,6 +2316,30 @@
         "advancing_wait_list": false
       },
       {
+        "id": 2497,
+        "team": {
+          "id": 2704,
+          "number": 52305,
+          "name": "Master Oogway",
+          "city": "Pleasanton",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2500,
+        "team": {
+          "id": 2996,
+          "number": 61351,
+          "name": "RRR Rockets",
+          "city": "Lathrop",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
         "id": 2412,
         "team": {
           "id": 2743,
@@ -1951,6 +2347,30 @@
           "name": "Circuit Breakers",
           "city": "Tracy",
           "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2478,
+        "team": {
+          "id": 2768,
+          "number": 66342,
+          "name": "CheddarRaptors",
+          "city": "El Dorado Hills",
+          "org_name": "Lakeview Elementary, Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2499,
+        "team": {
+          "id": 2777,
+          "number": 67074,
+          "name": "Rad_Robos",
+          "city": "Roseville",
+          "org_name": "Granite Oaks Middle, Paso Verde, Natomas Pacific Pathways Prep Middle"
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
@@ -1992,6 +2412,18 @@
         "advancing_wait_list": false
       },
       {
+        "id": 2498,
+        "team": {
+          "id": 2614,
+          "number": 75631,
+          "name": "Master Oogway",
+          "city": "Pleasanton",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
         "id": 2324,
         "team": {
           "id": 2624,
@@ -2002,14 +2434,50 @@
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
+      },
+      {
+        "id": 2492,
+        "team": {
+          "id": 2922,
+          "number": 75874,
+          "name": "ABotTime",
+          "city": "Mountain House",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2476,
+        "team": {
+          "id": 2627,
+          "number": 75882,
+          "name": "Rainforest Rangers",
+          "city": "Folsom",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
       }
     ]
   },
   "315": {
     "event_id": 315,
-    "event_name": "2026 NorCal FLL FUTURE BIOGLOW Event - NOV 22 The Play Space, San Jose",
-    "count": 6,
+    "event_name": "2026 NorCal FLL 6-8 FUTURE BIOGLOW Event - NOV 22 The Play Space, San Jose",
+    "count": 9,
     "teams": [
+      {
+        "id": 2483,
+        "team": {
+          "id": 2907,
+          "number": 600061,
+          "name": " Blitz Bots ",
+          "city": "Sunnyvale",
+          "org_name": "Stratford Middle School"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
       {
         "id": 2392,
         "team": {
@@ -2035,6 +2503,18 @@
         "advancing_wait_list": false
       },
       {
+        "id": 2465,
+        "team": {
+          "id": 2910,
+          "number": 600178,
+          "name": "Gear Grinders",
+          "city": "Fremont",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
         "id": 2415,
         "team": {
           "id": 2915,
@@ -2042,6 +2522,18 @@
           "name": "RoboNova",
           "city": "Fremont",
           "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2462,
+        "team": {
+          "id": 2941,
+          "number": 600445,
+          "name": "SaveTheWorld2027",
+          "city": "Fremont",
+          "org_name": "John M. Horner Middle"
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
@@ -2086,8 +2578,8 @@
   },
   "316": {
     "event_id": 316,
-    "event_name": "2026 NorCal FLL FUTURE BIOGLOW Tournament- St Ignatius College Prep HS",
-    "count": 4,
+    "event_name": "2026 NorCal FLL 6-8 FUTURE BIOGLOW Tournament- St Ignatius College Prep HS",
+    "count": 10,
     "teams": [
       {
         "id": 2424,
@@ -2097,6 +2589,30 @@
           "name": "CodeBreakerz",
           "city": "San Ramon",
           "org_name": "Home School"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2459,
+        "team": {
+          "id": 2939,
+          "number": 600037,
+          "name": "Robotic HMS",
+          "city": "Pleasanton",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2475,
+        "team": {
+          "id": 2906,
+          "number": 600057,
+          "name": "Pleasanton Panthers",
+          "city": "Pleasanton",
+          "org_name": "Family/Community"
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false
@@ -2114,11 +2630,35 @@
         "advancing_wait_list": false
       },
       {
+        "id": 2491,
+        "team": {
+          "id": 2916,
+          "number": 600344,
+          "name": "Panda Bots!",
+          "city": "Sunnyvale",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2479,
+        "team": {
+          "id": 2945,
+          "number": 600346,
+          "name": "TroBots 1",
+          "city": "Burlingame",
+          "org_name": "Burlingame Intermediate"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
         "id": 2410,
         "team": {
           "id": 2991,
           "number": 600367,
-          "name": "Brickheads019",
+          "name": "Tsunamis",
           "city": "Half Moon Bay",
           "org_name": "Boys & Girls Clubs of America"
         },
@@ -2133,6 +2673,61 @@
           "name": "Milpitas MechaMinds",
           "city": "Milpitas",
           "org_name": "Marshall Pomeroy Elementary, Curtner Elementary"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2467,
+        "team": {
+          "id": 2918,
+          "number": 600444,
+          "name": "Machu Pikachu2",
+          "city": "San Francisco",
+          "org_name": "Lilienthal (Claire) Elementary"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2480,
+        "team": {
+          "id": 2997,
+          "number": 600743,
+          "name": "TroBots - Team 2",
+          "city": "Burlingame",
+          "org_name": "Burlingame Intermediate"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      }
+    ]
+  },
+  "317": {
+    "event_id": 317,
+    "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - NOV 21 The Play Space, San Jose",
+    "count": 2,
+    "teams": [
+      {
+        "id": 2496,
+        "team": {
+          "id": 2798,
+          "number": 71232,
+          "name": "Aura100%",
+          "city": "San Jose",
+          "org_name": "Family/Community"
+        },
+        "advancing_to_next_level": false,
+        "advancing_wait_list": false
+      },
+      {
+        "id": 2495,
+        "team": {
+          "id": 2646,
+          "number": 76308,
+          "name": "Eco Explorers",
+          "city": "San Jose",
+          "org_name": "Family/Community"
         },
         "advancing_to_next_level": false,
         "advancing_wait_list": false

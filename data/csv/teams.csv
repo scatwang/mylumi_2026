@@ -1824,12 +1824,221 @@ id,event_id,team_id,team_number,team_name,city,org_name,advancing_to_next_level,
 2260,282,2456,35627,Robotrix,San Jose,Family/Community,False,False
 2259,282,2478,36196,Miners,Mountain View,Family/Community,False,False
 2257,282,2479,36198,Da Cheese,Mountain View,Family/Community,False,False
+2502,301,2657,461,Terminatorz,Morgan Hill,Britton Middle School,False,False
+2290,301,2670,10585,Creative Cookies,Hillsborough,Nueva School,False,False
+2395,301,2674,17493,Johnson,Santa Clara,Cabrillo Middle School,False,False
+2289,301,2721,56993,SuperChargers ,San Jose,Family/Community,False,False
+2455,301,2733,60956,Guardians of the Galax-trees,San Jose,St Martin of Tours School,False,False
+2456,301,2736,60987,Freshly Minted Freedom Glow Frogs,San Jose,St Martin of Tours School,False,False
+2371,301,2766,66280,DELTABOTS,Fremont,Family/Community,False,False
+2348,301,2933,68707,Scuttle Budders,San Jose,Holy Family School,False,False
+2389,301,2796,71033,TechnoTigers,Mountain View,Family/Community,False,False
+2481,301,3003,76444,Blue Bots,Saratoga,Foothill Elementary,False,False
+2304,301,2651,76623,Climate Crew,Santa Clara,St Justin Elementary School,False,False
+2341,301,2652,76624,Aqua Alliance ,Santa Clara,St Justin Elementary School,False,False
+2309,301,2971,77135,Team 5@McKinley ,Burlingame,Mckinley Elementary,False,False
+2419,301,3036,77162,Cool Cougars,Cupertino,Family/Community,False,False
+2359,302,2693,37811,Owls,Danville,Athenian School,False,False
+2365,302,2894,47206,Owlz,Danville,Athenian School,False,False
+2333,302,2708,52522,Parachuting Penguins,San Ramon,Home School,False,False
+2384,302,2767,66292,CookieBots,Danville,Girl Scouts,False,False
+2400,302,2818,71427,Shark Masters,Pleasanton,Family/Community,False,False
+2351,302,2828,71771,Quantum Big Macs = Big Backs,Dublin,Family/Community,False,False
+2428,302,2830,71804,Astrobot,Mountain House,Family/Community,False,False
+2409,302,2862,74706,Hexa-Gears,Newark,Family/Community,False,False
+2363,302,2866,75126,Cyberx Mutants,Union City,Union City Robotics,False,False
+2281,302,2612,75564,Spidey Bots,Dublin,Family/Community,False,False
+2393,302,2879,76031,Builder Bots,Richmond,Family/Community,False,False
+2378,303,2675,17494,BioBots,Santa Clara,Cabrillo Middle School,False,False
+2285,303,2702,48793,Mountain House,Mountain House,Family/Community,False,False
+2339,303,2737,61139,Lightning Squad,Folsom,Family/Community,False,False
+2414,303,2781,68040,MH Quantum,Mountain House,Family/Community,False,False
+2482,303,2799,71252,CrossWired,Modesto,Big Valley Christian,False,False
+2477,303,2819,71435,Servo Dei,Ceres,Family/Community,False,False
+2328,303,2829,71772,Quantum (A to Z) Square,Dublin,Family/Community,False,False
+2458,303,2839,72684,ThunderBots,Mountain House,Family/Community,False,False
+2447,304,2713,53591,Tiger Robotics 2,San Francisco,Town School for Boys,False,False
+2426,304,2719,56271,BioClucks,Albany,Family/Community,False,False
+2379,304,2722,57382,RoboRise,Foster City,Family/Community,False,False
+2399,304,2820,71480,Westlake Robotics ,Oakland,Westlake Middle,False,False
+2403,304,2821,71481,Westlake Robotics Soar,Oakland,Westlake Middle,False,False
+2425,304,2606,75446,Bronco Bots,San Francisco,St Thomas More Elementary School,False,False
+2305,304,2622,75798,Shark Bytes,Cupertino,Family/Community,False,False
+2501,304,2633,76108,PinkOreos!,Sunnyvale,Family/Community,False,False
+2441,304,2972,76441,The Legends Foothill,Saratoga,Foothill Elementary,False,False
+2454,304,2975,77242,Tiger Robotics 8,SAN FRANCISCO,Town School for Boys,False,False
+2313,305,2658,2713,Error Executioners,Mountain View,Crittenden Middle School,False,False
+2336,305,2663,4978,The Loraxes,Santa Clara,Cabrillo Middle School,False,False
+2345,305,2666,7434,The Exploding Cucumbers,San Bruno,Nueva School,False,False
+2340,305,2671,12287,Canopy Coders,Mountain View,Crittenden Middle School,False,False
+2317,305,2677,25572,Team Monkeys,Santa Clara,Cabrillo Middle School,False,False
+2297,305,2678,25573,Sharknados,Santa Clara,Cabrillo Middle School,False,False
+2326,305,2720,56793,BCS Blue Team,Los Altos,Bullis Charter School N,False,False
+2282,305,2738,61932,BCS Gold Team,Los Altos,Bullis Charter School N,False,False
+2319,305,2739,61949,Ultraviolet,Cupertino,Family/Community,False,False
+2329,305,3019,67749,ML Infinity Bots,San Jose,Family/Community,False,False
+2310,305,2842,72905,Argo Cosmos,Saratoga,Argonaut Elementary,False,False
+2320,305,2847,72910,Argo Supernova,Saratoga,Argonaut Elementary,False,False
+2323,305,2857,73699,Cambrian Titans,San Jose,"Dartmouth Middle, Union Middle",False,False
+2277,305,2867,75128,Corrupted Robot,Fremont,Fremont First Robotics,False,False
+2337,305,2880,75887,CookieShark,Saratoga,Foothill Elementary,False,False
+2286,305,2630,76053,Nerd Herd,Mountain View,Family/Community,False,False
+2366,306,2659,2847,The Rootvis,Santa Clara,Cabrillo Middle School,False,False
+2369,306,2664,4979,Dirt Detectors,Santa Clara,Cabrillo Middle School,False,False
+2464,306,2669,9726,Biobots,Santa Clara,Monticello Academy,False,False
+2368,306,2672,17491,The Bioluminaries,Santa Clara,Cabrillo Middle School,False,False
+2398,306,2673,17492,Dashing Dachshunds,Santa Clara,Cabrillo Middle School,False,False
+2380,306,2731,60868,iBots,San Jose,Family/Community,False,False
+2314,306,2749,65258,CrypticButterflies,San Jose,Family/Community,False,False
+2418,306,2750,65319,DCADS Robo Cubs,Santa Clara,Don Callejon,False,False
+2334,306,2776,67056,Wavebots,Fremont,Family/Community,False,False
+2343,306,2779,67727,Thunderbolts,Fremont,Family/Community,False,False
+2435,306,2780,67854,Superstars,fremont,Family/Community,False,False
+2466,306,2856,73526,Evergreen Mangoes,San Jose,Family/Community,False,False
+2373,306,3007,73984,Cybert00th Tigers,Los Altos,Family/Community,False,False
+2385,306,2610,75521,The Bio Bots,Union City,Family/Community,False,False
+2362,306,2639,76208,VCES,San Jose,Valley Christian Elementary,False,False
+2381,306,2644,76258,Alpha Avengers,San Jose,Family/Community,False,False
+2394,306,2950,76524,Argo Metallics,Saratoga,Argonaut Elementary,False,False
+2387,306,2655,76762,BiomeBuddies,Palo Alto,Imagination Lab School,False,False
+2448,307,2891,7460,Tiger Robotics 4,San Francisco,Town School for Boys,False,False
+2449,307,2679,29151,Tiger Robotics 3,San Francisco,Town School for Boys,False,False
+2463,307,2687,37484,Nope,Piedmont,Piedmont Makers,False,False
+2450,307,2714,53592,Tiger Robotics 1,San Francisco,Town School for Boys,False,False
+2298,307,2730,60788,Sea Tractor,Saratoga,Saratoga Elementary School,False,False
+2303,307,2765,66219,CougarBots,Kentfield,Family/Community,False,False
+2490,307,2769,66668,Springer Legonauts,MOUNTAIN VIEW,Family/Community,False,False
+2383,307,2771,66764,Celsius and Beyond Lemons,San Francisco,Celsius and Beyond,False,False
+2330,307,2782,68202,Curious Earthlings,Fremont,Family/Community,False,False
+2451,307,2976,68218,Tiger Robotics 5,San Francisco,Town School for Boys,False,False
+2352,307,2791,70000,Bulldog Bots,Fremont,Family/Community,False,False
+2474,307,2825,71616,  dumbots,Saratoga,Saratoga Elementary,False,False
+2452,307,2977,72904,Tiger Robotics 6,San Francisco,Town School for Boys,False,False
+2375,307,2623,75803,Evolution Bots,Cupertino,Family/Community,False,False
+2457,307,2641,76238,Lego Legends,Campbell,Stratford School - Santa Clara Pomeroy,False,False
+2503,307,2643,76253,Biomes,San Jose,Family/Community,False,False
+2486,307,3071,76443,Robox,Saratoga,Foothill Elementary,False,False
+2453,307,2974,77241,Tiger Robotics 7,San Francisco,Town School for Boys,False,False
+2280,308,2660,2848,Glowbal Guardians ,Santa Clara,Cabrillo Middle School,False,False
+2295,308,2668,8560,ProGRAHAMers1,Mountain View,Graham Middle School,False,False
+2279,308,2676,25571,Hungry Hungry Hippos,Santa Clara,Cabrillo Middle School,False,False
+2287,308,2703,51196,Robo Rangers ,Milpitas,Family/Community,False,False
+2293,308,2732,60869,Techno Troopers,San Jose,Family/Community,False,False
+2299,308,2734,60958,Beach Bananas,Piedmont,Piedmont Makers,False,False
+2487,308,2762,65801,The Lego Ducks,Pleasanton,Family/Community,False,False
+2276,308,2772,66817,Reid-Hillview Airport Robotics,Sunnyvale,Family/Community,False,False
+2300,308,2835,72231,Thunderbird,Mountain View,Family/Community,False,False
+2278,308,2846,72909,Argo SIM,Saratoga,Argonaut Elementary,False,False
+2284,308,2609,75516,Eco Champions,"Santa Clara, CA",Family/Community,False,False
+2302,308,2886,76468,Rainforest Engineers,Cupertino,Family/Community,False,False
+2273,309,2892,10586,The Minifigs,Hillsborough,Nueva School,False,False
+2271,309,2893,10589,The DMV Carrots,Hillsborough,Nueva School,False,False
+2431,309,2715,54977,Menlo Park Narleaotters,Menlo Park,Family/Community,False,False
+2342,309,2729,60702,Robochickens,Berkeley,Family/Community,False,False
+2332,309,2748,65193,Quantum Bricks Bots,San Mateo,Family/Community,False,False
+2318,309,2932,67635,Mission LEGO Legends,Fremont,William Hopkins Junior High,False,False
+2327,309,3020,69118,Chickens in the Tree,Berkeley,Family/Community,False,False
+2377,309,3021,69281,Meow Machines,Berkeley,Family/Community,False,False
+2331,309,2844,72907,Argo RAVAgers,Saratoga,Argonaut Elementary,False,False
+2404,309,2859,74094,Cre8tors,Milpitas,Family/Community,False,False
+2446,309,2881,75317,TechTigers01,Santa Clara,Family/Community,False,False
+2283,309,2607,75450,Apex Beasts,San Carlos,Family/Community,False,False
+2355,309,2613,75626,BioBlitzers,Cupertino,Family/Community,False,False
+2374,309,2621,75778,San Mateo Roboteers,San Mateo,Family/Community,False,False
+2408,309,2628,75913,Technic Tyrants,San Ramon,Family/Community,False,False
+2421,309,2632,76087,Photon Forcer,Los Altos,Family/Community,False,False
+2422,309,2954,76260,MechaBots,Sunnyvale,Tessellations School,False,False
+2338,309,2957,77091,RogueRobots,Palo Alto,ULEAP,False,False
+2353,310,2661,4416,F1L Racers,Santa Clara,Cabrillo Middle School,False,False
+2470,310,2990,58666,Allstars Jaguars,San Jose,Allstars United Education Foundation,False,False
+2388,310,2725,60085,Lego Artisans,Cupertino,Family/Community,False,False
+2358,310,2745,65020,The Golden Huskies,Palo Alto,Family/Community,False,False
+2417,310,2783,68575,Titan-Botics,San Jose,"Santa Teresa Elementary, Stratford School - San Jose, Thornton Middle School, Patterson Elementary School",False,False
+2312,310,2789,69572,Aurafacts,San Ramon,Family/Community,False,False
+2292,310,2792,70148,TerraKnights,San Jose,Family/Community,False,False
+2288,310,2824,71606,Lego Legends,Fremont,Family/Community,False,False
+2427,310,2837,72540,Brickers,San Jose,Family/Community,False,False
+2335,310,2843,72906,Argo Leafy Cats,Saratoga,Argonaut Elementary,False,False
+2294,310,2845,72908,Argo RAD 2.0,Saratoga,Argonaut Elementary,False,False
+2356,310,2852,73068,Tracy Tech Titans,Tracy,Family/Community,False,False
+2434,310,2629,75933,The Square Roots,Los Gatos,Family/Community,False,False
+2344,310,2634,76109,Battle Bots,Fremont,Family/Community,False,False
+2316,310,2637,76187,TechnoElite,Mountain View,Family/Community,False,False
+2349,310,2640,76237,PentaBotz1,El Dorado Hills,"Sutter Middle, Winston Churchill Middle",False,False
+2401,310,2654,76717,Sapphire,Santa Clara,Stratford School - Santa Clara Pomeroy,False,False
+2396,310,2964,77156,Gear Grinders,Sunnyvale,Stratford Middle School,False,False
+2473,311,2930,5254,EPAGlow,East Palo Alto,Family/Community,False,False
+2361,311,2705,52363,TerraBytes,San Jose,Family/Community,False,False
+2376,311,2744,65018,Brickbots,Fremont,"Warm Springs Elementary, Family/Community",False,False
+2382,311,2773,66820,W Robotics,Cupertino,Leadways School,False,False
+2306,311,2833,72123,Tech Titans,San Jose,Family/Community,False,False
+2354,311,2848,72968,robojets,Fremont,Family/Community,False,False
+2296,311,2860,74190,Vulcan,Mountain View,Family/Community,False,False
+2291,311,2942,75400,Mission Possible,Fremont,Family/Community,False,False
+2301,311,2611,75555,The Block Busters,Fremont,Family/Community,False,False
+2364,311,2620,75703,BioBots,San Jose,Family/Community,False,False
+2370,311,2625,75834,HexForge,San Jose,Family/Community,False,False
+2367,311,2647,76476,Lego Minions,SAN JOSE,Family/Community,False,False
+2275,312,2665,7052,BioBees,San Francisco,St. Gabriel School,False,False
+2272,312,2667,7453,Harmonic Hummingbirds,San Francisco,St. Gabriel School,False,False
+2322,312,2694,40997,Denman Robotics,San Francisco,James Denman Middle School,False,False
+2325,312,2728,60507,Team Prime,Mountain House,Family/Community,False,False
+2315,312,2741,64638,Brain Bots,San Jose,Family/Community,False,False
+2436,312,2763,66137,Robo Pets - SBR,Sunnyvale,Family/Community,False,False
+2437,312,2793,70221,Hydrobots - SBR,Sunnyvale,Family/Community,False,False
+2357,312,3023,71598,Bobstormers,San Jose,Family/Community,False,False
+2460,312,2834,72207,Digital Circuits,San Francisco,St Cecilia School,False,False
+2438,312,2937,72371,Blue Macaws - SBR,Sunnyvale,Family/Community,False,False
+2439,312,2970,72379,Bamboo Bots - SBR,Sunnyvale,Family/Community,False,False
+2461,312,2849,72979,Space Invaders,San Francisco,St Cecilia School,False,False
+2472,312,2851,73059,LegoBots,Cupertino,Family/Community,False,False
+2440,312,2938,75135,Robotic Dragons - SBR,Sunnyvale,Family/Community,False,False
+2445,312,2635,76167,THE Bots,Los Gatos,Family/Community,False,False
+2308,313,2727,60502,CodeBreakerz,San Ramon,Home School,False,False
+2386,313,2931,60514,CodeMasterz,San Ramon,Family/Community,False,False
+2350,313,2754,65685,Existential BREAD (65685),San Leandro,Piedmont Makers,False,False
+2420,313,2764,66163,Dino Nuggets (Ketchup),Walnut Creek,Family/Community,False,False
+2488,313,2770,66756,Cryptobots,Fremont,Family/Community,False,False
+2489,313,2785,69000,King Khai Robotics,Alameda,Family/Community,False,False
+2347,313,2786,69015,Quantum Tacocats,Dublin,Family/Community,False,False
+2432,313,2827,71748,Volt Vipers,San Jose,Family/Community,False,False
+2274,313,2836,72257,Lego Benders,Fremont,Family/Community,False,False
+2321,313,2855,73516,Dino Nuggets (BBQ),Walnut Creek,Family/Community,False,False
+2346,313,2861,74260,EcoSpark,Fremount,"Mission San Jose Elementary, William Hopkins Junior High",False,False
+2372,313,3038,75563,Team AVA,Dublin,Family/Community,False,False
+2471,313,3028,76254,Chocolate Frogs,Cupertino,Family/Community,False,False
+2444,313,2956,77089,Team Ocean Reef,Milpitas,Family/Community,False,False
+2307,314,2965,4506,Techno Cavs,Sacramento,Sacramento Country Day School,False,False
+2497,314,2704,52305,Master Oogway,Pleasanton,Family/Community,False,False
+2500,314,2996,61351,RRR Rockets,Lathrop,Family/Community,False,False
+2412,314,2743,64898,Circuit Breakers,Tracy,Family/Community,False,False
+2478,314,2768,66342,CheddarRaptors,El Dorado Hills,"Lakeview Elementary, Family/Community",False,False
+2499,314,2777,67074,Rad_Robos,Roseville,"Granite Oaks Middle, Paso Verde, Natomas Pacific Pathways Prep Middle",False,False
+2411,314,2838,72683,Team Samurai,Folsom,Family/Community,False,False
+2360,314,2840,72699,Fantastic Four,Fremont,Fred E. Weibel Elementary,False,False
+2430,314,2858,73742,Sphere Scavengers,Folsom,Family/Community,False,False
+2498,314,2614,75631,Master Oogway,Pleasanton,Family/Community,False,False
+2324,314,2624,75809,CyberBots,San Jose,Family/Community,False,False
+2492,314,2922,75874,ABotTime,Mountain House,Family/Community,False,False
+2476,314,2627,75882,Rainforest Rangers,Folsom,Family/Community,False,False
+2483,315,2907,600061, Blitz Bots ,Sunnyvale,Stratford Middle School,False,False
 2392,315,2926,600072,Master Builders,Santa Clara,"Stratford Middle School, Harker",False,False
+2433,315,2908,600121,DCADS Robo Cubs,Santa Clara,Don Callejon,False,False
+2465,315,2910,600178,Gear Grinders,Fremont,Family/Community,False,False
 2415,315,2915,600331,RoboNova,Fremont,Family/Community,False,False
-2423,315,2919,600480,Relic Raiders,San Jose,Bret Harte Middle,False,False
+2462,315,2941,600445,SaveTheWorld2027,Fremont,John M. Horner Middle,False,False
+2423,315,2919,600480,Mike Wazowskis,San Jose,Bret Harte Middle,False,False
 2405,315,2921,600599,Megabytes,San Jose,Family/Community,False,False
 2413,315,2929,600622,WEBBS,Sunnyvale,Family/Community,False,False
 2424,316,2903,600033,CodeBreakerz,San Ramon,Home School,False,False
+2459,316,2939,600037,Robotic HMS,Pleasanton,Family/Community,False,False
+2475,316,2906,600057,Pleasanton Panthers,Pleasanton,Family/Community,False,False
 2416,316,2912,600225,brick-o-brainiacs pioneers,Tracy,Family/Community,False,False
-2410,316,2991,600367,Brickheads019,Half Moon Bay,Boys & Girls Clubs of America,False,False
+2491,316,2916,600344,Panda Bots!,Sunnyvale,Family/Community,False,False
+2479,316,2945,600346,TroBots 1,Burlingame,Burlingame Intermediate,False,False
+2410,316,2991,600367,Tsunamis,Half Moon Bay,Boys & Girls Clubs of America,False,False
 2406,316,2917,600421,Milpitas MechaMinds,Milpitas,"Marshall Pomeroy Elementary, Curtner Elementary",False,False
+2467,316,2918,600444,Machu Pikachu2,San Francisco,Lilienthal (Claire) Elementary,False,False
+2480,316,2997,600743,TroBots - Team 2,Burlingame,Burlingame Intermediate,False,False
+2496,317,2798,71232,Aura100%,San Jose,Family/Community,False,False
+2495,317,2646,76308,Eco Explorers,San Jose,Family/Community,False,False

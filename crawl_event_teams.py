@@ -93,7 +93,7 @@ def get_target_events():
 
     # Fallback to standard 301..314 range if needed
     if not events:
-        events = [{"id": i, "name": f"Event {i}"} for i in range(301, 315)]
+        events = [{"id": i, "name": f"Event {i}"} for i in range(301, 325)]
 
     return events
 

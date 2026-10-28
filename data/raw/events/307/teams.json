@@ -1,4 +1,221 @@
 {
-  "count": 0,
-  "results": []
+  "count": 18,
+  "results": [
+    {
+      "id": 2448,
+      "team": {
+        "id": 2891,
+        "number": 7460,
+        "name": "Tiger Robotics 4",
+        "city": "San Francisco",
+        "org_name": "Town School for Boys"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2449,
+      "team": {
+        "id": 2679,
+        "number": 29151,
+        "name": "Tiger Robotics 3",
+        "city": "San Francisco",
+        "org_name": "Town School for Boys"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2463,
+      "team": {
+        "id": 2687,
+        "number": 37484,
+        "name": "Nope",
+        "city": "Piedmont",
+        "org_name": "Piedmont Makers"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2450,
+      "team": {
+        "id": 2714,
+        "number": 53592,
+        "name": "Tiger Robotics 1",
+        "city": "San Francisco",
+        "org_name": "Town School for Boys"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2298,
+      "team": {
+        "id": 2730,
+        "number": 60788,
+        "name": "Sea Tractor",
+        "city": "Saratoga",
+        "org_name": "Saratoga Elementary School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2303,
+      "team": {
+        "id": 2765,
+        "number": 66219,
+        "name": "CougarBots",
+        "city": "Kentfield",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2490,
+      "team": {
+        "id": 2769,
+        "number": 66668,
+        "name": "Springer Legonauts",
+        "city": "MOUNTAIN VIEW",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2383,
+      "team": {
+        "id": 2771,
+        "number": 66764,
+        "name": "Celsius and Beyond Lemons",
+        "city": "San Francisco",
+        "org_name": "Celsius and Beyond"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2330,
+      "team": {
+        "id": 2782,
+        "number": 68202,
+        "name": "Curious Earthlings",
+        "city": "Fremont",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2451,
+      "team": {
+        "id": 2976,
+        "number": 68218,
+        "name": "Tiger Robotics 5",
+        "city": "San Francisco",
+        "org_name": "Town School for Boys"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2352,
+      "team": {
+        "id": 2791,
+        "number": 70000,
+        "name": "Bulldog Bots",
+        "city": "Fremont",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2474,
+      "team": {
+        "id": 2825,
+        "number": 71616,
+        "name": "  dumbots",
+        "city": "Saratoga",
+        "org_name": "Saratoga Elementary"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2452,
+      "team": {
+        "id": 2977,
+        "number": 72904,
+        "name": "Tiger Robotics 6",
+        "city": "San Francisco",
+        "org_name": "Town School for Boys"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2375,
+      "team": {
+        "id": 2623,
+        "number": 75803,
+        "name": "Evolution Bots",
+        "city": "Cupertino",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2457,
+      "team": {
+        "id": 2641,
+        "number": 76238,
+        "name": "Lego Legends",
+        "city": "Campbell",
+        "org_name": "Stratford School - Santa Clara Pomeroy"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2503,
+      "team": {
+        "id": 2643,
+        "number": 76253,
+        "name": "Biomes",
+        "city": "San Jose",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2486,
+      "team": {
+        "id": 3071,
+        "number": 76443,
+        "name": "Robox",
+        "city": "Saratoga",
+        "org_name": "Foothill Elementary"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2453,
+      "team": {
+        "id": 2974,
+        "number": 77241,
+        "name": "Tiger Robotics 7",
+        "city": "San Francisco",
+        "org_name": "Town School for Boys"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    }
+  ]
 }

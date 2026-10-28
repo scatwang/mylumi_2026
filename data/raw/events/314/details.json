@@ -6,7 +6,7 @@
   "program_abbreviation": "fll_challenge",
   "description": "",
   "capacity": 18,
-  "total_registered": 7,
+  "total_registered": 13,
   "level": {
     "id": 166,
     "name": "NorCal FLL Founders Edition 2026 Event Level",
@@ -24,8 +24,8 @@
   "status_v2": "open",
   "event_day_phase": "check_in",
   "get_event_day_phase_display": "Check-in / Pre-start",
-  "registered": 6,
-  "total_reserved": 1,
+  "registered": 13,
+  "total_reserved": 0,
   "start_time": "2026-11-15T08:00:00-08:00",
   "end_time": "2026-11-15T18:00:00-08:00",
   "all_details": [
@@ -60,16 +60,21 @@
   "website_uri": "/en/event/314/",
   "volunteer_website": "https://mylumi.playingatlearning.org/en/event/314/#volunteer",
   "team_stats": {
-    "teams": 7,
-    "students": 32,
+    "teams": 13,
+    "students": 75,
     "cities": [
       "sacramento",
+      "pleasanton",
+      "lathrop",
       "tracy",
+      "el dorado hills",
+      "roseville",
       "folsom",
       "fremont",
-      "san jose"
+      "san jose",
+      "mountain house"
     ],
-    "rookies": 1
+    "rookies": 4
   },
   "event_day_visible": false,
   "season_public": {

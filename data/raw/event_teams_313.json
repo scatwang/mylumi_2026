@@ -1,7 +1,7 @@
 {
   "event_id": 313,
   "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - BASIS Independent School, Dublin",
-  "count": 10,
+  "count": 14,
   "teams": [
     {
       "id": 2308,
@@ -46,6 +46,30 @@
         "number": 66163,
         "name": "Dino Nuggets (Ketchup)",
         "city": "Walnut Creek",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2488,
+      "team": {
+        "id": 2770,
+        "number": 66756,
+        "name": "Cryptobots",
+        "city": "Fremont",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2489,
+      "team": {
+        "id": 2785,
+        "number": 69000,
+        "name": "King Khai Robotics",
+        "city": "Alameda",
         "org_name": "Family/Community"
       },
       "advancing_to_next_level": false,
@@ -118,6 +142,30 @@
         "number": 75563,
         "name": "Team AVA",
         "city": "Dublin",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2471,
+      "team": {
+        "id": 3028,
+        "number": 76254,
+        "name": "Chocolate Frogs",
+        "city": "Cupertino",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2444,
+      "team": {
+        "id": 2956,
+        "number": 77089,
+        "name": "Team Ocean Reef",
+        "city": "Milpitas",
         "org_name": "Family/Community"
       },
       "advancing_to_next_level": false,

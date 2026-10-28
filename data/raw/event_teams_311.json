@@ -1,8 +1,20 @@
 {
   "event_id": 311,
   "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - Girl Scouts at EPA Center, East Palo Alto",
-  "count": 15,
+  "count": 12,
   "teams": [
+    {
+      "id": 2473,
+      "team": {
+        "id": 2930,
+        "number": 5254,
+        "name": "EPAGlow",
+        "city": "East Palo Alto",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
     {
       "id": 2361,
       "team": {
@@ -35,18 +47,6 @@
         "name": "W Robotics",
         "city": "Cupertino",
         "org_name": "Leadways School"
-      },
-      "advancing_to_next_level": false,
-      "advancing_wait_list": false
-    },
-    {
-      "id": 2397,
-      "team": {
-        "id": 2798,
-        "number": 71232,
-        "name": "Aura100%",
-        "city": "San Jose",
-        "org_name": "Family/Community"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false
@@ -112,30 +112,6 @@
       "advancing_wait_list": false
     },
     {
-      "id": 2311,
-      "team": {
-        "id": 2614,
-        "number": 75631,
-        "name": "Master Oogway",
-        "city": "Pleasanton",
-        "org_name": "Family/Community"
-      },
-      "advancing_to_next_level": false,
-      "advancing_wait_list": false
-    },
-    {
-      "id": 2429,
-      "team": {
-        "id": 3014,
-        "number": 75632,
-        "name": "F1FIFA",
-        "city": "San Jose",
-        "org_name": "Family/Community"
-      },
-      "advancing_to_next_level": false,
-      "advancing_wait_list": false
-    },
-    {
       "id": 2364,
       "team": {
         "id": 2620,
@@ -153,18 +129,6 @@
         "id": 2625,
         "number": 75834,
         "name": "HexForge",
-        "city": "San Jose",
-        "org_name": "Family/Community"
-      },
-      "advancing_to_next_level": false,
-      "advancing_wait_list": false
-    },
-    {
-      "id": 2402,
-      "team": {
-        "id": 2646,
-        "number": 76308,
-        "name": "Eco Explorers",
         "city": "San Jose",
         "org_name": "Family/Community"
       },

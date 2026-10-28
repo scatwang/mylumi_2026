@@ -1,8 +1,20 @@
 {
   "event_id": 301,
   "event_name": "2026 NorCal FLL Challenge BIOGLOW QT – St. Martin of Tours, San Jose",
-  "count": 10,
+  "count": 14,
   "teams": [
+    {
+      "id": 2502,
+      "team": {
+        "id": 2657,
+        "number": 461,
+        "name": "Terminatorz",
+        "city": "Morgan Hill",
+        "org_name": "Britton Middle School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
     {
       "id": 2290,
       "team": {
@@ -20,7 +32,7 @@
       "team": {
         "id": 2674,
         "number": 17493,
-        "name": "17493",
+        "name": "Johnson",
         "city": "Santa Clara",
         "org_name": "Cabrillo Middle School"
       },
@@ -35,6 +47,30 @@
         "name": "SuperChargers ",
         "city": "San Jose",
         "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2455,
+      "team": {
+        "id": 2733,
+        "number": 60956,
+        "name": "Guardians of the Galax-trees",
+        "city": "San Jose",
+        "org_name": "St Martin of Tours School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2456,
+      "team": {
+        "id": 2736,
+        "number": 60987,
+        "name": "Freshly Minted Freedom Glow Frogs",
+        "city": "San Jose",
+        "org_name": "St Martin of Tours School"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false
@@ -71,6 +107,18 @@
         "name": "TechnoTigers",
         "city": "Mountain View",
         "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2481,
+      "team": {
+        "id": 3003,
+        "number": 76444,
+        "name": "Blue Bots",
+        "city": "Saratoga",
+        "org_name": "Foothill Elementary"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false

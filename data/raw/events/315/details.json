@@ -1,12 +1,12 @@
 {
   "id": 315,
-  "name": "2026 NorCal FLL FUTURE BIOGLOW Event - NOV 22 The Play Space, San Jose",
+  "name": "2026 NorCal FLL 6-8 FUTURE BIOGLOW Event - NOV 22 The Play Space, San Jose",
   "season": "2026 - BIOGLOW (Future 6-8)",
   "program": "FIRST LEGO League: Future Edition 6-8",
   "program_abbreviation": "fll68",
   "description": "",
   "capacity": 12,
-  "total_registered": 6,
+  "total_registered": 9,
   "level": {
     "id": 173,
     "name": "NorCal FLL Future 6-8 Edition 2026 Event Level",
@@ -24,7 +24,7 @@
   "status_v2": "open",
   "event_day_phase": "check_in",
   "get_event_day_phase_display": "Check-in / Pre-start",
-  "registered": 6,
+  "registered": 9,
   "total_reserved": 0,
   "start_time": "2026-11-22T08:00:00-08:00",
   "end_time": "2026-11-22T18:00:00-08:00",
@@ -45,15 +45,15 @@
   "website_uri": "/en/event/315/",
   "volunteer_website": "https://mylumi.playingatlearning.org/en/event/315/#volunteer",
   "team_stats": {
-    "teams": 6,
-    "students": 41,
+    "teams": 9,
+    "students": 56,
     "cities": [
+      "sunnyvale",
       "santa clara",
       "fremont",
-      "san jose",
-      "sunnyvale"
+      "san jose"
     ],
-    "rookies": 6
+    "rookies": 9
   },
   "event_day_visible": false,
   "season_public": {
