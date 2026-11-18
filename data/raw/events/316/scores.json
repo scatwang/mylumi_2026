@@ -1,6 +1,7 @@
 {
   "status": "ok",
   "scores": [],
-  "number_of_rounds": null,
-  "show_results": false
+  "number_of_rounds": 3,
+  "show_results": false,
+  "show_gp": false
 }

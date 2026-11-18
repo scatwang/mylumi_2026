@@ -1,4 +1,1029 @@
 {
   "status": "ok",
-  "schedules": null
+  "schedules": {
+    "match_headers": [
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table"
+    ],
+    "judging_area_headers": [
+      "Judging"
+    ],
+    "judging_headers": [
+      "#",
+      "Time",
+      "Room"
+    ],
+    "teams": [
+      {
+        "number": 461,
+        "name": "Terminatorz",
+        "matches": [
+          {
+            "number": 7,
+            "start_time_display": "2026-11-07 10:30:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": true
+          },
+          {
+            "number": 9,
+            "start_time_display": "2026-11-07 11:00:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 19,
+            "start_time_display": "2026-11-07 13:40:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 28,
+            "start_time_display": "2026-11-07 15:30:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-07 11:45:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 10585,
+        "name": "Creative Cookies",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-07 09:30:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": true
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-07 11:35:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-07 13:10:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 23,
+            "start_time_display": "2026-11-07 14:40:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-07 10:15:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 17493,
+        "name": "Johnson",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-07 09:15:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": true
+          },
+          {
+            "number": 14,
+            "start_time_display": "2026-11-07 11:55:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-07 13:10:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 22,
+            "start_time_display": "2026-11-07 14:30:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-07 10:15:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 56993,
+        "name": "SuperChargers ",
+        "matches": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-07 10:05:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": true
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-07 11:45:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 18,
+            "start_time_display": "2026-11-07 13:30:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 26,
+            "start_time_display": "2026-11-07 15:10:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-07 11:00:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 60956,
+        "name": "Guardians of the Galax-trees",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-07 09:45:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": true
+          },
+          {
+            "number": 8,
+            "start_time_display": "2026-11-07 10:50:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 19,
+            "start_time_display": "2026-11-07 13:40:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 22,
+            "start_time_display": "2026-11-07 14:30:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-07 11:45:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 60987,
+        "name": "Freshly Minted Freedom Glow Frogs",
+        "matches": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-07 10:05:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": true
+          },
+          {
+            "number": 8,
+            "start_time_display": "2026-11-07 10:50:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 21,
+            "start_time_display": "2026-11-07 14:00:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 25,
+            "start_time_display": "2026-11-07 15:00:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-07 13:00:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 66280,
+        "name": "DELTABOTS",
+        "matches": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-07 10:20:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": true
+          },
+          {
+            "number": 14,
+            "start_time_display": "2026-11-07 11:55:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 18,
+            "start_time_display": "2026-11-07 13:30:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 27,
+            "start_time_display": "2026-11-07 15:20:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-07 11:00:00-08:00",
+            "room_name": "GREEN POD 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 68707,
+        "name": "Scuttle Budders",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-07 09:30:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": true
+          },
+          {
+            "number": 9,
+            "start_time_display": "2026-11-07 11:00:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 20,
+            "start_time_display": "2026-11-07 13:50:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 24,
+            "start_time_display": "2026-11-07 14:50:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-07 13:00:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 71033,
+        "name": "TechnoTigers",
+        "matches": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-07 09:55:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": true
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-07 11:45:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 17,
+            "start_time_display": "2026-11-07 13:20:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 25,
+            "start_time_display": "2026-11-07 15:00:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-07 11:00:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 76444,
+        "name": "Blue Bots",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-07 09:15:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": true
+          },
+          {
+            "number": 10,
+            "start_time_display": "2026-11-07 11:10:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 20,
+            "start_time_display": "2026-11-07 13:50:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 23,
+            "start_time_display": "2026-11-07 14:40:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-07 11:45:00-08:00",
+            "room_name": "GREEN POD 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 76623,
+        "name": "Climate Crew",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-07 09:45:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": true
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-07 11:35:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 17,
+            "start_time_display": "2026-11-07 13:20:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 24,
+            "start_time_display": "2026-11-07 14:50:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-07 10:15:00-08:00",
+            "room_name": "GREEN POD 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 76624,
+        "name": "Aqua Alliance ",
+        "matches": [
+          {
+            "number": 7,
+            "start_time_display": "2026-11-07 10:30:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": true
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-07 11:20:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-07 13:00:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 27,
+            "start_time_display": "2026-11-07 15:20:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-07 13:45:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 77135,
+        "name": "Mecha Whales",
+        "matches": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-07 10:20:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": true
+          },
+          {
+            "number": 10,
+            "start_time_display": "2026-11-07 11:10:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-07 13:00:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 28,
+            "start_time_display": "2026-11-07 15:30:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-07 13:45:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 77162,
+        "name": "Coding Wolves",
+        "matches": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-07 09:55:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": true
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-07 11:20:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 21,
+            "start_time_display": "2026-11-07 14:00:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 26,
+            "start_time_display": "2026-11-07 15:10:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-07 13:00:00-08:00",
+            "room_name": "GREEN POD 3",
+            "length": 30
+          }
+        ]
+      }
+    ],
+    "areas": [
+      {
+        "name": "Judging",
+        "table_header_class": "violet-300",
+        "rooms": [
+          {
+            "name": "YELLOW POD 1"
+          },
+          {
+            "name": "RED POD 2"
+          },
+          {
+            "name": "GREEN POD 3"
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time": "2026-11-07 10:15:00-08:00",
+            "length": 30,
+            "rooms": [
+              "17493",
+              "10585",
+              "76623"
+            ]
+          },
+          {
+            "number": 2,
+            "start_time": "2026-11-07 11:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "71033",
+              "56993",
+              "66280"
+            ]
+          },
+          {
+            "number": 3,
+            "start_time": "2026-11-07 11:45:00-08:00",
+            "length": 30,
+            "rooms": [
+              "461",
+              "60956",
+              "76444"
+            ]
+          },
+          {
+            "number": 4,
+            "start_time": "2026-11-07 13:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "68707",
+              "60987",
+              "77162"
+            ]
+          },
+          {
+            "number": 5,
+            "start_time": "2026-11-07 13:45:00-08:00",
+            "length": 30,
+            "rooms": [
+              "76624",
+              "77135",
+              ""
+            ]
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "id": 1201,
+        "name": "RED TABLE A"
+      },
+      {
+        "id": 1202,
+        "name": "BLUE TABLE B"
+      }
+    ],
+    "matches": [
+      {
+        "number": 1,
+        "start_time": "2026-11-07 09:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76444 - Blue Bots",
+          "#17493 - Johnson"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 2,
+        "start_time": "2026-11-07 09:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#68707 - Scuttle Budders",
+          "#10585 - Creative Cookies"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 3,
+        "start_time": "2026-11-07 09:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60956 - Guardians of the Galax-trees",
+          "#76623 - Climate Crew"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 4,
+        "start_time": "2026-11-07 09:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#77162 - Coding Wolves",
+          "#71033 - TechnoTigers"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 5,
+        "start_time": "2026-11-07 10:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60987 - Freshly Minted Freedom Glow Frogs",
+          "#56993 - SuperChargers "
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 6,
+        "start_time": "2026-11-07 10:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#77135 - Mecha Whales",
+          "#66280 - DELTABOTS"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 7,
+        "start_time": "2026-11-07 10:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76624 - Aqua Alliance ",
+          "#461 - Terminatorz"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 8,
+        "start_time": "2026-11-07 10:50:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60956 - Guardians of the Galax-trees",
+          "#60987 - Freshly Minted Freedom Glow Frogs"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 9,
+        "start_time": "2026-11-07 11:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#68707 - Scuttle Budders",
+          "#461 - Terminatorz"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 10,
+        "start_time": "2026-11-07 11:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#77135 - Mecha Whales",
+          "#76444 - Blue Bots"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 11,
+        "start_time": "2026-11-07 11:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#77162 - Coding Wolves",
+          "#76624 - Aqua Alliance "
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 12,
+        "start_time": "2026-11-07 11:35:00-08:00",
+        "length": 10,
+        "tables": [
+          "#10585 - Creative Cookies",
+          "#76623 - Climate Crew"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 13,
+        "start_time": "2026-11-07 11:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71033 - TechnoTigers",
+          "#56993 - SuperChargers "
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 14,
+        "start_time": "2026-11-07 11:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66280 - DELTABOTS",
+          "#17493 - Johnson"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 15,
+        "start_time": "2026-11-07 13:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76624 - Aqua Alliance ",
+          "#77135 - Mecha Whales"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 16,
+        "start_time": "2026-11-07 13:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#17493 - Johnson",
+          "#10585 - Creative Cookies"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 17,
+        "start_time": "2026-11-07 13:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76623 - Climate Crew",
+          "#71033 - TechnoTigers"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 18,
+        "start_time": "2026-11-07 13:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#56993 - SuperChargers ",
+          "#66280 - DELTABOTS"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 19,
+        "start_time": "2026-11-07 13:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#461 - Terminatorz",
+          "#60956 - Guardians of the Galax-trees"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 20,
+        "start_time": "2026-11-07 13:50:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76444 - Blue Bots",
+          "#68707 - Scuttle Budders"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 21,
+        "start_time": "2026-11-07 14:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60987 - Freshly Minted Freedom Glow Frogs",
+          "#77162 - Coding Wolves"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 22,
+        "start_time": "2026-11-07 14:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#17493 - Johnson",
+          "#60956 - Guardians of the Galax-trees"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 23,
+        "start_time": "2026-11-07 14:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#10585 - Creative Cookies",
+          "#76444 - Blue Bots"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 24,
+        "start_time": "2026-11-07 14:50:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76623 - Climate Crew",
+          "#68707 - Scuttle Budders"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 25,
+        "start_time": "2026-11-07 15:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71033 - TechnoTigers",
+          "#60987 - Freshly Minted Freedom Glow Frogs"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 26,
+        "start_time": "2026-11-07 15:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#56993 - SuperChargers ",
+          "#77162 - Coding Wolves"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 27,
+        "start_time": "2026-11-07 15:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66280 - DELTABOTS",
+          "#76624 - Aqua Alliance "
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 28,
+        "start_time": "2026-11-07 15:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#461 - Terminatorz",
+          "#77135 - Mecha Whales"
+        ],
+        "round": "3",
+        "practice": false
+      }
+    ]
+  },
+  "schedule_config": {
+    "last_updated": "2026-11-04 20:02:56.158112+00:00",
+    "revision": 1
+  },
+  "season_flags": {
+    "is_fll_challenge": true
+  },
+  "teams_with_results": [
+    2304,
+    2371,
+    2309,
+    2502,
+    2341,
+    2348,
+    2481,
+    2290,
+    2419,
+    2289,
+    2389,
+    2455,
+    2456,
+    2395
+  ]
 }

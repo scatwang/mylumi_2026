@@ -34,21 +34,165 @@
       "detail_type": "rg_tables",
       "get_detail_type_display": "Robot Game",
       "title": "Robot Game Tables",
-      "description": "This event will have <strong>TBD</strong> pairs of Robot Game tables."
+      "description": "This event will have <strong>1</strong> pair of Robot Game tables."
     },
     {
       "id": null,
       "detail_type": "judging_lanes",
       "get_detail_type_display": "Judging",
       "title": "Judging Pods",
-      "description": "This event will have <strong>TBD</strong> Judging Pods "
+      "description": "This event will have <strong>3</strong> Judging Pods "
     }
   ],
   "downloads": [],
   "web_links": [],
-  "agenda_group": null,
+  "agenda_group": 120,
   "agenda_items": [],
-  "public_agenda_items": [],
+  "public_agenda_items": [
+    {
+      "id": 3787,
+      "title": "Doors open for key volunteers",
+      "description": "",
+      "start_time": "07:30:00",
+      "end_time": "07:55:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 3788,
+      "title": "Lead Coach - Check-in Team & Team Setup Pit Area",
+      "description": "Must show a copy of the current FIRST Team Roster for check-in; Person checking in the team must be an Adult listed on the roster (with a completed online consent and release waiver).   After checking in the team,  this adult will help the team get their pit area all setup.  Typically this is one of the two Lead Coaches for the team.   It is not the same person that is attending the Coaches Meeting.",
+      "start_time": "08:00:00",
+      "end_time": "08:30:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 3789,
+      "title": "Coaches Meeting",
+      "description": "A 2nd Adult from each team will meet with the Tournament Director, Judge Advisor and Head Referee.  The Judge Advisor will cover any Judging questions.The Head Referee will answer Robot Game questions.  The Tournament Director go through any site specific announcement or reminders.  Typically this is one of the Lead Coaches but is not the same person as checking in the team.  This adult does not need to be listed on the FIRST Team Roster.",
+      "start_time": "08:15:00",
+      "end_time": "08:40:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 3790,
+      "title": "Referee Volunteers Arrive",
+      "description": "Game Referees must be in place by this time.   If possible they are welcome to attend the Coaches Meeting",
+      "start_time": "08:30:00",
+      "end_time": "08:45:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 3791,
+      "title": "Opening Ceremony",
+      "description": "All attend",
+      "start_time": "08:45:00",
+      "end_time": "09:00:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 3792,
+      "title": "Judge Volunteers Arrive",
+      "description": "Judges must have arrived by this time at the latest.",
+      "start_time": "09:00:00",
+      "end_time": "09:15:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 3793,
+      "title": "Pits Open to Public",
+      "description": "",
+      "start_time": "09:00:00",
+      "end_time": "15:30:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 3794,
+      "title": "Robot Game Matches & Judging",
+      "description": "",
+      "start_time": "09:15:00",
+      "end_time": "15:45:00",
+      "location": "",
+      "display_activities": true,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 3795,
+      "title": "Lunch Break",
+      "description": "",
+      "start_time": "12:15:00",
+      "end_time": "12:55:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 3796,
+      "title": "Pit Cleanup / Tear Down",
+      "description": "Teams should pick up belongings and clean up their pit area.",
+      "start_time": "15:45:00",
+      "end_time": "16:00:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 3797,
+      "title": "Host Fun Activity  (TBA)",
+      "description": "Watch for announcements of what fun activities that the tournament has planned.  Note that this time may be shortened if the judges finish their deliberations quickly",
+      "start_time": "16:00:00",
+      "end_time": "16:45:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 3798,
+      "title": "Closing Ceremony",
+      "description": "All attend -  Each team will receive their team participation pin in closing ceremony.   Note this could be earlier than the posted time if the Judges finish their decisions earlier than plan",
+      "start_time": "16:45:00",
+      "end_time": "17:00:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 3799,
+      "title": "Award Ceremony",
+      "description": "All attend -  note this could be earlier than the posted time if the Judges finish their decisions earlier than plan",
+      "start_time": "17:00:00",
+      "end_time": "17:30:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    }
+  ],
   "venue": {
     "name": "EPA Center",
     "city": "East Palo Alto",
@@ -61,7 +205,7 @@
   "volunteer_website": "https://mylumi.playingatlearning.org/en/event/311/#volunteer",
   "team_stats": {
     "teams": 12,
-    "students": 72,
+    "students": 75,
     "cities": [
       "east palo alto",
       "san jose",
@@ -72,6 +216,7 @@
     "rookies": 5
   },
   "event_day_visible": false,
+  "event_in_progress": false,
   "season_public": {
     "id": 109,
     "info": {

@@ -963,7 +963,7 @@
 
       <div class="header-season-tag">
         <span class="live-dot"></span>
-        <span id="data-updated-label">17 场分站赛 · 218 支已报队伍</span>
+        <span id="data-updated-label">18 场分站赛 · 234 支已报队伍</span>
       </div>
     </div>
   </header>
@@ -971,18 +971,34 @@
   <main class="app-main">
     <!-- Top Event Selection Matrix Table Panel -->
     <div class="events-matrix-card">
-      <div class="events-matrix-header">
+      <div class="events-matrix-header" style="flex-wrap: wrap; gap: 12px;">
         <div>
-          <h2 style="font-family: var(--font-heading); font-size: 1.18rem; font-weight: 700; color: #fff; display: flex; align-items: center; gap: 8px;">
+          <h2 style="font-family: var(--font-heading); font-size: 1.18rem; font-weight: 700; color: #fff; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
             <span>🎯 选择目标比赛分站 (Select Tournament Division)</span>
-            <span style="font-size: 0.8rem; font-weight: normal; color: var(--text-dim);">（点击表格任意行即可即时钻取该场比赛专属参赛队与阵容）</span>
+            <span style="font-size: 0.78rem; font-weight: 500; padding: 2px 10px; border-radius: 999px; background: rgba(250, 204, 21, 0.14); color: #fde047; border: 1px solid rgba(250, 204, 21, 0.35);">
+              📐 晋级名额规则 (>30%): 8-10队→3席 · 11-13队→4席 · 14-16队→5席 · 17-18队→6席
+            </span>
           </h2>
           <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 3px;" id="matrixSubSummary">
-            当前涵盖全部 17 场分站赛 · 实时对比比赛日期、参赛队数量、队伍构成、历史高分与获奖荣誉
+            当前涵盖全部 18 场分站赛 · 实时对比比赛日期、总决赛赛区、参赛队数量、晋级名额、队伍构成与历史高分
           </div>
         </div>
-        <div style="display: flex; gap: 10px; align-items: center;">
-          <input type="text" id="eventMatrixSearch" class="search-input" style="padding: 6px 14px; font-size: 0.82rem; width: 230px;" placeholder="筛选分站城市/场馆..." oninput="handleMatrixSearch(this.value)">
+        <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+          <div style="display: flex; gap: 6px; flex-wrap: wrap;" id="matrixChampFilterGroup">
+            <button class="btn-filter-toggle active" data-champ="ALL" onclick="handleMatrixChampFilter('ALL')" style="padding: 5px 11px; font-size: 0.78rem;">
+              🏆 全部赛区 (18)
+            </button>
+            <button class="btn-filter-toggle" data-champ="crane" onclick="handleMatrixChampFilter('crane')" style="padding: 5px 11px; font-size: 0.78rem; border-color: rgba(244,114,182,0.4);" title="NorCal Delta Sandhill Crane Classic Championship (7场QT · 100队 · 预计34晋级席)">
+              🦩 沙丘鹤总决赛区 (7站 · 34席)
+            </button>
+            <button class="btn-filter-toggle" data-champ="checkerspot" onclick="handleMatrixChampFilter('checkerspot')" style="padding: 5px 11px; font-size: 0.78rem; border-color: rgba(56,189,248,0.4);" title="NorCal Bay Checkerspot Classic Championship (8场QT · 109队 · 预计37晋级席)">
+              🦋 湾斑蝶总决赛区 (8站 · 37席)
+            </button>
+            <button class="btn-filter-toggle" data-champ="other" onclick="handleMatrixChampFilter('other')" style="padding: 5px 11px; font-size: 0.78rem;" title="Future Edition / Explore Festival">
+              🚀 其他组别 (3站)
+            </button>
+          </div>
+          <input type="text" id="eventMatrixSearch" class="search-input" style="padding: 6px 14px; font-size: 0.82rem; width: 210px;" placeholder="筛选分站城市/场馆/总决赛..." oninput="handleMatrixSearch(this.value)">
         </div>
       </div>
 
@@ -990,17 +1006,20 @@
         <table class="events-selector-table">
           <thead>
             <tr>
-              <th style="width: 75px;" onclick="sortEventsTable('id')" title="点击按编号排序" data-evcol="id">
+              <th style="width: 70px;" onclick="sortEventsTable('id')" title="点击按编号排序" data-evcol="id">
                 分站 ID <span class="sort-icon" id="evsort-id">▲</span>
               </th>
-              <th style="min-width: 200px;" onclick="sortEventsTable('venue')" title="点击按场馆排序" data-evcol="venue">
+              <th style="min-width: 195px;" onclick="sortEventsTable('venue')" title="点击按场馆排序" data-evcol="venue">
                 比赛分站 / 场馆 <span class="sort-icon" id="evsort-venue">↕</span>
               </th>
-              <th style="width: 110px;" onclick="sortEventsTable('date')" title="点击按日期排序" data-evcol="date">
+              <th style="min-width: 155px;" onclick="sortEventsTable('championship')" title="点击按总决赛分组排序" data-evcol="championship">
+                总决赛分组 (Championship) <span class="sort-icon" id="evsort-championship">↕</span>
+              </th>
+              <th style="width: 105px;" onclick="sortEventsTable('date')" title="点击按日期排序" data-evcol="date">
                 比赛日期 <span class="sort-icon" id="evsort-date">↕</span>
               </th>
-              <th style="width: 170px;" onclick="sortEventsTable('teams')" title="点击按参赛队数量与饱和度排序" data-evcol="teams">
-                参赛队数量 / 容量 <span class="sort-icon" id="evsort-teams">↕</span>
+              <th style="width: 175px;" onclick="sortEventsTable('teams')" title="点击按参赛队数量与晋级名额排序" data-evcol="teams">
+                参赛队数 / 晋级名额 <span class="sort-icon" id="evsort-teams">↕</span>
               </th>
               <th style="min-width: 230px;" onclick="sortEventsTable('composition')" title="点击按老牌强队比例排序" data-evcol="composition">
                 队伍组成 (老牌/经验/新队) <span class="sort-icon" id="evsort-composition">↕</span>
@@ -1156,7 +1175,7 @@
             </p>
           </div>
           <div style="font-size: 0.84rem; color: var(--cyan-neon); font-weight: 600;" id="overviewSummaryText">
-            共 17 场分站赛 (总报名 218 支队伍)
+            共 18 场分站赛 (总报名 234 支队伍)
           </div>
         </div>
 
@@ -1201,8 +1220,8 @@
   </div>
 
   <!-- Data Scripts -->
-  <script src="event_teams_data.js?v=20261027_sync_v8"></script>
-  <script src="teams_data.js?v=20261027_sync_v8"></script>
+  <script src="event_teams_data.js?v=20261118_sync_v11"></script>
+  <script src="teams_data.js?v=20261118_sync_v11"></script>
 
   <script>
     // State
@@ -1222,6 +1241,7 @@
     let matrixSortCol = "id";
     let matrixSortDir = "asc";
     let matrixSearchQuery = "";
+    let matrixChampFilter = "ALL";
 
     // Robust date parser & formatter (avoids JavaScript UTC new Date() timezone rollback bug)
     function parseEventDate(dateStr) {
@@ -1328,6 +1348,25 @@
       renderEventsMatrixTable();
     }
 
+    function handleMatrixChampFilter(champKey) {
+      matrixChampFilter = champKey || "ALL";
+      document.querySelectorAll("#matrixChampFilterGroup button").forEach(btn => {
+        btn.classList.toggle("active", btn.getAttribute("data-champ") === matrixChampFilter);
+      });
+      renderEventsMatrixTable();
+    }
+
+    function renderChampPill(ch) {
+      const c = ch || {};
+      if (c.key === "crane") {
+        return `<span style="display:inline-flex; align-items:center; gap:4px; padding:3px 9px; border-radius:999px; font-size:0.75rem; font-weight:600; background:rgba(244,114,182,0.16); color:#f472b6; border:1px solid rgba(244,114,182,0.38);" title="${escapeHtml(c.name || '')}">🦩 沙丘鹤总决赛区</span><div style="font-size:0.68rem; color:var(--text-dim); margin-top:2px;">Delta Sandhill Crane</div>`;
+      }
+      if (c.key === "checkerspot") {
+        return `<span style="display:inline-flex; align-items:center; gap:4px; padding:3px 9px; border-radius:999px; font-size:0.75rem; font-weight:600; background:rgba(56,189,248,0.16); color:#38bdf8; border:1px solid rgba(56,189,248,0.38);" title="${escapeHtml(c.name || '')}">🦋 湾斑蝶总决赛区</span><div style="font-size:0.68rem; color:var(--text-dim); margin-top:2px;">Bay Checkerspot</div>`;
+      }
+      return `<span style="display:inline-flex; align-items:center; gap:4px; padding:3px 9px; border-radius:999px; font-size:0.73rem; font-weight:500; background:rgba(148,163,184,0.12); color:var(--text-muted); border:1px solid rgba(148,163,184,0.25);">🚀 ${escapeHtml(c.cn_name || '非Challenge预选赛')}</span>`;
+    }
+
     function sortEventsTable(col) {
       if (matrixSortCol === col) {
         matrixSortDir = matrixSortDir === "asc" ? "desc" : "asc";
@@ -1357,15 +1396,24 @@
 
       let list = [...(allEventData.events || [])];
 
+      // Filter by Championship Group
+      if (matrixChampFilter && matrixChampFilter !== "ALL") {
+        list = list.filter(e => ((e.championship && e.championship.key) || "other") === matrixChampFilter);
+      }
+
       // Filter by search
       if (matrixSearchQuery) {
         list = list.filter(e => {
+          const ch = e.championship || {};
           return (
             (e.event_id + "").includes(matrixSearchQuery) ||
             (e.name || "").toLowerCase().includes(matrixSearchQuery) ||
             (e.venue_city || "").toLowerCase().includes(matrixSearchQuery) ||
             (e.venue_name || "").toLowerCase().includes(matrixSearchQuery) ||
             (e.start_time || "").toLowerCase().includes(matrixSearchQuery) ||
+            (ch.name || "").toLowerCase().includes(matrixSearchQuery) ||
+            (ch.cn_name || "").toLowerCase().includes(matrixSearchQuery) ||
+            (ch.short_name || "").toLowerCase().includes(matrixSearchQuery) ||
             ((e.strength && e.strength.top_team_name) || "").toLowerCase().includes(matrixSearchQuery)
           );
         });
@@ -1380,19 +1428,22 @@
         let valA, valB;
         if (matrixSortCol === "id") {
           valA = a.event_id; valB = b.event_id;
-        } else if (matrixSortCol === "name") {
+        } else if (matrixSortCol === "name" || matrixSortCol === "venue") {
           valA = (a.venue_city || "") + (a.name || "");
           valB = (b.venue_city || "") + (b.name || "");
+        } else if (matrixSortCol === "championship") {
+          valA = ((a.championship && a.championship.key) || "zzz") + "_" + a.event_id;
+          valB = ((b.championship && b.championship.key) || "zzz") + "_" + b.event_id;
         } else if (matrixSortCol === "date") {
           valA = a.start_time || ""; valB = b.start_time || "";
         } else if (matrixSortCol === "teams") {
           valA = a.total_registered || 0; valB = b.total_registered || 0;
         } else if (matrixSortCol === "saturation") {
           valA = a.fill_rate || 0; valB = b.fill_rate || 0;
-        } else if (matrixSortCol === "veterans") {
+        } else if (matrixSortCol === "veterans" || matrixSortCol === "composition") {
           valA = (a.experience && a.experience.veteran_count) || 0;
           valB = (b.experience && b.experience.veteran_count) || 0;
-        } else if (matrixSortCol === "top_score") {
+        } else if (matrixSortCol === "top_score" || matrixSortCol === "high_score") {
           valA = (a.strength && a.strength.top_career_score) || 0;
           valB = (b.strength && b.strength.top_career_score) || 0;
         } else if (matrixSortCol === "awards") {
@@ -1409,7 +1460,7 @@
       });
 
       if (list.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="8" style="text-align: center; padding: 30px; color: var(--text-muted);">未找到匹配的分站赛，请调整搜索关键词</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="9" style="text-align: center; padding: 30px; color: var(--text-muted);">未找到匹配的分站赛，请调整搜索关键词或赛区筛选</td></tr>`;
         return;
       }
 
@@ -1419,9 +1470,13 @@
         const fillBadgeClass = ev.fill_rate >= 80 ? 'full' : (ev.fill_rate >= 50 ? 'high' : 'normal');
         const exp = ev.experience || { veteran_count: 0, veteran_pct: 0, experienced_count: 0, rookie_count: 0 };
         const st = ev.strength || { top_career_score: 0, top_team_number: null, top_team_name: '', total_career_awards: 0, teams_with_advancement: 0 };
+        const ch = ev.championship || {};
 
         // Format date display (timezone-safe)
         const dateDisplay = formatEventDate(ev.start_time, false);
+        const slotLine = ch.is_challenge_qt
+          ? `<div style="font-size: 0.74rem; color: #fde047; font-weight: 600; margin-top: 3px;" title="按 8-10→3, 11-13→4, 14-16→5, 17-18→6 规则计算 (满额最高 ${ch.max_advancing_slots} 席)">🎯 晋级 <strong>${ch.advancing_slots} 席</strong> (${ch.advancement_rate}%)</div>`
+          : `<div style="font-size: 0.72rem; color: var(--text-muted); margin-top: 2px;">饱和度 ${ev.fill_rate}% · 余 ${ev.spots_remaining} 席</div>`;
 
         return `
           <tr class="event-row ${isCurrent ? 'active-event-row' : ''}" onclick="selectEvent(${ev.event_id})">
@@ -1433,16 +1488,17 @@
               <div class="event-venue-sub">📍 ${escapeHtml(ev.venue_name || '待定')} (${escapeHtml(ev.venue_city || '未知')})</div>
             </td>
             <td>
+              ${renderChampPill(ch)}
+            </td>
+            <td>
               <div class="event-date-cell">📅 ${dateDisplay}</div>
             </td>
             <td>
-              <div class="event-teams-counter">${ev.total_registered} / ${ev.capacity} 队</div>
+              <div class="event-teams-counter">${ev.total_registered} / ${ev.capacity} 队 <span style="font-size:0.72rem; font-weight:normal; color:var(--text-dim);">(${ev.fill_rate}%)</span></div>
               <div class="fill-bar-track" title="饱和度 ${ev.fill_rate}% (${ev.spots_remaining} 个剩余席位)">
                 <div class="fill-bar-value ${fillCls}" style="width: ${Math.min(100, ev.fill_rate)}%"></div>
               </div>
-              <div style="font-size: 0.72rem; color: var(--text-muted); margin-top: 2px;">
-                饱和度 ${ev.fill_rate}% · 余 ${ev.spots_remaining} 席
-              </div>
+              ${slotLine}
             </td>
             <td>
               <div class="comp-tag-group">
@@ -1534,6 +1590,11 @@
       const hero = document.getElementById("eventHeroBanner");
       const fillPct = ev.fill_rate;
       const fillBadgeCls = fillPct >= 80 ? 'pill-badge full' : (fillPct >= 50 ? 'pill-badge high' : 'pill-badge normal');
+      const ch = ev.championship || {};
+      const champBannerBadge = ch.is_challenge_qt
+        ? `<span style="display:inline-flex; align-items:center; gap:5px; padding:3px 10px; border-radius:999px; font-weight:600; background:${ch.key === 'crane' ? 'rgba(244,114,182,0.16)' : 'rgba(56,189,248,0.16)'}; color:${ch.key === 'crane' ? '#f472b6' : '#38bdf8'}; border:1px solid ${ch.key === 'crane' ? 'rgba(244,114,182,0.4)' : 'rgba(56,189,248,0.4)'};">${ch.icon} 晋级赛区：<strong>${escapeHtml(ch.name)} (${escapeHtml(ch.cn_name)})</strong></span>
+           <span style="display:inline-flex; align-items:center; gap:4px; padding:3px 10px; border-radius:999px; font-weight:700; background:rgba(250,204,21,0.16); color:#fde047; border:1px solid rgba(250,204,21,0.4);">🎯 本站晋级名额：<strong>${ch.advancing_slots} 席</strong> (${ch.advancement_rate}% · 满额 ${ch.max_advancing_slots} 席)</span>`
+        : `<span style="color:var(--text-muted);">🚀 赛事类型：<strong>${escapeHtml(ch.cn_name || ev.program)}</strong></span>`;
 
       hero.innerHTML = `
         <div class="hero-meta-row">
@@ -1542,17 +1603,18 @@
               <span class="event-id-badge">#${ev.event_id}</span>
               <span>${escapeHtml(ev.name)}</span>
             </h2>
-            <div class="hero-sub-details">
+            <div class="hero-sub-details" style="flex-wrap: wrap; gap: 12px;">
               <span>📅 比赛日期：<strong>${formatEventDate(ev.start_time, true)}</strong></span>
               <span>📍 比赛场馆：<strong>${escapeHtml(ev.venue_name)} (${escapeHtml(ev.venue_city)})</strong></span>
-              <span>🏆 赛季主题：<strong style="color:var(--cyan-neon);">${escapeHtml(ev.season)}</strong></span>
+              ${champBannerBadge}
             </div>
           </div>
           <div style="text-align: right;">
-            <div style="font-size: 0.8rem; color: var(--text-dim); margin-bottom: 4px;">报名饱和度</div>
+            <div style="font-size: 0.8rem; color: var(--text-dim); margin-bottom: 4px;">报名饱和度 & 晋级席位</div>
             <div style="font-family: var(--font-heading); font-size: 1.8rem; font-weight: 700; color: ${fillPct >= 80 ? 'var(--rose-neon)' : (fillPct >= 50 ? 'var(--amber-neon)' : 'var(--emerald-neon)')};">
               ${ev.total_registered} / ${ev.capacity} 队 (${fillPct}%)
             </div>
+            ${ch.is_challenge_qt ? `<div style="font-size: 0.84rem; color: #fde047; font-weight: 600; margin-top: 2px;">🏆 晋级总决赛 ${ch.advancing_slots} 席 (占 ${ch.advancement_rate}%)</div>` : ''}
           </div>
         </div>
       `;
@@ -1563,12 +1625,12 @@
       const topHolder = ev.strength.top_team_number ? `#${ev.strength.top_team_number} ${escapeHtml(ev.strength.top_team_name)}` : '无';
 
       kpis.innerHTML = `
-        <!-- Card 1: Capacity & Fill -->
+        <!-- Card 1: Capacity, Fill & Advancing Slots -->
         <div class="kpi-card">
           <div>
             <div class="kpi-card-header">
-              <span>报名席位饱和度</span>
-              <span>${ev.spots_remaining > 0 ? `余 ${ev.spots_remaining} 席` : '已报满'}</span>
+              <span>报名席位 & 晋级名额</span>
+              <span style="color: #fde047; font-weight: 700;">${ch.is_challenge_qt ? `🎯 晋级 ${ch.advancing_slots} 席` : (ev.spots_remaining > 0 ? `余 ${ev.spots_remaining} 席` : '已报满')}</span>
             </div>
             <div class="kpi-value-lg">
               <span>${ev.total_registered}</span>
@@ -1579,7 +1641,7 @@
             <div class="kpi-progress-bar">
               <div class="kpi-progress-fill ${fillPct >= 80 ? 'bg-rose' : (fillPct >= 50 ? 'bg-amber' : 'bg-emerald')}" style="width: ${Math.min(fillPct, 100)}%;"></div>
             </div>
-            <div class="kpi-subtext">饱和度 ${fillPct}% · 剩余 ${ev.spots_remaining} 席</div>
+            <div class="kpi-subtext">${ch.is_challenge_qt ? `${ch.icon} ${ch.cn_name} · 晋级率 ${ch.advancement_rate}%` : `饱和度 ${fillPct}% · 剩余 ${ev.spots_remaining} 席`}</div>
           </div>
         </div>
 

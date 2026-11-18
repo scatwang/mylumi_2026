@@ -1,5 +1,368 @@
 [
   {
+    "id": 307,
+    "name": "2026 NorCal FLL Challenge BIOGLOW QT- SF Town School for Boys",
+    "season": "2026 - BIOGLOW (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 18,
+    "total_registered": 18,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2026-11-15T08:00:00-08:00",
+    "end_time": "2026-11-15T18:00:00-08:00",
+    "venue": {
+      "id": 128,
+      "city": "San Francisco"
+    },
+    "website_uri": "/en/event/307/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2026,
+        "name": "BIOGLOW (Challenge)",
+        "get_logo_path": "images/season_logos/2026_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 308,
+    "name": "2026 NorCal FLL Challenge BIOGLOW QT - NOV 15 The Play Space, San Jose",
+    "season": "2026 - BIOGLOW (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 12,
+    "total_registered": 12,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2026-11-15T08:00:00-08:00",
+    "end_time": "2026-11-15T18:00:00-08:00",
+    "venue": {
+      "id": 17,
+      "city": "San Jose"
+    },
+    "website_uri": "/en/event/308/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2026,
+        "name": "BIOGLOW (Challenge)",
+        "get_logo_path": "images/season_logos/2026_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 314,
+    "name": "2026 NorCal FLL Challenge BIOGLOW QT - Pleasant Grove High School, Elk Grove",
+    "season": "2026 - BIOGLOW (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 15,
+    "total_registered": 15,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2026-11-15T08:00:00-08:00",
+    "end_time": "2026-11-15T18:00:00-08:00",
+    "venue": {
+      "id": 16,
+      "city": "Elk Grove"
+    },
+    "website_uri": "/en/event/314/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2026,
+        "name": "BIOGLOW (Challenge)",
+        "get_logo_path": "images/season_logos/2026_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 309,
+    "name": "2026 NorCal FLL Challenge BIOGLOW QT - Nueva School, San Mateo",
+    "season": "2026 - BIOGLOW (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 18,
+    "total_registered": 18,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2026-11-15T08:00:00-08:00",
+    "end_time": "2026-11-15T18:00:00-08:00",
+    "venue": {
+      "id": 4,
+      "city": "San Mateo"
+    },
+    "website_uri": "/en/event/309/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2026,
+        "name": "BIOGLOW (Challenge)",
+        "get_logo_path": "images/season_logos/2026_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 313,
+    "name": "2026 NorCal FLL Challenge BIOGLOW QT - BASIS Independent School, Dublin",
+    "season": "2026 - BIOGLOW (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 18,
+    "total_registered": 18,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2026-11-14T08:00:00-08:00",
+    "end_time": "2026-11-14T18:00:00-08:00",
+    "venue": {
+      "id": 126,
+      "city": "Dublin"
+    },
+    "website_uri": "/en/event/313/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2026,
+        "name": "BIOGLOW (Challenge)",
+        "get_logo_path": "images/season_logos/2026_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 306,
+    "name": "2026 NorCal FLL Challenge BIOGLOW QT - San Francisco Bay University, Fremont",
+    "season": "2026 - BIOGLOW (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 18,
+    "total_registered": 18,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2026-11-14T08:00:00-08:00",
+    "end_time": "2026-11-14T18:00:00-08:00",
+    "venue": {
+      "id": 127,
+      "city": "Fremont"
+    },
+    "website_uri": "/en/event/306/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2026,
+        "name": "BIOGLOW (Challenge)",
+        "get_logo_path": "images/season_logos/2026_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 305,
+    "name": "2026 NorCal FLL Challenge BIOGLOW QT - The King's Academy, Sunnyvale",
+    "season": "2026 - BIOGLOW (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 17,
+    "total_registered": 17,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2026-11-14T08:00:00-08:00",
+    "end_time": "2026-11-14T18:00:00-08:00",
+    "venue": {
+      "id": 80,
+      "city": "Sunnyvale"
+    },
+    "website_uri": "/en/event/305/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2026,
+        "name": "BIOGLOW (Challenge)",
+        "get_logo_path": "images/season_logos/2026_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 304,
+    "name": "2026 NorCal FLL Challenge BIOGLOW QT- SF Day School",
+    "season": "2026 - BIOGLOW (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 15,
+    "total_registered": 15,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2026-11-14T08:00:00-08:00",
+    "end_time": "2026-11-14T18:00:00-08:00",
+    "venue": {
+      "id": 6,
+      "city": "San Francisco"
+    },
+    "website_uri": "/en/event/304/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2026,
+        "name": "BIOGLOW (Challenge)",
+        "get_logo_path": "images/season_logos/2026_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 303,
+    "name": "2026 NorCal FLL Challenge BIOGLOW QT -  Beyer High School, Modesto",
+    "season": "2026 - BIOGLOW (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 8,
+    "total_registered": 8,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2026-11-14T08:00:00-08:00",
+    "end_time": "2026-11-14T18:00:00-08:00",
+    "venue": {
+      "id": 8,
+      "city": "Modesto"
+    },
+    "website_uri": "/en/event/303/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2026,
+        "name": "BIOGLOW (Challenge)",
+        "get_logo_path": "images/season_logos/2026_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 301,
+    "name": "2026 NorCal FLL Challenge BIOGLOW QT – St. Martin of Tours, San Jose",
+    "season": "2026 - BIOGLOW (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 14,
+    "total_registered": 14,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2026-11-07T08:00:00-08:00",
+    "end_time": "2026-11-07T18:00:00-08:00",
+    "venue": {
+      "id": 33,
+      "city": "San Jose"
+    },
+    "website_uri": "/en/event/301/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2026,
+        "name": "BIOGLOW (Challenge)",
+        "get_logo_path": "images/season_logos/2026_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 302,
+    "name": "2026 NorCal FLL Challenge BIOGLOW QT – The Dorris-Eaton School, San Ramon",
+    "season": "2026 - BIOGLOW (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 11,
+    "total_registered": 11,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2026-11-07T08:00:00-08:00",
+    "end_time": "2026-11-07T18:00:00-08:00",
+    "venue": {
+      "id": 86,
+      "city": "San Ramon"
+    },
+    "website_uri": "/en/event/302/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2026,
+        "name": "BIOGLOW (Challenge)",
+        "get_logo_path": "images/season_logos/2026_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
     "id": 280,
     "name": "2026 NorCal FLL-C: San Jose Spring League at The Play Space 5/3",
     "season": "2025 - UNEARTHED (Challenge)",
@@ -18,6 +381,7 @@
     },
     "website_uri": "/en/event/280/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -50,6 +414,7 @@
     },
     "website_uri": "/en/event/282/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -82,6 +447,7 @@
     },
     "website_uri": "/en/event/281/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -114,38 +480,7 @@
     },
     "website_uri": "/en/event/274/",
     "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2025,
-        "name": "UNEARTHED (Challenge)",
-        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 278,
-    "name": "2026 NorCal FLL-C:  Spring League at Jessup University  Rocklin",
-    "season": "2025 - UNEARTHED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 10,
-    "total_registered": 9,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2026-04-26T08:00:00-07:00",
-    "end_time": "2026-04-26T18:00:00-07:00",
-    "venue": {
-      "id": 123,
-      "city": "Rocklin"
-    },
-    "website_uri": "/en/event/278/",
-    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -178,6 +513,40 @@
     },
     "website_uri": "/en/event/270/",
     "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2025,
+        "name": "UNEARTHED (Challenge)",
+        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 278,
+    "name": "2026 NorCal FLL-C:  Spring League at Jessup University  Rocklin",
+    "season": "2025 - UNEARTHED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 10,
+    "total_registered": 9,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2026-04-26T08:00:00-07:00",
+    "end_time": "2026-04-26T18:00:00-07:00",
+    "venue": {
+      "id": 123,
+      "city": "Rocklin"
+    },
+    "website_uri": "/en/event/278/",
+    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -210,6 +579,7 @@
     },
     "website_uri": "/en/event/269/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -242,6 +612,7 @@
     },
     "website_uri": "/en/event/182/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -274,6 +645,7 @@
     },
     "website_uri": "/en/event/277/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -306,6 +678,7 @@
     },
     "website_uri": "/en/event/273/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -338,6 +711,7 @@
     },
     "website_uri": "/en/event/272/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -370,6 +744,7 @@
     },
     "website_uri": "/en/event/271/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -402,6 +777,7 @@
     },
     "website_uri": "/en/event/275/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -434,6 +810,7 @@
     },
     "website_uri": "/en/event/276/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -466,6 +843,7 @@
     },
     "website_uri": "/en/event/268/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -498,6 +876,7 @@
     },
     "website_uri": "/en/event/267/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -530,6 +909,7 @@
     },
     "website_uri": "/en/event/266/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -562,6 +942,7 @@
     },
     "website_uri": "/en/event/265/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -594,6 +975,7 @@
     },
     "website_uri": "/en/event/227/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -626,70 +1008,7 @@
     },
     "website_uri": "/en/event/183/",
     "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2025,
-        "name": "UNEARTHED (Challenge)",
-        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 188,
-    "name": "2025 NorCal FLL-C:  East Palo Alto QT at EPA Center",
-    "season": "2025 - UNEARTHED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 12,
-    "total_registered": 12,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2025-11-16T08:00:00-08:00",
-    "end_time": "2025-11-16T18:00:00-08:00",
-    "venue": {
-      "id": 83,
-      "city": "East Palo Alto"
-    },
-    "website_uri": "/en/event/188/",
-    "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2025,
-        "name": "UNEARTHED (Challenge)",
-        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 189,
-    "name": "2025 NorCal FLL-C:  Elk Grove QT at Pleasant Grove HS",
-    "season": "2025 - UNEARTHED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 24,
-    "total_registered": 24,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2025-11-16T08:00:00-08:00",
-    "end_time": "2025-11-16T18:00:00-08:00",
-    "venue": {
-      "id": 16,
-      "city": "Elk Grove"
-    },
-    "website_uri": "/en/event/189/",
-    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -722,6 +1041,73 @@
     },
     "website_uri": "/en/event/187/",
     "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2025,
+        "name": "UNEARTHED (Challenge)",
+        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 188,
+    "name": "2025 NorCal FLL-C:  East Palo Alto QT at EPA Center",
+    "season": "2025 - UNEARTHED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 12,
+    "total_registered": 12,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2025-11-16T08:00:00-08:00",
+    "end_time": "2025-11-16T18:00:00-08:00",
+    "venue": {
+      "id": 83,
+      "city": "East Palo Alto"
+    },
+    "website_uri": "/en/event/188/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2025,
+        "name": "UNEARTHED (Challenge)",
+        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 189,
+    "name": "2025 NorCal FLL-C:  Elk Grove QT at Pleasant Grove HS",
+    "season": "2025 - UNEARTHED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 24,
+    "total_registered": 24,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2025-11-16T08:00:00-08:00",
+    "end_time": "2025-11-16T18:00:00-08:00",
+    "venue": {
+      "id": 16,
+      "city": "Elk Grove"
+    },
+    "website_uri": "/en/event/189/",
+    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -754,134 +1140,7 @@
     },
     "website_uri": "/en/event/181/",
     "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2025,
-        "name": "UNEARTHED (Challenge)",
-        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 180,
-    "name": "2025 NorCal FLL-C:  San Francisco QT at SF Day School",
-    "season": "2025 - UNEARTHED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 18,
-    "total_registered": 18,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2025-11-15T08:00:00-08:00",
-    "end_time": "2025-11-15T18:00:00-08:00",
-    "venue": {
-      "id": 6,
-      "city": "San Francisco"
-    },
-    "website_uri": "/en/event/180/",
-    "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2025,
-        "name": "UNEARTHED (Challenge)",
-        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 190,
-    "name": "2025 NorCal FLL-C:  Mountain View QT at Mt View HS",
-    "season": "2025 - UNEARTHED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 18,
-    "total_registered": 18,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2025-11-15T08:00:00-08:00",
-    "end_time": "2025-11-15T18:00:00-08:00",
-    "venue": {
-      "id": 10,
-      "city": "Mountain View"
-    },
-    "website_uri": "/en/event/190/",
-    "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2025,
-        "name": "UNEARTHED (Challenge)",
-        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 186,
-    "name": "2025 NorCal FLL-C:  San Jose QT at St Christopher",
-    "season": "2025 - UNEARTHED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 12,
-    "total_registered": 12,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2025-11-15T08:00:00-08:00",
-    "end_time": "2025-11-15T18:00:00-08:00",
-    "venue": {
-      "id": 43,
-      "city": "San Jose"
-    },
-    "website_uri": "/en/event/186/",
-    "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2025,
-        "name": "UNEARTHED (Challenge)",
-        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 191,
-    "name": "2025 NorCal FLL-C:  Mt View QT at San Antonio Center",
-    "season": "2025 - UNEARTHED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 12,
-    "total_registered": 12,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2025-11-15T08:00:00-08:00",
-    "end_time": "2025-11-15T18:00:00-08:00",
-    "venue": {
-      "id": 84,
-      "city": "Mountain View"
-    },
-    "website_uri": "/en/event/191/",
-    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -914,6 +1173,7 @@
     },
     "website_uri": "/en/event/178/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -928,8 +1188,41 @@
     "timezone": "America/Los_Angeles"
   },
   {
-    "id": 194,
-    "name": "2025 NorCal FLL-C:  San Jose QT at The Play Space 11/9",
+    "id": 190,
+    "name": "2025 NorCal FLL-C:  Mountain View QT at Mt View HS",
+    "season": "2025 - UNEARTHED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 18,
+    "total_registered": 18,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2025-11-15T08:00:00-08:00",
+    "end_time": "2025-11-15T18:00:00-08:00",
+    "venue": {
+      "id": 10,
+      "city": "Mountain View"
+    },
+    "website_uri": "/en/event/190/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2025,
+        "name": "UNEARTHED (Challenge)",
+        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 186,
+    "name": "2025 NorCal FLL-C:  San Jose QT at St Christopher",
     "season": "2025 - UNEARTHED (Challenge)",
     "program": "FIRST LEGO League: Challenge",
     "program_abbreviation": "fll_challenge",
@@ -938,14 +1231,81 @@
     "event_status": "closed",
     "event_status_display": "Closed",
     "status_v2": "complete",
-    "start_time": "2025-11-09T08:00:00-08:00",
-    "end_time": "2025-11-09T18:00:00-08:00",
+    "start_time": "2025-11-15T08:00:00-08:00",
+    "end_time": "2025-11-15T18:00:00-08:00",
     "venue": {
-      "id": 17,
+      "id": 43,
       "city": "San Jose"
     },
-    "website_uri": "/en/event/194/",
+    "website_uri": "/en/event/186/",
     "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2025,
+        "name": "UNEARTHED (Challenge)",
+        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 191,
+    "name": "2025 NorCal FLL-C:  Mt View QT at San Antonio Center",
+    "season": "2025 - UNEARTHED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 12,
+    "total_registered": 12,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2025-11-15T08:00:00-08:00",
+    "end_time": "2025-11-15T18:00:00-08:00",
+    "venue": {
+      "id": 84,
+      "city": "Mountain View"
+    },
+    "website_uri": "/en/event/191/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2025,
+        "name": "UNEARTHED (Challenge)",
+        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 180,
+    "name": "2025 NorCal FLL-C:  San Francisco QT at SF Day School",
+    "season": "2025 - UNEARTHED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 18,
+    "total_registered": 18,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2025-11-15T08:00:00-08:00",
+    "end_time": "2025-11-15T18:00:00-08:00",
+    "venue": {
+      "id": 6,
+      "city": "San Francisco"
+    },
+    "website_uri": "/en/event/180/",
+    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -978,6 +1338,40 @@
     },
     "website_uri": "/en/event/177/",
     "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2025,
+        "name": "UNEARTHED (Challenge)",
+        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 194,
+    "name": "2025 NorCal FLL-C:  San Jose QT at The Play Space 11/9",
+    "season": "2025 - UNEARTHED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 12,
+    "total_registered": 12,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2025-11-09T08:00:00-08:00",
+    "end_time": "2025-11-09T18:00:00-08:00",
+    "venue": {
+      "id": 17,
+      "city": "San Jose"
+    },
+    "website_uri": "/en/event/194/",
+    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -1010,134 +1404,7 @@
     },
     "website_uri": "/en/event/179/",
     "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2025,
-        "name": "UNEARTHED (Challenge)",
-        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 193,
-    "name": "2025 NorCal FLL-C:  San Ramon QT at The Dorris-Eaton School",
-    "season": "2025 - UNEARTHED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 12,
-    "total_registered": 12,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2025-11-08T08:00:00-08:00",
-    "end_time": "2025-11-08T18:00:00-08:00",
-    "venue": {
-      "id": 86,
-      "city": "San Ramon"
-    },
-    "website_uri": "/en/event/193/",
-    "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2025,
-        "name": "UNEARTHED (Challenge)",
-        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 174,
-    "name": "2025 NorCal FLL-C:  San Jose QT at St Martin of Tours",
-    "season": "2025 - UNEARTHED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 18,
-    "total_registered": 18,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2025-11-08T08:00:00-08:00",
-    "end_time": "2025-11-08T18:00:00-08:00",
-    "venue": {
-      "id": 33,
-      "city": "San Jose"
-    },
-    "website_uri": "/en/event/174/",
-    "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2025,
-        "name": "UNEARTHED (Challenge)",
-        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 192,
-    "name": "2025 NorCal FLL-C:  Fremont QT at Gomes",
-    "season": "2025 - UNEARTHED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 12,
-    "total_registered": 12,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2025-11-08T08:00:00-08:00",
-    "end_time": "2025-11-08T18:00:00-08:00",
-    "venue": {
-      "id": 85,
-      "city": "Fremont"
-    },
-    "website_uri": "/en/event/192/",
-    "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2025,
-        "name": "UNEARTHED (Challenge)",
-        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 175,
-    "name": "2025 NorCal FLL-C:  San Jose QT at The Play Space 11/8",
-    "season": "2025 - UNEARTHED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 12,
-    "total_registered": 12,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2025-11-08T08:00:00-08:00",
-    "end_time": "2025-11-08T18:00:00-08:00",
-    "venue": {
-      "id": 17,
-      "city": "San Jose"
-    },
-    "website_uri": "/en/event/175/",
-    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -1170,6 +1437,139 @@
     },
     "website_uri": "/en/event/176/",
     "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2025,
+        "name": "UNEARTHED (Challenge)",
+        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 175,
+    "name": "2025 NorCal FLL-C:  San Jose QT at The Play Space 11/8",
+    "season": "2025 - UNEARTHED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 12,
+    "total_registered": 12,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2025-11-08T08:00:00-08:00",
+    "end_time": "2025-11-08T18:00:00-08:00",
+    "venue": {
+      "id": 17,
+      "city": "San Jose"
+    },
+    "website_uri": "/en/event/175/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2025,
+        "name": "UNEARTHED (Challenge)",
+        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 193,
+    "name": "2025 NorCal FLL-C:  San Ramon QT at The Dorris-Eaton School",
+    "season": "2025 - UNEARTHED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 12,
+    "total_registered": 12,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2025-11-08T08:00:00-08:00",
+    "end_time": "2025-11-08T18:00:00-08:00",
+    "venue": {
+      "id": 86,
+      "city": "San Ramon"
+    },
+    "website_uri": "/en/event/193/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2025,
+        "name": "UNEARTHED (Challenge)",
+        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 192,
+    "name": "2025 NorCal FLL-C:  Fremont QT at Gomes",
+    "season": "2025 - UNEARTHED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 12,
+    "total_registered": 12,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2025-11-08T08:00:00-08:00",
+    "end_time": "2025-11-08T18:00:00-08:00",
+    "venue": {
+      "id": 85,
+      "city": "Fremont"
+    },
+    "website_uri": "/en/event/192/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2025,
+        "name": "UNEARTHED (Challenge)",
+        "get_logo_path": "images/season_logos/2025_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 174,
+    "name": "2025 NorCal FLL-C:  San Jose QT at St Martin of Tours",
+    "season": "2025 - UNEARTHED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 18,
+    "total_registered": 18,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2025-11-08T08:00:00-08:00",
+    "end_time": "2025-11-08T18:00:00-08:00",
+    "venue": {
+      "id": 33,
+      "city": "San Jose"
+    },
+    "website_uri": "/en/event/174/",
+    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -1202,6 +1602,7 @@
     },
     "website_uri": "/en/event/173/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -1234,6 +1635,7 @@
     },
     "website_uri": "/en/event/185/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2025,
@@ -1266,6 +1668,7 @@
     },
     "website_uri": "/en/event/122/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1298,6 +1701,7 @@
     },
     "website_uri": "/en/event/118/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1330,6 +1734,7 @@
     },
     "website_uri": "/en/event/119/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1362,6 +1767,7 @@
     },
     "website_uri": "/en/event/123/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1394,6 +1800,7 @@
     },
     "website_uri": "/en/event/163/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1426,6 +1833,7 @@
     },
     "website_uri": "/en/event/161/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1458,6 +1866,7 @@
     },
     "website_uri": "/en/event/162/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1490,6 +1899,7 @@
     },
     "website_uri": "/en/event/164/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1498,38 +1908,6 @@
         "program": {
           "abbreviation": "fll_explore",
           "get_logo_path": "images/program_logos/fll_explore_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 128,
-    "name": "2025 NorCal FLL-C:  Fremont Spring League - 4/5",
-    "season": "2024 - SUBMERGED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 18,
-    "total_registered": 18,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2025-04-05T08:00:00-07:00",
-    "end_time": "2025-04-05T18:00:00-07:00",
-    "venue": {
-      "id": 46,
-      "city": "Fremont"
-    },
-    "website_uri": "/en/event/128/",
-    "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2024,
-        "name": "SUBMERGED (Challenge)",
-        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
         }
       }
     },
@@ -1554,6 +1932,40 @@
     },
     "website_uri": "/en/event/121/",
     "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2024,
+        "name": "SUBMERGED (Challenge)",
+        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 128,
+    "name": "2025 NorCal FLL-C:  Fremont Spring League - 4/5",
+    "season": "2024 - SUBMERGED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 18,
+    "total_registered": 18,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2025-04-05T08:00:00-07:00",
+    "end_time": "2025-04-05T18:00:00-07:00",
+    "venue": {
+      "id": 46,
+      "city": "Fremont"
+    },
+    "website_uri": "/en/event/128/",
+    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1586,6 +1998,7 @@
     },
     "website_uri": "/en/event/120/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1618,6 +2031,7 @@
     },
     "website_uri": "/en/event/127/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1650,6 +2064,7 @@
     },
     "website_uri": "/en/event/124/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1682,6 +2097,7 @@
     },
     "website_uri": "/en/event/125/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1714,6 +2130,7 @@
     },
     "website_uri": "/en/event/126/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1746,6 +2163,7 @@
     },
     "website_uri": "/en/event/110/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1778,6 +2196,7 @@
     },
     "website_uri": "/en/event/111/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1810,6 +2229,7 @@
     },
     "website_uri": "/en/event/117/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1842,6 +2262,7 @@
     },
     "website_uri": "/en/event/115/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1874,6 +2295,7 @@
     },
     "website_uri": "/en/event/114/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1906,6 +2328,7 @@
     },
     "website_uri": "/en/event/112/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1938,6 +2361,7 @@
     },
     "website_uri": "/en/event/116/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -1970,6 +2394,7 @@
     },
     "website_uri": "/en/event/77/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2002,6 +2427,7 @@
     },
     "website_uri": "/en/event/74/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2034,6 +2460,7 @@
     },
     "website_uri": "/en/event/71/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2066,38 +2493,7 @@
     },
     "website_uri": "/en/event/61/",
     "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2024,
-        "name": "SUBMERGED (Challenge)",
-        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 63,
-    "name": "2024 NorCal FLL-C:  Fremont QT at BASIS Independent",
-    "season": "2024 - SUBMERGED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 18,
-    "total_registered": 18,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2024-11-17T08:00:00-08:00",
-    "end_time": "2024-11-17T18:00:00-08:00",
-    "venue": {
-      "id": 11,
-      "city": "Fremont"
-    },
-    "website_uri": "/en/event/63/",
-    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2130,6 +2526,7 @@
     },
     "website_uri": "/en/event/62/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2144,8 +2541,8 @@
     "timezone": "America/Los_Angeles"
   },
   {
-    "id": 60,
-    "name": "2024 NorCal FLL-C:  Mt View QT at Mt View HS 11/16",
+    "id": 63,
+    "name": "2024 NorCal FLL-C:  Fremont QT at BASIS Independent",
     "season": "2024 - SUBMERGED (Challenge)",
     "program": "FIRST LEGO League: Challenge",
     "program_abbreviation": "fll_challenge",
@@ -2154,14 +2551,15 @@
     "event_status": "closed",
     "event_status_display": "Closed",
     "status_v2": "complete",
-    "start_time": "2024-11-16T08:00:00-08:00",
-    "end_time": "2024-11-16T18:00:00-08:00",
+    "start_time": "2024-11-17T08:00:00-08:00",
+    "end_time": "2024-11-17T18:00:00-08:00",
     "venue": {
-      "id": 10,
-      "city": "Mountain View"
+      "id": 11,
+      "city": "Fremont"
     },
-    "website_uri": "/en/event/60/",
+    "website_uri": "/en/event/63/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2194,6 +2592,7 @@
     },
     "website_uri": "/en/event/56/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2208,40 +2607,8 @@
     "timezone": "America/Los_Angeles"
   },
   {
-    "id": 54,
-    "name": "2024 NorCal FLL-C:  Sunnyvale QT at Fremont HS",
-    "season": "2024 - SUBMERGED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 24,
-    "total_registered": 24,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2024-11-16T08:00:00-08:00",
-    "end_time": "2024-11-16T18:00:00-08:00",
-    "venue": {
-      "id": 14,
-      "city": "Sunnyvale"
-    },
-    "website_uri": "/en/event/54/",
-    "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2024,
-        "name": "SUBMERGED (Challenge)",
-        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 55,
-    "name": "2024 NorCal FLL-C:  San Francisco QT at SF Day School",
+    "id": 60,
+    "name": "2024 NorCal FLL-C:  Mt View QT at Mt View HS 11/16",
     "season": "2024 - SUBMERGED (Challenge)",
     "program": "FIRST LEGO League: Challenge",
     "program_abbreviation": "fll_challenge",
@@ -2253,11 +2620,12 @@
     "start_time": "2024-11-16T08:00:00-08:00",
     "end_time": "2024-11-16T18:00:00-08:00",
     "venue": {
-      "id": 6,
-      "city": "San Francisco"
+      "id": 10,
+      "city": "Mountain View"
     },
-    "website_uri": "/en/event/55/",
+    "website_uri": "/en/event/60/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2290,6 +2658,73 @@
     },
     "website_uri": "/en/event/58/",
     "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2024,
+        "name": "SUBMERGED (Challenge)",
+        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 54,
+    "name": "2024 NorCal FLL-C:  Sunnyvale QT at Fremont HS",
+    "season": "2024 - SUBMERGED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 24,
+    "total_registered": 24,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2024-11-16T08:00:00-08:00",
+    "end_time": "2024-11-16T18:00:00-08:00",
+    "venue": {
+      "id": 14,
+      "city": "Sunnyvale"
+    },
+    "website_uri": "/en/event/54/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2024,
+        "name": "SUBMERGED (Challenge)",
+        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 55,
+    "name": "2024 NorCal FLL-C:  San Francisco QT at SF Day School",
+    "season": "2024 - SUBMERGED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 18,
+    "total_registered": 18,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2024-11-16T08:00:00-08:00",
+    "end_time": "2024-11-16T18:00:00-08:00",
+    "venue": {
+      "id": 6,
+      "city": "San Francisco"
+    },
+    "website_uri": "/en/event/55/",
+    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2322,38 +2757,7 @@
     },
     "website_uri": "/en/event/59/",
     "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2024,
-        "name": "SUBMERGED (Challenge)",
-        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 51,
-    "name": "2024 NorCal FLL-C:  San Mateo QT at The Nueva School",
-    "season": "2024 - SUBMERGED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 18,
-    "total_registered": 18,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2024-11-10T08:00:00-08:00",
-    "end_time": "2024-11-10T18:00:00-08:00",
-    "venue": {
-      "id": 4,
-      "city": "San Mateo"
-    },
-    "website_uri": "/en/event/51/",
-    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2386,6 +2790,7 @@
     },
     "website_uri": "/en/event/52/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2418,6 +2823,7 @@
     },
     "website_uri": "/en/event/53/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2432,88 +2838,25 @@
     "timezone": "America/Los_Angeles"
   },
   {
-    "id": 49,
-    "name": "2024 NorCal FLL-C:  Palo Alto QT - Girl Scouts @ LDS",
+    "id": 51,
+    "name": "2024 NorCal FLL-C:  San Mateo QT at The Nueva School",
     "season": "2024 - SUBMERGED (Challenge)",
     "program": "FIRST LEGO League: Challenge",
     "program_abbreviation": "fll_challenge",
-    "capacity": 12,
-    "total_registered": 12,
+    "capacity": 18,
+    "total_registered": 18,
     "event_status": "closed",
     "event_status_display": "Closed",
     "status_v2": "complete",
-    "start_time": "2024-11-09T08:00:00-08:00",
-    "end_time": "2024-11-09T18:00:00-08:00",
+    "start_time": "2024-11-10T08:00:00-08:00",
+    "end_time": "2024-11-10T18:00:00-08:00",
     "venue": {
-      "id": 35,
-      "city": "Palo Alto"
+      "id": 4,
+      "city": "San Mateo"
     },
-    "website_uri": "/en/event/49/",
+    "website_uri": "/en/event/51/",
     "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2024,
-        "name": "SUBMERGED (Challenge)",
-        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 47,
-    "name": "2024 NorCal FLL-C:  San Francisco QT at Lowell HS",
-    "season": "2024 - SUBMERGED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 12,
-    "total_registered": 12,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2024-11-09T08:00:00-08:00",
-    "end_time": "2024-11-09T19:00:00-08:00",
-    "venue": {
-      "id": 7,
-      "city": "San Francisco"
-    },
-    "website_uri": "/en/event/47/",
-    "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2024,
-        "name": "SUBMERGED (Challenge)",
-        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 57,
-    "name": "2024 NorCal FLL-C:  Sunnyvale QT at Google",
-    "season": "2024 - SUBMERGED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 12,
-    "total_registered": 12,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2024-11-09T08:00:00-08:00",
-    "end_time": "2024-11-09T18:00:00-08:00",
-    "venue": {
-      "id": 5,
-      "city": "Sunnyvale"
-    },
-    "website_uri": "/en/event/57/",
-    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2546,6 +2889,40 @@
     },
     "website_uri": "/en/event/50/",
     "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2024,
+        "name": "SUBMERGED (Challenge)",
+        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 49,
+    "name": "2024 NorCal FLL-C:  Palo Alto QT - Girl Scouts @ LDS",
+    "season": "2024 - SUBMERGED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 12,
+    "total_registered": 12,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2024-11-09T08:00:00-08:00",
+    "end_time": "2024-11-09T18:00:00-08:00",
+    "venue": {
+      "id": 35,
+      "city": "Palo Alto"
+    },
+    "website_uri": "/en/event/49/",
+    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2578,6 +2955,73 @@
     },
     "website_uri": "/en/event/46/",
     "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2024,
+        "name": "SUBMERGED (Challenge)",
+        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 57,
+    "name": "2024 NorCal FLL-C:  Sunnyvale QT at Google",
+    "season": "2024 - SUBMERGED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 12,
+    "total_registered": 12,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2024-11-09T08:00:00-08:00",
+    "end_time": "2024-11-09T18:00:00-08:00",
+    "venue": {
+      "id": 5,
+      "city": "Sunnyvale"
+    },
+    "website_uri": "/en/event/57/",
+    "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2024,
+        "name": "SUBMERGED (Challenge)",
+        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 47,
+    "name": "2024 NorCal FLL-C:  San Francisco QT at Lowell HS",
+    "season": "2024 - SUBMERGED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 12,
+    "total_registered": 12,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2024-11-09T08:00:00-08:00",
+    "end_time": "2024-11-09T19:00:00-08:00",
+    "venue": {
+      "id": 7,
+      "city": "San Francisco"
+    },
+    "website_uri": "/en/event/47/",
+    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2610,38 +3054,7 @@
     },
     "website_uri": "/en/event/48/",
     "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2024,
-        "name": "SUBMERGED (Challenge)",
-        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 44,
-    "name": "2024 NorCal FLL-C:  San Jose QT at St Martin of Tours",
-    "season": "2024 - SUBMERGED (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 12,
-    "total_registered": 12,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2024-11-02T08:00:00-07:00",
-    "end_time": "2024-11-02T18:00:00-07:00",
-    "venue": {
-      "id": 33,
-      "city": "San Jose"
-    },
-    "website_uri": "/en/event/44/",
-    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2674,6 +3087,40 @@
     },
     "website_uri": "/en/event/76/",
     "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2024,
+        "name": "SUBMERGED (Challenge)",
+        "get_logo_path": "images/season_logos/2024_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 44,
+    "name": "2024 NorCal FLL-C:  San Jose QT at St Martin of Tours",
+    "season": "2024 - SUBMERGED (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 12,
+    "total_registered": 12,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2024-11-02T08:00:00-07:00",
+    "end_time": "2024-11-02T18:00:00-07:00",
+    "venue": {
+      "id": 33,
+      "city": "San Jose"
+    },
+    "website_uri": "/en/event/44/",
+    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2024,
@@ -2706,6 +3153,7 @@
     },
     "website_uri": "/en/event/38/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -2738,6 +3186,7 @@
     },
     "website_uri": "/en/event/41/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -2770,6 +3219,7 @@
     },
     "website_uri": "/en/event/37/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -2802,6 +3252,7 @@
     },
     "website_uri": "/en/event/42/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -2834,6 +3285,7 @@
     },
     "website_uri": "/en/event/39/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -2866,6 +3318,7 @@
     },
     "website_uri": "/en/event/30/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -2898,6 +3351,7 @@
     },
     "website_uri": "/en/event/23/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -2930,6 +3384,7 @@
     },
     "website_uri": "/en/event/35/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -2962,6 +3417,7 @@
     },
     "website_uri": "/en/event/36/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -2994,6 +3450,7 @@
     },
     "website_uri": "/en/event/29/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3026,6 +3483,7 @@
     },
     "website_uri": "/en/event/24/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3058,6 +3516,7 @@
     },
     "website_uri": "/en/event/34/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3090,6 +3549,7 @@
     },
     "website_uri": "/en/event/33/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3122,6 +3582,7 @@
     },
     "website_uri": "/en/event/22/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3154,6 +3615,7 @@
     },
     "website_uri": "/en/event/28/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3186,6 +3648,7 @@
     },
     "website_uri": "/en/event/27/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3218,6 +3681,7 @@
     },
     "website_uri": "/en/event/25/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3226,38 +3690,6 @@
         "program": {
           "abbreviation": "fll_explore",
           "get_logo_path": "images/program_logos/fll_explore_logo.png"
-        }
-      }
-    },
-    "timezone": "America/Los_Angeles"
-  },
-  {
-    "id": 18,
-    "name": "2023 Quarry Lane",
-    "season": "2023 - MASTERPIECE (Challenge)",
-    "program": "FIRST LEGO League: Challenge",
-    "program_abbreviation": "fll_challenge",
-    "capacity": 12,
-    "total_registered": 12,
-    "event_status": "closed",
-    "event_status_display": "Closed",
-    "status_v2": "complete",
-    "start_time": "2023-11-19T08:00:00-08:00",
-    "end_time": "2023-11-19T18:00:00-08:00",
-    "venue": {
-      "id": 18,
-      "city": "Dublin"
-    },
-    "website_uri": "/en/event/18/",
-    "event_day_visible": false,
-    "season_public": {
-      "info": {
-        "year": 2023,
-        "name": "MASTERPIECE (Challenge)",
-        "get_logo_path": "images/season_logos/2023_fll_challenge.png",
-        "program": {
-          "abbreviation": "fll_challenge",
-          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
         }
       }
     },
@@ -3282,6 +3714,7 @@
     },
     "website_uri": "/en/event/11/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3314,6 +3747,40 @@
     },
     "website_uri": "/en/event/21/",
     "event_day_visible": false,
+    "event_in_progress": false,
+    "season_public": {
+      "info": {
+        "year": 2023,
+        "name": "MASTERPIECE (Challenge)",
+        "get_logo_path": "images/season_logos/2023_fll_challenge.png",
+        "program": {
+          "abbreviation": "fll_challenge",
+          "get_logo_path": "images/program_logos/fll_challenge_logo.png"
+        }
+      }
+    },
+    "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": 18,
+    "name": "2023 Quarry Lane",
+    "season": "2023 - MASTERPIECE (Challenge)",
+    "program": "FIRST LEGO League: Challenge",
+    "program_abbreviation": "fll_challenge",
+    "capacity": 12,
+    "total_registered": 12,
+    "event_status": "closed",
+    "event_status_display": "Closed",
+    "status_v2": "complete",
+    "start_time": "2023-11-19T08:00:00-08:00",
+    "end_time": "2023-11-19T18:00:00-08:00",
+    "venue": {
+      "id": 18,
+      "city": "Dublin"
+    },
+    "website_uri": "/en/event/18/",
+    "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3346,6 +3813,7 @@
     },
     "website_uri": "/en/event/8/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3378,6 +3846,7 @@
     },
     "website_uri": "/en/event/10/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3410,6 +3879,7 @@
     },
     "website_uri": "/en/event/9/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3442,6 +3912,7 @@
     },
     "website_uri": "/en/event/7/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3474,6 +3945,7 @@
     },
     "website_uri": "/en/event/17/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3506,6 +3978,7 @@
     },
     "website_uri": "/en/event/16/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3538,6 +4011,7 @@
     },
     "website_uri": "/en/event/12/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3570,6 +4044,7 @@
     },
     "website_uri": "/en/event/5/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3602,6 +4077,7 @@
     },
     "website_uri": "/en/event/6/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3634,6 +4110,7 @@
     },
     "website_uri": "/en/event/15/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3666,6 +4143,7 @@
     },
     "website_uri": "/en/event/3/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3698,6 +4176,7 @@
     },
     "website_uri": "/en/event/4/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3730,6 +4209,7 @@
     },
     "website_uri": "/en/event/2/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3762,6 +4242,7 @@
     },
     "website_uri": "/en/event/14/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,
@@ -3794,6 +4275,7 @@
     },
     "website_uri": "/en/event/1/",
     "event_day_visible": false,
+    "event_in_progress": false,
     "season_public": {
       "info": {
         "year": 2023,

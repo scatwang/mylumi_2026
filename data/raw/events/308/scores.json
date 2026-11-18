@@ -1,6 +1,248 @@
 {
   "status": "ok",
-  "scores": [],
-  "number_of_rounds": null,
-  "show_results": false
+  "scores": [
+    {
+      "ranking": 1,
+      "number": 72909,
+      "name": "Argo SIM",
+      "judging_lane_name": "RED POD 2",
+      "highest": 345,
+      "highest_display": 345,
+      "rounds": [
+        345,
+        310,
+        340
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        345,
+        340,
+        310
+      ],
+      "ordinal": "1st"
+    },
+    {
+      "ranking": 2,
+      "number": 75516,
+      "name": "Eco Champions",
+      "judging_lane_name": "RED POD 2",
+      "highest": 310,
+      "highest_display": 310,
+      "rounds": [
+        270,
+        310,
+        260
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        310,
+        270,
+        260
+      ],
+      "ordinal": "2nd"
+    },
+    {
+      "ranking": 3,
+      "number": 72231,
+      "name": "Thunderbird",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 300,
+      "highest_display": 300,
+      "rounds": [
+        300,
+        240,
+        280
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        300,
+        280,
+        240
+      ],
+      "ordinal": "3rd"
+    },
+    {
+      "ranking": 4,
+      "number": 60958,
+      "name": "Beach Bananas",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 260,
+      "highest_display": 260,
+      "rounds": [
+        260,
+        165,
+        240
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        260,
+        240,
+        165
+      ],
+      "ordinal": "4th"
+    },
+    {
+      "ranking": 5,
+      "number": 76468,
+      "name": "Rainforest Engineers",
+      "judging_lane_name": "RED POD 2",
+      "highest": 230,
+      "highest_display": 230,
+      "rounds": [
+        180,
+        180,
+        230
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        230,
+        180,
+        180
+      ],
+      "ordinal": "5th"
+    },
+    {
+      "ranking": 6,
+      "number": 60869,
+      "name": "Techno Troopers",
+      "judging_lane_name": "RED POD 2",
+      "highest": 215,
+      "highest_display": 215,
+      "rounds": [
+        120,
+        215,
+        210
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        215,
+        210,
+        120
+      ],
+      "ordinal": "6th"
+    },
+    {
+      "ranking": 7,
+      "number": 65801,
+      "name": "The Lego Ducks",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 215,
+      "highest_display": 215,
+      "rounds": [
+        175,
+        215,
+        165
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        215,
+        175,
+        165
+      ],
+      "ordinal": "7th"
+    },
+    {
+      "ranking": 8,
+      "number": 2848,
+      "name": "Glowbal Guardians ",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 200,
+      "highest_display": 200,
+      "rounds": [
+        165,
+        135,
+        200
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        200,
+        165,
+        135
+      ],
+      "ordinal": "8th"
+    },
+    {
+      "ranking": 9,
+      "number": 25571,
+      "name": "Hungry Hungry Hippos",
+      "judging_lane_name": "RED POD 2",
+      "highest": 190,
+      "highest_display": 190,
+      "rounds": [
+        190,
+        100,
+        90
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        190,
+        100,
+        90
+      ],
+      "ordinal": "9th"
+    },
+    {
+      "ranking": 10,
+      "number": 51196,
+      "name": "Robo Rangers ",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 175,
+      "highest_display": 175,
+      "rounds": [
+        140,
+        175,
+        170
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        175,
+        170,
+        140
+      ],
+      "ordinal": "10th"
+    },
+    {
+      "ranking": 11,
+      "number": 66817,
+      "name": "Reid-Hillview Airport Robotics",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 170,
+      "highest_display": 170,
+      "rounds": [
+        135,
+        170,
+        160
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        170,
+        160,
+        135
+      ],
+      "ordinal": "11th"
+    },
+    {
+      "ranking": 12,
+      "number": 8560,
+      "name": "ProGRAHAMers1",
+      "judging_lane_name": "RED POD 2",
+      "highest": 120,
+      "highest_display": 120,
+      "rounds": [
+        115,
+        120,
+        90
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        120,
+        115,
+        90
+      ],
+      "ordinal": "12th"
+    }
+  ],
+  "number_of_rounds": 3,
+  "show_results": true,
+  "show_gp": false
 }

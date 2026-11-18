@@ -1,4 +1,1299 @@
 {
   "status": "ok",
-  "schedules": null
+  "schedules": {
+    "match_headers": [
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table"
+    ],
+    "judging_area_headers": [
+      "Judging"
+    ],
+    "judging_headers": [
+      "#",
+      "Time",
+      "Room"
+    ],
+    "teams": [
+      {
+        "number": 60502,
+        "name": "CodeBreakerz",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-14 09:30:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-14 12:05:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 22,
+            "start_time_display": "2026-11-14 14:00:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 28,
+            "start_time_display": "2026-11-14 15:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-14 10:45:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 60514,
+        "name": "CodeMasterz",
+        "matches": [
+          {
+            "number": 8,
+            "start_time_display": "2026-11-14 10:30:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 14,
+            "start_time_display": "2026-11-14 11:45:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 26,
+            "start_time_display": "2026-11-14 14:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 32,
+            "start_time_display": "2026-11-14 15:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-14 13:15:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 65685,
+        "name": "Existential BREAD (65685)",
+        "matches": [
+          {
+            "number": 7,
+            "start_time_display": "2026-11-14 10:20:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 17,
+            "start_time_display": "2026-11-14 13:00:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 24,
+            "start_time_display": "2026-11-14 14:25:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 31,
+            "start_time_display": "2026-11-14 15:45:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-14 11:30:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 66163,
+        "name": "Dino Nuggets (Ketchup)",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-14 09:10:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-14 11:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 21,
+            "start_time_display": "2026-11-14 13:50:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 28,
+            "start_time_display": "2026-11-14 15:15:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-14 10:00:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 66756,
+        "name": "Cryptobots",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-14 09:20:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-14 12:05:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 23,
+            "start_time_display": "2026-11-14 14:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 29,
+            "start_time_display": "2026-11-14 15:25:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-14 10:45:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 69000,
+        "name": "King Khai Robotics",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-14 09:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 14,
+            "start_time_display": "2026-11-14 11:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 21,
+            "start_time_display": "2026-11-14 13:50:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 29,
+            "start_time_display": "2026-11-14 15:25:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-14 10:00:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 69015,
+        "name": "Quantum Tacocats",
+        "matches": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-14 09:55:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-14 11:20:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 20,
+            "start_time_display": "2026-11-14 13:40:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 35,
+            "start_time_display": "2026-11-14 16:25:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-14 14:45:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 71748,
+        "name": "Volt Vipers",
+        "matches": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-14 10:05:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-14 11:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 27,
+            "start_time_display": "2026-11-14 14:55:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 35,
+            "start_time_display": "2026-11-14 16:25:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-14 14:00:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 72257,
+        "name": "Lego Benders",
+        "matches": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-14 10:05:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-14 11:20:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 19,
+            "start_time_display": "2026-11-14 13:30:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 34,
+            "start_time_display": "2026-11-14 16:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-14 14:45:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 72884,
+        "name": "FLL-C 72884 Cyber Cookies",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-14 09:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 17,
+            "start_time_display": "2026-11-14 13:00:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 23,
+            "start_time_display": "2026-11-14 14:10:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 30,
+            "start_time_display": "2026-11-14 15:35:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-14 10:45:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 73516,
+        "name": "Dino Nuggets (BBQ)",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-14 09:20:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-14 11:55:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 22,
+            "start_time_display": "2026-11-14 14:00:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 30,
+            "start_time_display": "2026-11-14 15:35:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-14 10:00:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 74260,
+        "name": "EcoSpark",
+        "matches": [
+          {
+            "number": 7,
+            "start_time_display": "2026-11-14 10:20:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-14 11:35:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 26,
+            "start_time_display": "2026-11-14 14:45:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 33,
+            "start_time_display": "2026-11-14 16:05:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-14 13:15:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 75064,
+        "name": "Dolphin1",
+        "matches": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-14 09:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 10,
+            "start_time_display": "2026-11-14 11:00:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 19,
+            "start_time_display": "2026-11-14 13:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 36,
+            "start_time_display": "2026-11-14 16:35:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-14 14:00:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 75563,
+        "name": "Team AVA",
+        "matches": [
+          {
+            "number": 9,
+            "start_time_display": "2026-11-14 10:40:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 18,
+            "start_time_display": "2026-11-14 13:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 24,
+            "start_time_display": "2026-11-14 14:25:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 32,
+            "start_time_display": "2026-11-14 15:55:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-14 11:30:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 75758,
+        "name": "Gryffindor Lions",
+        "matches": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-14 09:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-14 11:10:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 20,
+            "start_time_display": "2026-11-14 13:40:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 36,
+            "start_time_display": "2026-11-14 16:35:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-14 14:45:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 75957,
+        "name": "PieceGalore",
+        "matches": [
+          {
+            "number": 9,
+            "start_time_display": "2026-11-14 10:40:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-14 11:35:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 25,
+            "start_time_display": "2026-11-14 14:35:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 31,
+            "start_time_display": "2026-11-14 15:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-14 13:15:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 76254,
+        "name": "Chocolate Frogs",
+        "matches": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-14 09:45:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 10,
+            "start_time_display": "2026-11-14 11:00:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 27,
+            "start_time_display": "2026-11-14 14:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 34,
+            "start_time_display": "2026-11-14 16:15:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-14 14:00:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 77089,
+        "name": "Team Ocean Reef",
+        "matches": [
+          {
+            "number": 8,
+            "start_time_display": "2026-11-14 10:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 18,
+            "start_time_display": "2026-11-14 13:10:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 25,
+            "start_time_display": "2026-11-14 14:35:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 33,
+            "start_time_display": "2026-11-14 16:05:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-14 11:30:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      }
+    ],
+    "areas": [
+      {
+        "name": "Judging",
+        "table_header_class": "violet-300",
+        "rooms": [
+          {
+            "name": "Yellow Pod 1"
+          },
+          {
+            "name": "Red Pod 2"
+          },
+          {
+            "name": "Green Pod 3"
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time": "2026-11-14 10:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "66163",
+              "69000",
+              "73516"
+            ]
+          },
+          {
+            "number": 2,
+            "start_time": "2026-11-14 10:45:00-08:00",
+            "length": 30,
+            "rooms": [
+              "60502",
+              "66756",
+              "72884"
+            ]
+          },
+          {
+            "number": 3,
+            "start_time": "2026-11-14 11:30:00-08:00",
+            "length": 30,
+            "rooms": [
+              "65685",
+              "75563",
+              "77089"
+            ]
+          },
+          {
+            "number": 4,
+            "start_time": "2026-11-14 13:15:00-08:00",
+            "length": 30,
+            "rooms": [
+              "75957",
+              "60514",
+              "74260"
+            ]
+          },
+          {
+            "number": 5,
+            "start_time": "2026-11-14 14:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "76254",
+              "71748",
+              "75064"
+            ]
+          },
+          {
+            "number": 6,
+            "start_time": "2026-11-14 14:45:00-08:00",
+            "length": 30,
+            "rooms": [
+              "72257",
+              "69015",
+              "75758"
+            ]
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "id": 1229,
+        "name": "Red Table"
+      },
+      {
+        "id": 1230,
+        "name": "Blue Table"
+      }
+    ],
+    "matches": [
+      {
+        "number": 1,
+        "start_time": "2026-11-14 09:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66163 - Dino Nuggets (Ketchup)",
+          "#72884 - FLL-C 72884 Cyber Cookies"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 2,
+        "start_time": "2026-11-14 09:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66756 - Cryptobots",
+          "#73516 - Dino Nuggets (BBQ)"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 3,
+        "start_time": "2026-11-14 09:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60502 - CodeBreakerz",
+          "#69000 - King Khai Robotics"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 4,
+        "start_time": "2026-11-14 09:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76254 - Chocolate Frogs",
+          "#75758 - Gryffindor Lions"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 5,
+        "start_time": "2026-11-14 09:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#69015 - Quantum Tacocats",
+          "#75064 - Dolphin1"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 6,
+        "start_time": "2026-11-14 10:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72257 - Lego Benders",
+          "#71748 - Volt Vipers"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 7,
+        "start_time": "2026-11-14 10:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#65685 - Existential BREAD (65685)",
+          "#74260 - EcoSpark"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 8,
+        "start_time": "2026-11-14 10:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60514 - CodeMasterz",
+          "#77089 - Team Ocean Reef"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 9,
+        "start_time": "2026-11-14 10:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75957 - PieceGalore",
+          "#75563 - Team AVA"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 10,
+        "start_time": "2026-11-14 11:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75064 - Dolphin1",
+          "#76254 - Chocolate Frogs"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 11,
+        "start_time": "2026-11-14 11:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75758 - Gryffindor Lions",
+          "#71748 - Volt Vipers"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 12,
+        "start_time": "2026-11-14 11:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#69015 - Quantum Tacocats",
+          "#72257 - Lego Benders"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 13,
+        "start_time": "2026-11-14 11:35:00-08:00",
+        "length": 10,
+        "tables": [
+          "#74260 - EcoSpark",
+          "#75957 - PieceGalore"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 14,
+        "start_time": "2026-11-14 11:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60514 - CodeMasterz",
+          "#69000 - King Khai Robotics"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 15,
+        "start_time": "2026-11-14 11:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#73516 - Dino Nuggets (BBQ)",
+          "#66163 - Dino Nuggets (Ketchup)"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 16,
+        "start_time": "2026-11-14 12:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66756 - Cryptobots",
+          "#60502 - CodeBreakerz"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 17,
+        "start_time": "2026-11-14 13:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72884 - FLL-C 72884 Cyber Cookies",
+          "#65685 - Existential BREAD (65685)"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 18,
+        "start_time": "2026-11-14 13:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#77089 - Team Ocean Reef",
+          "#75563 - Team AVA"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 19,
+        "start_time": "2026-11-14 13:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72257 - Lego Benders",
+          "#75064 - Dolphin1"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 20,
+        "start_time": "2026-11-14 13:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75758 - Gryffindor Lions",
+          "#69015 - Quantum Tacocats"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 21,
+        "start_time": "2026-11-14 13:50:00-08:00",
+        "length": 10,
+        "tables": [
+          "#69000 - King Khai Robotics",
+          "#66163 - Dino Nuggets (Ketchup)"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 22,
+        "start_time": "2026-11-14 14:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60502 - CodeBreakerz",
+          "#73516 - Dino Nuggets (BBQ)"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 23,
+        "start_time": "2026-11-14 14:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72884 - FLL-C 72884 Cyber Cookies",
+          "#66756 - Cryptobots"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 24,
+        "start_time": "2026-11-14 14:25:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75563 - Team AVA",
+          "#65685 - Existential BREAD (65685)"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 25,
+        "start_time": "2026-11-14 14:35:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75957 - PieceGalore",
+          "#77089 - Team Ocean Reef"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 26,
+        "start_time": "2026-11-14 14:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#74260 - EcoSpark",
+          "#60514 - CodeMasterz"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 27,
+        "start_time": "2026-11-14 14:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71748 - Volt Vipers",
+          "#76254 - Chocolate Frogs"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 28,
+        "start_time": "2026-11-14 15:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66163 - Dino Nuggets (Ketchup)",
+          "#60502 - CodeBreakerz"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 29,
+        "start_time": "2026-11-14 15:25:00-08:00",
+        "length": 10,
+        "tables": [
+          "#69000 - King Khai Robotics",
+          "#66756 - Cryptobots"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 30,
+        "start_time": "2026-11-14 15:35:00-08:00",
+        "length": 10,
+        "tables": [
+          "#73516 - Dino Nuggets (BBQ)",
+          "#72884 - FLL-C 72884 Cyber Cookies"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 31,
+        "start_time": "2026-11-14 15:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#65685 - Existential BREAD (65685)",
+          "#75957 - PieceGalore"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 32,
+        "start_time": "2026-11-14 15:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75563 - Team AVA",
+          "#60514 - CodeMasterz"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 33,
+        "start_time": "2026-11-14 16:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#77089 - Team Ocean Reef",
+          "#74260 - EcoSpark"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 34,
+        "start_time": "2026-11-14 16:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76254 - Chocolate Frogs",
+          "#72257 - Lego Benders"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 35,
+        "start_time": "2026-11-14 16:25:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71748 - Volt Vipers",
+          "#69015 - Quantum Tacocats"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 36,
+        "start_time": "2026-11-14 16:35:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75064 - Dolphin1",
+          "#75758 - Gryffindor Lions"
+        ],
+        "round": "3",
+        "practice": false
+      }
+    ]
+  },
+  "schedule_config": {
+    "last_updated": "2026-11-13 02:20:18.865927+00:00",
+    "revision": 2
+  },
+  "season_flags": {
+    "is_fll_challenge": true
+  },
+  "teams_with_results": [
+    2432,
+    2308,
+    2372,
+    2504,
+    2444,
+    2509,
+    2321,
+    2386,
+    2515,
+    2274,
+    2471,
+    2346,
+    2347,
+    2540,
+    2350,
+    2420,
+    2488,
+    2489
+  ]
 }

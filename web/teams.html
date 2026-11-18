@@ -766,7 +766,7 @@
         <div class="logo-badge">FLL</div>
         <div class="title-group">
           <h1>NorCal FLL 全部参赛队伍全景看板</h1>
-          <p class="subtitle">MyLumi Public Teams 549 支注册队伍深度统计与资质诊断</p>
+          <p class="subtitle">MyLumi Public Teams 565 支注册队伍深度统计与资质诊断</p>
         </div>
       </div>
       
@@ -780,7 +780,7 @@
 
       <div class="header-season-tag">
         <span class="live-dot"></span>
-        <span id="data-updated-label">549 支已爬取队伍</span>
+        <span id="data-updated-label">565 支已爬取队伍</span>
       </div>
     </div>
   </header>
@@ -790,9 +790,9 @@
     <section class="hero-section" style="padding-top: 20px;">
       <div class="hero-content">
         <div class="hero-badge">2026 NorCal FIRST LEGO League 官方注册队伍</div>
-        <h2>549 支参赛队伍全景数据分析与合规诊断</h2>
+        <h2>565 支参赛队伍全景数据分析与合规诊断</h2>
         <p class="hero-desc">
-          涵盖北加州 76 个城市、119 个学校与机构的全部注册队伍数据。多维透视项目组别结构、合规审核瓶颈（指纹审查、花名册达标、全美筛查）、区域集中度与教练配置。
+          涵盖北加州 80 个城市、123 个学校与机构的全部注册队伍数据。多维透视项目组别结构、合规审核瓶颈（指纹审查、花名册达标、全美筛查）、区域集中度与教练配置。
         </p>
 
         <!-- Board Filter Bar (Only show FLL Challenge or other programs) -->
@@ -803,22 +803,22 @@
           </div>
           <div class="board-filter-pills" id="boardFilterPills">
             <button class="board-pill active" data-program="ALL">
-              <span>🌐 全部项目组别 (549)</span>
+              <span>🌐 全部项目组别 (565)</span>
             </button>
             <button class="board-pill highlight" data-program="FIRST LEGO League: Challenge" id="btnFilterChallenge">
-              <span>🏆 只看 FLL-Challenge (367)</span>
+              <span>🏆 只看 FLL-Challenge (370)</span>
             </button>
             <button class="board-pill" data-program="FIRST LEGO League: Explore">
-              <span>🧩 FLL Explore (122)</span>
+              <span>🧩 FLL Explore (130)</span>
             </button>
             <button class="board-pill" data-program="Future Edition">
-              <span>🚀 Future Edition 试点 (60)</span>
+              <span>🚀 Future Edition 试点 (65)</span>
             </button>
             <button class="board-pill highlight" id="btnFilterVeteranOnly" title="点击切换：仅看往届老牌强队 (跨赛季/晋级/多次获奖)">
-              <span>👑 老牌强队 (<span id="veteranCountBadge">143</span>)</span>
+              <span>👑 老牌强队 (<span id="veteranCountBadge">189</span>)</span>
             </button>
             <button class="board-pill ready-pill" id="btnFilterReadyOnly" title="点击切换：只看全部状态都已通过(Ready)的队伍">
-              <span>✅ 仅看全部Ready队伍 (<span id="readyCountBadge">247</span>)</span>
+              <span>✅ 仅看全部Ready队伍 (<span id="readyCountBadge">264</span>)</span>
             </button>
           </div>
         </div>
@@ -827,18 +827,18 @@
         <div class="kpi-grid">
           <div class="kpi-card">
             <div class="kpi-label" id="kpi-label-total">队伍总数 (Total Teams)</div>
-            <div class="kpi-value text-cyan" id="kpi-total">549</div>
+            <div class="kpi-value text-cyan" id="kpi-total">565</div>
             <div class="kpi-sub" id="kpi-sub-total">北加州各级别注册队伍</div>
           </div>
           <div class="kpi-card">
             <div class="kpi-label" id="kpi-label-ready">完全就绪率 (Fully Ready)</div>
-            <div class="kpi-value text-emerald" id="kpi-ready-pct">45.0%</div>
-            <div class="kpi-sub" id="kpi-sub-ready">247 队达成全部审核通过</div>
+            <div class="kpi-value text-emerald" id="kpi-ready-pct">46.7%</div>
+            <div class="kpi-sub" id="kpi-sub-ready">264 队达成全部审核通过</div>
           </div>
           <div class="kpi-card">
             <div class="kpi-label" id="kpi-label-history">往届实战战队 (Veteran/Exp)</div>
-            <div class="kpi-value text-purple" id="kpi-history">305 队</div>
-            <div class="kpi-sub" id="kpi-sub-history">55.6% 战队拥有历届实战经验</div>
+            <div class="kpi-value text-purple" id="kpi-history">315 队</div>
+            <div class="kpi-sub" id="kpi-sub-history">55.8% 战队拥有历届实战经验</div>
           </div>
           <div class="kpi-card">
             <div class="kpi-label" id="kpi-label-awards">荣誉斩获战队 (Awarded)</div>
@@ -1089,7 +1089,7 @@
   </div>
 
   <!-- Data Script -->
-  <script src="teams_data.js?v=20261027_sync_v8"></script>
+  <script src="teams_data.js?v=20261118_sync_v11"></script>
   <script>
     // State
     const allTeams = window.PUBLIC_TEAMS_LIST || [];
@@ -1586,7 +1586,7 @@
         document.getElementById("kpi-sub-total").textContent = `占当前组别的 ${pctOfProg}% (${metrics.total_teams}/${baseMetrics.total_teams})`;
       } else if (isChallenge) {
         document.getElementById("kpi-label-total").textContent = "FLL Challenge 队伍总数";
-        document.getElementById("kpi-sub-total").textContent = `占全部队伍的 66.8% (367/549)`;
+        document.getElementById("kpi-sub-total").textContent = `占全部队伍的 65.5% (370/565)`;
       } else if (isAll) {
         document.getElementById("kpi-label-total").textContent = "队伍总数 (Total Teams)";
         document.getElementById("kpi-sub-total").textContent = "北加州各级别全部注册队伍";

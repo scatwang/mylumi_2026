@@ -1,4 +1,1299 @@
 {
   "status": "ok",
-  "schedules": null
+  "schedules": {
+    "match_headers": [
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table"
+    ],
+    "judging_area_headers": [
+      "Judging"
+    ],
+    "judging_headers": [
+      "#",
+      "Time",
+      "Room"
+    ],
+    "teams": [
+      {
+        "number": 7460,
+        "name": "Tiger Robotics 4",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-15 09:30:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-15 12:05:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 22,
+            "start_time_display": "2026-11-15 14:00:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 28,
+            "start_time_display": "2026-11-15 15:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-15 10:45:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 29151,
+        "name": "Tiger Robotics 3",
+        "matches": [
+          {
+            "number": 7,
+            "start_time_display": "2026-11-15 10:20:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 17,
+            "start_time_display": "2026-11-15 13:00:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 24,
+            "start_time_display": "2026-11-15 14:25:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 31,
+            "start_time_display": "2026-11-15 15:45:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-15 11:30:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 37484,
+        "name": "Nope",
+        "matches": [
+          {
+            "number": 9,
+            "start_time_display": "2026-11-15 10:40:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 18,
+            "start_time_display": "2026-11-15 13:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 24,
+            "start_time_display": "2026-11-15 14:25:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 32,
+            "start_time_display": "2026-11-15 15:55:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-15 11:30:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 53592,
+        "name": "Tiger Robotics 1",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-15 09:10:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-15 11:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 21,
+            "start_time_display": "2026-11-15 13:50:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 28,
+            "start_time_display": "2026-11-15 15:15:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-15 10:00:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 60788,
+        "name": "Sea Tractor",
+        "matches": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-15 10:05:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-15 11:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 27,
+            "start_time_display": "2026-11-15 14:55:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 35,
+            "start_time_display": "2026-11-15 16:25:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-15 14:00:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 66219,
+        "name": "CougarBots",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-15 09:20:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-15 11:55:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 22,
+            "start_time_display": "2026-11-15 14:00:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 30,
+            "start_time_display": "2026-11-15 15:35:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-15 10:00:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 66668,
+        "name": "Springer Legonauts",
+        "matches": [
+          {
+            "number": 8,
+            "start_time_display": "2026-11-15 10:30:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 14,
+            "start_time_display": "2026-11-15 11:45:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 26,
+            "start_time_display": "2026-11-15 14:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 32,
+            "start_time_display": "2026-11-15 15:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-15 13:15:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 66764,
+        "name": "Celsius and Beyond Lemons",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-15 09:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 14,
+            "start_time_display": "2026-11-15 11:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 21,
+            "start_time_display": "2026-11-15 13:50:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 29,
+            "start_time_display": "2026-11-15 15:25:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-15 10:00:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 68202,
+        "name": "Curious Earthlings",
+        "matches": [
+          {
+            "number": 9,
+            "start_time_display": "2026-11-15 10:40:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-15 11:35:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 25,
+            "start_time_display": "2026-11-15 14:35:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 31,
+            "start_time_display": "2026-11-15 15:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-15 13:15:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 68218,
+        "name": "Tiger Robotics 5",
+        "matches": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-15 09:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-15 11:10:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 20,
+            "start_time_display": "2026-11-15 13:40:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 36,
+            "start_time_display": "2026-11-15 16:35:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-15 14:45:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 70000,
+        "name": "Bulldog Bots",
+        "matches": [
+          {
+            "number": 8,
+            "start_time_display": "2026-11-15 10:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 18,
+            "start_time_display": "2026-11-15 13:10:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 25,
+            "start_time_display": "2026-11-15 14:35:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 33,
+            "start_time_display": "2026-11-15 16:05:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-15 11:30:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 71616,
+        "name": "  dumbots",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-15 09:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 17,
+            "start_time_display": "2026-11-15 13:00:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 23,
+            "start_time_display": "2026-11-15 14:10:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 30,
+            "start_time_display": "2026-11-15 15:35:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-15 10:45:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 72904,
+        "name": "Tiger Robotics 6",
+        "matches": [
+          {
+            "number": 7,
+            "start_time_display": "2026-11-15 10:20:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-15 11:35:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 26,
+            "start_time_display": "2026-11-15 14:45:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 33,
+            "start_time_display": "2026-11-15 16:05:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-15 13:15:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 75803,
+        "name": "Evolution Bots",
+        "matches": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-15 09:55:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-15 11:20:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 20,
+            "start_time_display": "2026-11-15 13:40:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 35,
+            "start_time_display": "2026-11-15 16:25:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-15 14:45:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 76238,
+        "name": "Lego Legends",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-15 09:20:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-15 12:05:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 23,
+            "start_time_display": "2026-11-15 14:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 29,
+            "start_time_display": "2026-11-15 15:25:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-15 10:45:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 76253,
+        "name": "Biomes",
+        "matches": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-15 10:05:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-15 11:20:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 19,
+            "start_time_display": "2026-11-15 13:30:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 34,
+            "start_time_display": "2026-11-15 16:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-15 14:45:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 76443,
+        "name": "Robox",
+        "matches": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-15 09:45:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 10,
+            "start_time_display": "2026-11-15 11:00:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 27,
+            "start_time_display": "2026-11-15 14:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 34,
+            "start_time_display": "2026-11-15 16:15:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-15 14:00:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 77241,
+        "name": "Tiger Robotics 7",
+        "matches": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-15 09:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 10,
+            "start_time_display": "2026-11-15 11:00:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 19,
+            "start_time_display": "2026-11-15 13:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 36,
+            "start_time_display": "2026-11-15 16:35:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-15 14:00:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      }
+    ],
+    "areas": [
+      {
+        "name": "Judging",
+        "table_header_class": "violet-300",
+        "rooms": [
+          {
+            "name": "Yellow Pod 1"
+          },
+          {
+            "name": "Red Pod 2"
+          },
+          {
+            "name": "Green Pod 3"
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time": "2026-11-15 10:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "53592",
+              "66764",
+              "66219"
+            ]
+          },
+          {
+            "number": 2,
+            "start_time": "2026-11-15 10:45:00-08:00",
+            "length": 30,
+            "rooms": [
+              "7460",
+              "76238",
+              "71616"
+            ]
+          },
+          {
+            "number": 3,
+            "start_time": "2026-11-15 11:30:00-08:00",
+            "length": 30,
+            "rooms": [
+              "29151",
+              "37484",
+              "70000"
+            ]
+          },
+          {
+            "number": 4,
+            "start_time": "2026-11-15 13:15:00-08:00",
+            "length": 30,
+            "rooms": [
+              "68202",
+              "66668",
+              "72904"
+            ]
+          },
+          {
+            "number": 5,
+            "start_time": "2026-11-15 14:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "76443",
+              "60788",
+              "77241"
+            ]
+          },
+          {
+            "number": 6,
+            "start_time": "2026-11-15 14:45:00-08:00",
+            "length": 30,
+            "rooms": [
+              "76253",
+              "75803",
+              "68218"
+            ]
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "id": 1234,
+        "name": "Red Table"
+      },
+      {
+        "id": 1235,
+        "name": "Blue Table"
+      }
+    ],
+    "matches": [
+      {
+        "number": 1,
+        "start_time": "2026-11-15 09:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#53592 - Tiger Robotics 1",
+          "#71616 -   dumbots"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 2,
+        "start_time": "2026-11-15 09:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76238 - Lego Legends",
+          "#66219 - CougarBots"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 3,
+        "start_time": "2026-11-15 09:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#7460 - Tiger Robotics 4",
+          "#66764 - Celsius and Beyond Lemons"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 4,
+        "start_time": "2026-11-15 09:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76443 - Robox",
+          "#68218 - Tiger Robotics 5"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 5,
+        "start_time": "2026-11-15 09:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75803 - Evolution Bots",
+          "#77241 - Tiger Robotics 7"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 6,
+        "start_time": "2026-11-15 10:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76253 - Biomes",
+          "#60788 - Sea Tractor"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 7,
+        "start_time": "2026-11-15 10:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#29151 - Tiger Robotics 3",
+          "#72904 - Tiger Robotics 6"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 8,
+        "start_time": "2026-11-15 10:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66668 - Springer Legonauts",
+          "#70000 - Bulldog Bots"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 9,
+        "start_time": "2026-11-15 10:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#68202 - Curious Earthlings",
+          "#37484 - Nope"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 10,
+        "start_time": "2026-11-15 11:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#77241 - Tiger Robotics 7",
+          "#76443 - Robox"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 11,
+        "start_time": "2026-11-15 11:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#68218 - Tiger Robotics 5",
+          "#60788 - Sea Tractor"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 12,
+        "start_time": "2026-11-15 11:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75803 - Evolution Bots",
+          "#76253 - Biomes"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 13,
+        "start_time": "2026-11-15 11:35:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72904 - Tiger Robotics 6",
+          "#68202 - Curious Earthlings"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 14,
+        "start_time": "2026-11-15 11:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66668 - Springer Legonauts",
+          "#66764 - Celsius and Beyond Lemons"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 15,
+        "start_time": "2026-11-15 11:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66219 - CougarBots",
+          "#53592 - Tiger Robotics 1"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 16,
+        "start_time": "2026-11-15 12:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76238 - Lego Legends",
+          "#7460 - Tiger Robotics 4"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 17,
+        "start_time": "2026-11-15 13:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71616 -   dumbots",
+          "#29151 - Tiger Robotics 3"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 18,
+        "start_time": "2026-11-15 13:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#70000 - Bulldog Bots",
+          "#37484 - Nope"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 19,
+        "start_time": "2026-11-15 13:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76253 - Biomes",
+          "#77241 - Tiger Robotics 7"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 20,
+        "start_time": "2026-11-15 13:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#68218 - Tiger Robotics 5",
+          "#75803 - Evolution Bots"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 21,
+        "start_time": "2026-11-15 13:50:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66764 - Celsius and Beyond Lemons",
+          "#53592 - Tiger Robotics 1"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 22,
+        "start_time": "2026-11-15 14:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#7460 - Tiger Robotics 4",
+          "#66219 - CougarBots"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 23,
+        "start_time": "2026-11-15 14:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71616 -   dumbots",
+          "#76238 - Lego Legends"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 24,
+        "start_time": "2026-11-15 14:25:00-08:00",
+        "length": 10,
+        "tables": [
+          "#37484 - Nope",
+          "#29151 - Tiger Robotics 3"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 25,
+        "start_time": "2026-11-15 14:35:00-08:00",
+        "length": 10,
+        "tables": [
+          "#68202 - Curious Earthlings",
+          "#70000 - Bulldog Bots"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 26,
+        "start_time": "2026-11-15 14:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72904 - Tiger Robotics 6",
+          "#66668 - Springer Legonauts"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 27,
+        "start_time": "2026-11-15 14:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60788 - Sea Tractor",
+          "#76443 - Robox"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 28,
+        "start_time": "2026-11-15 15:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#53592 - Tiger Robotics 1",
+          "#7460 - Tiger Robotics 4"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 29,
+        "start_time": "2026-11-15 15:25:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66764 - Celsius and Beyond Lemons",
+          "#76238 - Lego Legends"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 30,
+        "start_time": "2026-11-15 15:35:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66219 - CougarBots",
+          "#71616 -   dumbots"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 31,
+        "start_time": "2026-11-15 15:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#29151 - Tiger Robotics 3",
+          "#68202 - Curious Earthlings"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 32,
+        "start_time": "2026-11-15 15:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#37484 - Nope",
+          "#66668 - Springer Legonauts"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 33,
+        "start_time": "2026-11-15 16:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#70000 - Bulldog Bots",
+          "#72904 - Tiger Robotics 6"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 34,
+        "start_time": "2026-11-15 16:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76443 - Robox",
+          "#76253 - Biomes"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 35,
+        "start_time": "2026-11-15 16:25:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60788 - Sea Tractor",
+          "#75803 - Evolution Bots"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 36,
+        "start_time": "2026-11-15 16:35:00-08:00",
+        "length": 10,
+        "tables": [
+          "#77241 - Tiger Robotics 7",
+          "#68218 - Tiger Robotics 5"
+        ],
+        "round": "3",
+        "practice": false
+      }
+    ]
+  },
+  "schedule_config": {
+    "last_updated": "2026-11-13 03:12:16.640096+00:00",
+    "revision": 4
+  },
+  "season_flags": {
+    "is_fll_challenge": true
+  },
+  "teams_with_results": [
+    2375,
+    2503,
+    2383,
+    2448,
+    2449,
+    2450,
+    2451,
+    2452,
+    2453,
+    2457,
+    2330,
+    2463,
+    2474,
+    2298,
+    2352,
+    2486,
+    2490,
+    2303
+  ]
 }

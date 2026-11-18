@@ -3,6 +3,7 @@
  */
 
 let currentWeekendFilter = 'all';
+let currentChampionshipFilter = 'all';
 let currentSearchTerm = '';
 let currentSortColumn = 'date';
 let currentSortDirection = 'asc';
@@ -305,10 +306,36 @@ function renderInductionTables() {
  */
 function filterWeekend(wk) {
   currentWeekendFilter = wk;
-  document.querySelectorAll('.pill-btn').forEach(btn => {
+  document.querySelectorAll('#weekend-pills .pill-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.filter === wk);
   });
   renderMatrixTable();
+}
+
+/**
+ * Filter by Championship Group
+ */
+function filterChampionship(champKey) {
+  currentChampionshipFilter = champKey;
+  document.querySelectorAll('#championship-pills .champ-pill').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.champ === champKey);
+  });
+  renderMatrixTable();
+}
+
+/**
+ * Toggle Championship Grouping & Rules Panel
+ */
+function toggleChampionshipPanel() {
+  const panel = document.getElementById('championship-panel');
+  const btn = document.getElementById('btn-toggle-championship');
+  if (!panel) return;
+
+  const isHidden = panel.style.display === 'none';
+  panel.style.display = isHidden ? 'block' : 'none';
+  if (btn) {
+    btn.classList.toggle('active', isHidden);
+  }
 }
 
 /**
@@ -376,8 +403,10 @@ function getSortValue(e, column) {
       return (e.venue_name || '').toLowerCase();
     case 'city':
       return (e.city || '').toLowerCase();
+    case 'championship':
+      return ((e.championship && e.championship.key) || 'zzz').toLowerCase();
     case 'capacity':
-      return e.capacity || 0;
+      return (e.championship && e.championship.advancing_slots) ? (e.championship.advancing_slots * 100 + (e.total_registered || 0)) : (e.capacity || 0);
     case 'ly_max':
       return lyM && lyM.max_score ? lyM.max_score : (bench.all_time_venue_max || -1);
     case 'ly_top3':
@@ -410,9 +439,14 @@ function renderMatrixTable() {
     if (currentWeekendFilter !== 'all' && String(e.weekend) !== currentWeekendFilter) {
       return false;
     }
+    const chKey = (e.championship && e.championship.key) || 'other';
+    if (currentChampionshipFilter !== 'all' && chKey !== currentChampionshipFilter) {
+      return false;
+    }
     if (currentSearchTerm) {
       const q = currentSearchTerm;
-      const haystack = `${e.name} ${e.venue_name} ${e.city}`.toLowerCase();
+      const chName = (e.championship && `${e.championship.name} ${e.championship.cn_name} ${e.championship.short_name}`) || '';
+      const haystack = `${e.name} ${e.venue_name} ${e.city} ${chName}`.toLowerCase();
       if (!haystack.includes(q)) return false;
     }
     return true;
@@ -443,7 +477,7 @@ function renderMatrixTable() {
   if (events.length === 0) {
     tbody.innerHTML = `
       <tr>
-        <td colspan="12" style="text-align: center; padding: 3rem; color: var(--text-dim);">
+        <td colspan="13" style="text-align: center; padding: 3rem; color: var(--text-dim);">
           No tournaments matching current filter or search criteria.
         </td>
       </tr>
@@ -533,6 +567,23 @@ function renderMatrixTable() {
     const expandBtnIcon = isExpanded ? '▲' : '▼';
     const expandBtnText = isExpanded ? '收起' : '历年对比';
 
+    // Championship badge & Advancement slots
+    const ch = e.championship || {};
+    let champBadgeHtml = '<span style="color:var(--text-dim); font-size:0.78rem;">—</span>';
+    if (ch.key === 'crane') {
+      champBadgeHtml = `<span style="display:inline-flex; align-items:center; gap:4px; padding:3px 9px; border-radius:999px; font-size:0.76rem; font-weight:600; background:rgba(244,114,182,0.15); color:#f472b6; border:1px solid rgba(244,114,182,0.35);" title="${ch.name}">🦩 沙丘鹤 (Sandhill Crane)</span>`;
+    } else if (ch.key === 'checkerspot') {
+      champBadgeHtml = `<span style="display:inline-flex; align-items:center; gap:4px; padding:3px 9px; border-radius:999px; font-size:0.76rem; font-weight:600; background:rgba(56,189,248,0.15); color:#38bdf8; border:1px solid rgba(56,189,248,0.35);" title="${ch.name}">🦋 湾斑蝶 (Bay Checkerspot)</span>`;
+    } else if (ch.key === 'other') {
+      champBadgeHtml = `<span style="display:inline-flex; align-items:center; gap:4px; padding:3px 9px; border-radius:999px; font-size:0.74rem; font-weight:500; background:rgba(148,163,184,0.12); color:var(--text-muted); border:1px solid rgba(148,163,184,0.25);" title="${ch.name}">🚀 ${ch.cn_name || '其他组别'}</span>`;
+    }
+
+    const regCnt = e.total_registered != null ? e.total_registered : '—';
+    const capCnt = e.capacity || 18;
+    const slotsHtml = ch.is_challenge_qt
+      ? `<div style="font-size:0.75rem; color:#fde047; font-weight:600; margin-top:2px;" title="按当前 ${regCnt} 支参赛队分配 ${ch.advancing_slots} 个总决赛名额 (满额最高 ${ch.max_advancing_slots} 席)">🎯 晋级 ${ch.advancing_slots} 席 <span style="color:var(--text-dim); font-weight:normal;">(${ch.advancement_rate}%)</span></div>`
+      : `<div style="font-size:0.72rem; color:var(--text-dim); margin-top:2px;">无总决赛晋级</div>`;
+
     // Main Row
     const tr = document.createElement('tr');
     tr.className = `matrix-row ${isExpanded ? 'row-expanded' : ''}`;
@@ -554,7 +605,11 @@ function renderMatrixTable() {
         </div>
       </td>
       <td><span class="city-name-cell">${e.city}</span></td>
-      <td class="text-center font-mono">${e.capacity || 18}</td>
+      <td>${champBadgeHtml}</td>
+      <td class="text-center font-mono">
+        <div><strong>${regCnt}</strong> / ${capCnt} 队</div>
+        ${slotsHtml}
+      </td>
       <td class="text-center">${lyBadgeHtml}</td>
       <td class="text-right">${maxScore}</td>
       <td class="text-right font-mono">${top3Score}</td>
@@ -585,7 +640,7 @@ function renderMatrixTable() {
       subTr.id = `subrow-${e.id}`;
 
       subTr.innerHTML = `
-        <td colspan="12">
+        <td colspan="13">
           <div class="subrow-content">
             <div class="subrow-header">
               <div class="subrow-title">

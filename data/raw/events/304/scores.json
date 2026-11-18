@@ -1,6 +1,308 @@
 {
   "status": "ok",
-  "scores": [],
-  "number_of_rounds": null,
-  "show_results": false
+  "scores": [
+    {
+      "ranking": 1,
+      "number": 75798,
+      "name": "Shark Bytes",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 410,
+      "highest_display": 410,
+      "rounds": [
+        370,
+        410,
+        380
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        410,
+        380,
+        370
+      ],
+      "ordinal": "1st"
+    },
+    {
+      "ranking": 2,
+      "number": 57382,
+      "name": "RoboRise",
+      "judging_lane_name": "GREEN POD 3",
+      "highest": 400,
+      "highest_display": 400,
+      "rounds": [
+        370,
+        400,
+        300
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        400,
+        370,
+        300
+      ],
+      "ordinal": "2nd"
+    },
+    {
+      "ranking": 3,
+      "number": 56271,
+      "name": "BioClucks",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 320,
+      "highest_display": 320,
+      "rounds": [
+        240,
+        280,
+        320
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        320,
+        280,
+        240
+      ],
+      "ordinal": "3rd"
+    },
+    {
+      "ranking": 4,
+      "number": 53591,
+      "name": "Tiger Robotics 2",
+      "judging_lane_name": "GREEN POD 3",
+      "highest": 260,
+      "highest_display": 260,
+      "rounds": [
+        260,
+        205,
+        ""
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        260,
+        205,
+        0
+      ],
+      "ordinal": "4th"
+    },
+    {
+      "ranking": 5,
+      "number": 76441,
+      "name": "The Legends Foothill",
+      "judging_lane_name": "RED POD 2",
+      "highest": 250,
+      "highest_display": 250,
+      "rounds": [
+        160,
+        250,
+        135
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        250,
+        160,
+        135
+      ],
+      "ordinal": "5th"
+    },
+    {
+      "ranking": 6,
+      "number": 71481,
+      "name": "Westlake Robotics Emerald",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 240,
+      "highest_display": 240,
+      "rounds": [
+        190,
+        100,
+        240
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        240,
+        190,
+        100
+      ],
+      "ordinal": "6th"
+    },
+    {
+      "ranking": 7,
+      "number": 71480,
+      "name": "Westlake Robotics Gold",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 230,
+      "highest_display": 230,
+      "rounds": [
+        170,
+        200,
+        230
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        230,
+        200,
+        170
+      ],
+      "ordinal": "7th"
+    },
+    {
+      "ranking": 8,
+      "number": 68910,
+      "name": "Monkey Bricks",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 220,
+      "highest_display": 220,
+      "rounds": [
+        220,
+        210,
+        220
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        220,
+        220,
+        210
+      ],
+      "ordinal": "8th"
+    },
+    {
+      "ranking": 9,
+      "number": 52944,
+      "name": "Root and Reef Robotics",
+      "judging_lane_name": "RED POD 2",
+      "highest": 220,
+      "highest_display": 220,
+      "rounds": [
+        150,
+        220,
+        205
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        220,
+        205,
+        150
+      ],
+      "ordinal": "9th"
+    },
+    {
+      "ranking": 10,
+      "number": 76986,
+      "name": "Robo Glow",
+      "judging_lane_name": "GREEN POD 3",
+      "highest": 210,
+      "highest_display": 210,
+      "rounds": [
+        135,
+        210,
+        170
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        210,
+        170,
+        135
+      ],
+      "ordinal": "10th"
+    },
+    {
+      "ranking": 11,
+      "number": 52943,
+      "name": "Some Assembly Required",
+      "judging_lane_name": "RED POD 2",
+      "highest": 200,
+      "highest_display": 200,
+      "rounds": [
+        200,
+        130,
+        195
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        200,
+        195,
+        130
+      ],
+      "ordinal": "11th"
+    },
+    {
+      "ranking": 12,
+      "number": 77242,
+      "name": "Tiger Robotics 8",
+      "judging_lane_name": "RED POD 2",
+      "highest": 200,
+      "highest_display": 200,
+      "rounds": [
+        170,
+        200,
+        170
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        200,
+        170,
+        170
+      ],
+      "ordinal": "12th"
+    },
+    {
+      "ranking": 13,
+      "number": 76108,
+      "name": "PinkOreos!",
+      "judging_lane_name": "RED POD 2",
+      "highest": 200,
+      "highest_display": 200,
+      "rounds": [
+        115,
+        130,
+        200
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        200,
+        130,
+        115
+      ],
+      "ordinal": "13th"
+    },
+    {
+      "ranking": 14,
+      "number": 75446,
+      "name": "Bronco Bots",
+      "judging_lane_name": "GREEN POD 3",
+      "highest": 140,
+      "highest_display": 140,
+      "rounds": [
+        135,
+        140,
+        135
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        140,
+        135,
+        135
+      ],
+      "ordinal": "14th"
+    },
+    {
+      "ranking": 15,
+      "number": 57759,
+      "name": "Phoenixes",
+      "judging_lane_name": "GREEN POD 3",
+      "highest": 130,
+      "highest_display": 130,
+      "rounds": [
+        130,
+        130,
+        130
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        130,
+        130,
+        130
+      ],
+      "ordinal": "15th"
+    }
+  ],
+  "number_of_rounds": 3,
+  "show_results": true,
+  "show_gp": false
 }

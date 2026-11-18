@@ -1,4 +1,622 @@
 {
   "status": "ok",
-  "schedules": null
+  "schedules": {
+    "match_headers": [
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table"
+    ],
+    "judging_area_headers": [
+      "Judging"
+    ],
+    "judging_headers": [
+      "#",
+      "Time",
+      "Room"
+    ],
+    "teams": [
+      {
+        "number": 17494,
+        "name": "BioBots",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-14 09:30:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": true
+          },
+          {
+            "number": 8,
+            "start_time_display": "2026-11-14 11:45:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-14 13:45:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-14 14:30:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-14 10:45:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 48793,
+        "name": "Mountain House",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-14 09:15:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": true
+          },
+          {
+            "number": 6,
+            "start_time_display": "2026-11-14 11:15:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 9,
+            "start_time_display": "2026-11-14 13:15:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-14 14:30:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-14 10:00:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 61139,
+        "name": "Lightning Squad",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-14 09:15:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": true
+          },
+          {
+            "number": 8,
+            "start_time_display": "2026-11-14 11:45:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-14 14:00:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 14,
+            "start_time_display": "2026-11-14 14:40:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-14 10:45:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 68040,
+        "name": "MH Quantum",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-14 09:45:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": true
+          },
+          {
+            "number": 7,
+            "start_time_display": "2026-11-14 11:30:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-14 13:45:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-14 14:50:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-14 13:00:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 71252,
+        "name": "CrossWired",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-14 09:45:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": true
+          },
+          {
+            "number": 5,
+            "start_time_display": "2026-11-14 11:00:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 10,
+            "start_time_display": "2026-11-14 13:30:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-14 15:00:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-14 11:30:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 71435,
+        "name": "Servo Dei",
+        "matches": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-14 10:00:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": true
+          },
+          {
+            "number": 7,
+            "start_time_display": "2026-11-14 11:30:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-14 14:00:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-14 15:00:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-14 13:00:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 71772,
+        "name": "Quantum (A to Z) Square",
+        "matches": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-14 10:00:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": true
+          },
+          {
+            "number": 5,
+            "start_time_display": "2026-11-14 11:00:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 9,
+            "start_time_display": "2026-11-14 13:15:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-14 14:50:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-14 11:30:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 72684,
+        "name": "ThunderBots",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-14 09:30:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": true
+          },
+          {
+            "number": 6,
+            "start_time_display": "2026-11-14 11:15:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          },
+          {
+            "number": 10,
+            "start_time_display": "2026-11-14 13:30:00-08:00",
+            "length": 10,
+            "table_name": "BLUE TABLE B",
+            "practice": false
+          },
+          {
+            "number": 14,
+            "start_time_display": "2026-11-14 14:40:00-08:00",
+            "length": 10,
+            "table_name": "RED TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-14 10:00:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      }
+    ],
+    "areas": [
+      {
+        "name": "Judging",
+        "table_header_class": "violet-300",
+        "rooms": [
+          {
+            "name": "YELLOW POD 1"
+          },
+          {
+            "name": "RED POD 2"
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time": "2026-11-14 10:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "48793 - Mountain House",
+              "72684 - ThunderBots"
+            ]
+          },
+          {
+            "number": 2,
+            "start_time": "2026-11-14 10:45:00-08:00",
+            "length": 30,
+            "rooms": [
+              "17494 - BioBots",
+              "61139 - Lightning Squad"
+            ]
+          },
+          {
+            "number": 3,
+            "start_time": "2026-11-14 11:30:00-08:00",
+            "length": 30,
+            "rooms": [
+              "71772 - Quantum (A to Z) Square",
+              "71252 - CrossWired"
+            ]
+          },
+          {
+            "number": 4,
+            "start_time": "2026-11-14 13:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "68040 - MH Quantum",
+              "71435 - Servo Dei"
+            ]
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "id": 1264,
+        "name": "RED TABLE A"
+      },
+      {
+        "id": 1265,
+        "name": "BLUE TABLE B"
+      }
+    ],
+    "matches": [
+      {
+        "number": 1,
+        "start_time": "2026-11-14 09:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#61139 - Lightning Squad",
+          "#48793 - Mountain House"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 2,
+        "start_time": "2026-11-14 09:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#17494 - BioBots",
+          "#72684 - ThunderBots"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 3,
+        "start_time": "2026-11-14 09:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#68040 - MH Quantum",
+          "#71252 - CrossWired"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 4,
+        "start_time": "2026-11-14 10:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71435 - Servo Dei",
+          "#71772 - Quantum (A to Z) Square"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 5,
+        "start_time": "2026-11-14 11:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71772 - Quantum (A to Z) Square",
+          "#71252 - CrossWired"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 6,
+        "start_time": "2026-11-14 11:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72684 - ThunderBots",
+          "#48793 - Mountain House"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 7,
+        "start_time": "2026-11-14 11:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#68040 - MH Quantum",
+          "#71435 - Servo Dei"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 8,
+        "start_time": "2026-11-14 11:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#61139 - Lightning Squad",
+          "#17494 - BioBots"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 9,
+        "start_time": "2026-11-14 13:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#48793 - Mountain House",
+          "#71772 - Quantum (A to Z) Square"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 10,
+        "start_time": "2026-11-14 13:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71252 - CrossWired",
+          "#72684 - ThunderBots"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 11,
+        "start_time": "2026-11-14 13:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#17494 - BioBots",
+          "#68040 - MH Quantum"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 12,
+        "start_time": "2026-11-14 14:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71435 - Servo Dei",
+          "#61139 - Lightning Squad"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 13,
+        "start_time": "2026-11-14 14:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#48793 - Mountain House",
+          "#17494 - BioBots"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 14,
+        "start_time": "2026-11-14 14:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72684 - ThunderBots",
+          "#61139 - Lightning Squad"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 15,
+        "start_time": "2026-11-14 14:50:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71772 - Quantum (A to Z) Square",
+          "#68040 - MH Quantum"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 16,
+        "start_time": "2026-11-14 15:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71252 - CrossWired",
+          "#71435 - Servo Dei"
+        ],
+        "round": "3",
+        "practice": false
+      }
+    ]
+  },
+  "schedule_config": {
+    "last_updated": "2026-11-09 04:27:45.955484+00:00",
+    "revision": 1
+  },
+  "season_flags": {
+    "is_fll_challenge": true
+  },
+  "teams_with_results": [
+    2339,
+    2378,
+    2285,
+    2414,
+    2477,
+    2482,
+    2328,
+    2458
+  ]
 }

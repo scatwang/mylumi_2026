@@ -1,5 +1,5 @@
 {
-  "count": 9,
+  "count": 10,
   "results": [
     {
       "id": 2483,
@@ -105,6 +105,18 @@
         "name": "WEBBS",
         "city": "Sunnyvale",
         "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2525,
+      "team": {
+        "id": 3086,
+        "number": 600699,
+        "name": "Cub Sparks",
+        "city": "San Jose",
+        "org_name": "Carolyn A. Clark Elementary"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false

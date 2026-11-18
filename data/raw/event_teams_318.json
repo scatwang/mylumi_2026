@@ -1,0 +1,91 @@
+{
+  "event_id": 318,
+  "event_name": "2026 NorCal FLL-E Festival - San Jose Midday - 12/6",
+  "count": 7,
+  "teams": [
+    {
+      "id": 2524,
+      "team": {
+        "id": 2877,
+        "number": 34047,
+        "name": "Team W.H.A.L.E.",
+        "city": "El Cerrito",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2529,
+      "team": {
+        "id": 2600,
+        "number": 34198,
+        "name": "Shadow Hunters",
+        "city": "Castro Valley",
+        "org_name": "Proctor Elementary, Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2541,
+      "team": {
+        "id": 3097,
+        "number": 36044,
+        "name": "Strive Robotics",
+        "city": "Elk Grove",
+        "org_name": "Strive School"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2526,
+      "team": {
+        "id": 3101,
+        "number": 36512,
+        "name": "Outside the Yellow Box",
+        "city": "Fremont",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2539,
+      "team": {
+        "id": 2869,
+        "number": 36596,
+        "name": "Glowing Fireflies",
+        "city": "Fremont",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2542,
+      "team": {
+        "id": 2871,
+        "number": 36814,
+        "name": "Rainforest Racers",
+        "city": "Fremont",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2527,
+      "team": {
+        "id": 2872,
+        "number": 36815,
+        "name": "BrainyBots",
+        "city": "Fremont",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    }
+  ]
+}

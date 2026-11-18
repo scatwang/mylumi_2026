@@ -2,7 +2,7 @@
 
 > **数据来源**: MyLumi Public Team API (`https://mylumi.playingatlearning.org/api/team/public/list/`)
 
-> **队伍总数**: **549 支** | **覆盖城市**: **76 个** | **归属组织/学校**: **119 个**
+> **队伍总数**: **566 支** | **覆盖城市**: **81 个** | **归属组织/学校**: **124 个**
 
 
 ---
@@ -11,9 +11,9 @@
 
 1. **队伍就绪度（Readiness）不高，仅约 1/3 队伍完全就绪**：
 
-   - 达到完全就绪 (`status = good`) 的队伍共 **247 支 (44.99%)**。
+   - 达到完全就绪 (`status = good`) 的队伍共 **269 支 (47.53%)**。
 
-   - 其余 **302 支队伍 (55.01%)** 仍卡在审核流或邀请中。
+   - 其余 **297 支队伍 (52.47%)** 仍卡在审核流或邀请中。
 
 2. **最大审核阻碍：花名册人数不足、加州指纹审查与队员/教练邀请**：
 
@@ -52,11 +52,11 @@
 
 | 比赛项目 (Program) | 队伍数 (Count) | 占比 (Percentage) | 状态 |
 | :--- | :---: | :---: | :--- |
-| **FIRST LEGO League: Challenge** | 367 | 66.85% | 主力组别 |
-| **FIRST LEGO League: Explore** | 122 | 22.22% | 主力组别 |
-| **FIRST LEGO League: Future Edition 3-5** | 29 | 5.28% | 创新/探索 |
-| **FIRST LEGO League: Future Edition 6-8** | 27 | 4.92% | 创新/探索 |
-| **FIRST LEGO League: Future Edition K-2** | 4 | 0.73% | 创新/探索 |
+| **FIRST LEGO League: Challenge** | 371 | 65.55% | 主力组别 |
+| **FIRST LEGO League: Explore** | 130 | 22.97% | 主力组别 |
+| **FIRST LEGO League: Future Edition 3-5** | 32 | 5.65% | 创新/探索 |
+| **FIRST LEGO League: Future Edition 6-8** | 27 | 4.77% | 创新/探索 |
+| **FIRST LEGO League: Future Edition K-2** | 6 | 1.06% | 创新/探索 |
 
 
 ## 3. 队伍合规与就绪度诊断 (Compliance & Readiness)
@@ -65,24 +65,24 @@
 
 | 状态代码 (Status) | 解释说明 | 队伍数 | 占比 |
 | :--- | :--- | :---: | :---: |
-| `good` | ✅ 完全合规就绪 (可参加正式赛事/抽签) | 247 | 44.99% |
-| `waiting_invites` | ⏳ 等待邀请接受 (队员/教练已发出邀请但未确认) | 175 | 31.88% |
-| `pending_fingerprinting` | ⚠️ 卡在加州指纹背景审查 (LiveScan / MRT 缺失) | 67 | 12.2% |
-| `waiting_members` | 👥 队伍人数不足 (未达 2 名正式学生队员最低门槛) | 21 | 3.83% |
-| `pending_national_screening` | 🔍 卡在 FIRST 全美背景调查 (Screening 待处理) | 17 | 3.1% |
-| `waiting_jotform` | 📝 线上免责表单/Jotform 待签署 | 16 | 2.91% |
-| `roster_overload` | 🚫 花名册超员 (超出官方人数上限) | 6 | 1.09% |
+| `good` | ✅ 完全合规就绪 (可参加正式赛事/抽签) | 269 | 47.53% |
+| `waiting_invites` | ⏳ 等待邀请接受 (队员/教练已发出邀请但未确认) | 179 | 31.63% |
+| `pending_fingerprinting` | ⚠️ 卡在加州指纹背景审查 (LiveScan / MRT 缺失) | 59 | 10.42% |
+| `waiting_members` | 👥 队伍人数不足 (未达 2 名正式学生队员最低门槛) | 26 | 4.59% |
+| `pending_national_screening` | 🔍 卡在 FIRST 全美背景调查 (Screening 待处理) | 14 | 2.47% |
+| `waiting_jotform` | 📝 线上免责表单/Jotform 待签署 | 13 | 2.3% |
+| `roster_overload` | 🚫 花名册超员 (超出官方人数上限) | 6 | 1.06% |
 
 
 ### 3.2 五大关键合规环节通过率
 
 | 审核环节 (Compliance Step) | 通过队伍数 | 通过率 (Pass Rate) | 未完成/失败数 | 未完成比例 |
 | :--- | :---: | :---: | :---: | :---: |
-| 👨‍🏫 教练人数要求 (至少2位教练) | 452 | **82.33%** | 97 | 17.67% |
-| 🛡️ FIRST 全美背景审查 (Screening) | 372 | **67.76%** | 177 | 32.24% |
-| 🖐️ 加州司法部指纹背景调查 (Fingerprinting) | 319 | **58.11%** | 230 | 41.89% |
-| 📑 家长/教练免责协议 (Jotform / Agreements) | 390 | **71.04%** | 159 | 28.96% |
-| 📋 学生队员花名册要求 (至少2人，未超员) | 297 | **54.1%** | 252 | 45.9% |
+| 👨‍🏫 教练人数要求 (至少2位教练) | 468 | **82.69%** | 98 | 17.31% |
+| 🛡️ FIRST 全美背景审查 (Screening) | 389 | **68.73%** | 177 | 31.27% |
+| 🖐️ 加州司法部指纹背景调查 (Fingerprinting) | 341 | **60.25%** | 225 | 39.75% |
+| 📑 家长/教练免责协议 (Jotform / Agreements) | 409 | **72.26%** | 157 | 27.74% |
+| 📋 学生队员花名册要求 (至少2人，未超员) | 314 | **55.48%** | 252 | 44.52% |
 
 
 ## 4. 地域与区域分布 (Regional & Geographic Distribution)
@@ -91,11 +91,11 @@
 
 | 大区域 (Region) | 队伍数量 | 占比 (All Teams) | 包含的核心代表城市 |
 | :--- | :---: | :---: | :--- |
-| **东湾 (East Bay)** | 273 队 | **49.73%** | Oakland, Piedmont, Fremont, Dublin, Pleasanton, San Ramon, Berkeley, Castro Valley, Hayward... |
-| **南湾 / 硅谷 (South Bay)** | 182 队 | **33.15%** | San Jose, Santa Clara, Sunnyvale, Mountain View, Saratoga, Cupertino, Los Altos, Milpitas, Palo Alto... |
-| **半岛与旧金山 (Peninsula & SF)** | 48 队 | **8.74%** | San Francisco, Burlingame, Hillsborough, San Carlos, San Mateo, Menlo Park, Belmont... |
-| **首府圈与中谷 (Sacramento & Valley)** | 40 队 | **7.29%** | Folsom, Mountain House, Sacramento, El Dorado Hills, Tracy, Lathrop, Modesto, Roseville... |
-| **其他 / 外围区域 (Other)** | 5 队 | **0.91%** | 其他边缘城市及未标明区域 |
+| **东湾 (East Bay)** | 280 队 | **49.47%** | Oakland, Piedmont, Fremont, Dublin, Pleasanton, San Ramon, Berkeley, Castro Valley, Hayward... |
+| **南湾 / 硅谷 (South Bay)** | 184 队 | **32.51%** | San Jose, Santa Clara, Sunnyvale, Mountain View, Saratoga, Cupertino, Los Altos, Milpitas, Palo Alto... |
+| **半岛与旧金山 (Peninsula & SF)** | 49 队 | **8.66%** | San Francisco, Burlingame, Hillsborough, San Carlos, San Mateo, Menlo Park, Belmont... |
+| **首府圈与中谷 (Sacramento & Valley)** | 43 队 | **7.6%** | Folsom, Mountain House, Sacramento, El Dorado Hills, Tracy, Lathrop, Modesto, Roseville... |
+| **其他 / 外围区域 (Other)** | 9 队 | **1.59%** | 其他边缘城市及未标明区域 |
 | **北湾 (North Bay)** | 1 队 | **0.18%** | Kentfield (Marin County) 等 |
 
 
@@ -103,11 +103,11 @@
 
 | 大区域 (Region) | Challenge 队伍数 | 占 Challenge 比例 | 区域主力特征 |
 | :--- | :---: | :---: | :--- |
-| **南湾 / 硅谷 (South Bay)** | 146 队 | **39.78%** | 🏆 跃升为 Challenge 第一主力！硅谷科技学区与独立创客汇聚 |
-| **东湾 (East Bay)** | 146 队 | **39.78%** | 🥈 Challenge 第二主力，拥有老牌社区队与创客俱乐部 |
-| **半岛与旧金山 (Peninsula & SF)** | 40 队 | **10.9%** | 🥉 集中在旧金山私校与半岛学区 |
-| **首府圈与中谷 (Sacramento & Valley)** | 31 队 | **8.45%** | 第四主力，Folsom / Mountain House 增长迅速 |
-| **其他 / 外围区域 (Other)** | 3 队 | **0.82%** | 外围零星分布 |
+| **东湾 (East Bay)** | 148 队 | **39.89%** | 🥈 Challenge 第二主力，拥有老牌社区队与创客俱乐部 |
+| **南湾 / 硅谷 (South Bay)** | 147 队 | **39.62%** | 🏆 跃升为 Challenge 第一主力！硅谷科技学区与独立创客汇聚 |
+| **半岛与旧金山 (Peninsula & SF)** | 40 队 | **10.78%** | 🥉 集中在旧金山私校与半岛学区 |
+| **首府圈与中谷 (Sacramento & Valley)** | 31 队 | **8.36%** | 第四主力，Folsom / Mountain House 增长迅速 |
+| **其他 / 外围区域 (Other)** | 4 队 | **1.08%** | 外围零星分布 |
 | **北湾 (North Bay)** | 1 队 | **0.27%** | Marin County 等低密度区域 |
 
 
@@ -115,21 +115,21 @@
 
 | 排名 | 城市 (City) | 队伍数 | 占总队伍比例 |
 | :---: | :--- | :---: | :---: |
-| 1 | **Oakland** | 84 | 15.3% |
-| 2 | **Piedmont** | 70 | 12.75% |
-| 3 | **San Jose** | 55 | 10.02% |
-| 4 | **Fremont** | 50 | 9.11% |
-| 5 | **Santa Clara** | 27 | 4.92% |
-| 6 | **San Francisco** | 23 | 4.19% |
-| 7 | **Mountain View** | 22 | 4.01% |
-| 8 | **Dublin** | 17 | 3.1% |
-| 9 | **Sunnyvale** | 16 | 2.91% |
-| 10 | **Saratoga** | 16 | 2.91% |
-| 11 | **Cupertino** | 15 | 2.73% |
-| 12 | **Folsom** | 11 | 2.0% |
-| 13 | **Pleasanton** | 11 | 2.0% |
-| 14 | **Los Altos** | 7 | 1.28% |
-| 15 | **San Ramon** | 7 | 1.28% |
+| 1 | **Oakland** | 84 | 14.84% |
+| 2 | **Piedmont** | 70 | 12.37% |
+| 3 | **Fremont** | 57 | 10.07% |
+| 4 | **San Jose** | 57 | 10.07% |
+| 5 | **Santa Clara** | 27 | 4.77% |
+| 6 | **San Francisco** | 23 | 4.06% |
+| 7 | **Mountain View** | 22 | 3.89% |
+| 8 | **Dublin** | 17 | 3.0% |
+| 9 | **Sunnyvale** | 16 | 2.83% |
+| 10 | **Saratoga** | 16 | 2.83% |
+| 11 | **Cupertino** | 15 | 2.65% |
+| 12 | **Folsom** | 12 | 2.12% |
+| 13 | **Pleasanton** | 11 | 1.94% |
+| 14 | **Los Altos** | 7 | 1.24% |
+| 15 | **San Ramon** | 7 | 1.24% |
 
 
 ## 5. 组织机构与队伍性质结构 (Organization Breakdown)
@@ -138,63 +138,63 @@
 
 | 组织类别 (Category) | 队伍数 | 占比 | 特征说明 |
 | :--- | :---: | :---: | :--- |
-| **Family/Community** | 222 | 40.44% | 家长自发组建或社区邻里团队，灵活性高但指纹审查容易掉队 |
-| **Piedmont Makers** | 146 | 26.59% | Piedmont 区域极具影响力的创客公益联盟，建制化规模极大 |
-| **School / Academic Institution** | 154 | 28.05% | 公立学区或私立学校校队，合规受学区流程制约 |
-| **Other / Private Org** | 27 | 4.92% | 课外科技机构、俱乐部或独立培训中心 |
+| **Family/Community** | 233 | 41.17% | 家长自发组建或社区邻里团队，灵活性高但指纹审查容易掉队 |
+| **Piedmont Makers** | 146 | 25.8% | Piedmont 区域极具影响力的创客公益联盟，建制化规模极大 |
+| **School / Academic Institution** | 158 | 27.92% | 公立学区或私立学校校队，合规受学区流程制约 |
+| **Other / Private Org** | 29 | 5.12% | 课外科技机构、俱乐部或独立培训中心 |
 
 
 ### 5.2 队伍最多的 Top 10 具体机构/学校
 
 | 排名 | 机构/学校名称 (Org Name) | 队伍数 | 占总队伍比例 |
 | :---: | :--- | :---: | :---: |
-| 1 | **Family/Community** | 214 | 38.98% |
-| 2 | **Piedmont Makers** | 136 | 24.77% |
-| 3 | **Cabrillo Middle School** | 12 | 2.19% |
-| 4 | **Town School for Boys** | 8 | 1.46% |
-| 5 | **Home School** | 8 | 1.46% |
-| 6 | **Argonaut Elementary** | 8 | 1.46% |
-| 7 | **Tom Matsumoto Elementary** | 7 | 1.28% |
-| 8 | **San Francisco Day School** | 5 | 0.91% |
-| 9 | **Foothill Elementary** | 5 | 0.91% |
-| 10 | **Nueva School** | 4 | 0.73% |
+| 1 | **Family/Community** | 225 | 39.75% |
+| 2 | **Piedmont Makers** | 136 | 24.03% |
+| 3 | **Cabrillo Middle School** | 12 | 2.12% |
+| 4 | **Town School for Boys** | 8 | 1.41% |
+| 5 | **Home School** | 8 | 1.41% |
+| 6 | **Argonaut Elementary** | 8 | 1.41% |
+| 7 | **Tom Matsumoto Elementary** | 7 | 1.24% |
+| 8 | **San Francisco Day School** | 5 | 0.88% |
+| 9 | **Foothill Elementary** | 5 | 0.88% |
+| 10 | **Nueva School** | 4 | 0.71% |
 
 
 ## 6. 队伍编号与资历分析 (Team Number & Vintage)
 
 - **最低队伍编号**: `#445` (Matsuyama RoboPines，极早期老牌老队)
 - **最高队伍编号**: `#600807` (今年全新注册队伍)
-- **编号中位数**: `#68910` | **编号平均数**: `#95497.9`
+- **编号中位数**: `#68871` | **编号平均数**: `#95524.0`
 
 | 编号区间 (Team Number Range) | 代表建队年代 / 阶段 | 队伍数量 | 占比 |
 | :--- | :--- | :---: | :---: |
-| `< 10,000 (Veteran/Early Teams)` | 历史资历 | 17 | 3.1% |
-| `10,000 - 29,999 (Established Teams)` | 历史资历 | 60 | 10.93% |
-| `30,000 - 49,999 (Mid-Era Teams)` | 历史资历 | 102 | 18.58% |
-| `50,000 - 64,999 (Recent Teams 2021-2023)` | 历史资历 | 48 | 8.74% |
-| `65,000 - 74,999 (New Teams 2024-2025)` | 历史资历 | 144 | 26.23% |
-| `>= 75,000 (Brand New Teams 2025-2026)` | 历史资历 | 178 | 32.42% |
+| `< 10,000 (Veteran/Early Teams)` | 历史资历 | 17 | 3.0% |
+| `10,000 - 29,999 (Established Teams)` | 历史资历 | 62 | 10.95% |
+| `30,000 - 49,999 (Mid-Era Teams)` | 历史资历 | 109 | 19.26% |
+| `50,000 - 64,999 (Recent Teams 2021-2023)` | 历史资历 | 48 | 8.48% |
+| `65,000 - 74,999 (New Teams 2024-2025)` | 历史资历 | 144 | 25.44% |
+| `>= 75,000 (Brand New Teams 2025-2026)` | 历史资历 | 186 | 32.86% |
 
 
 ## 7. 教练配置分析 (Coaches Configuration)
 
 | 教练人数 (Coaches Count) | 队伍数 | 占比 | 官方标准评估 |
 | :---: | :---: | :---: | :--- |
-| **0 人** | 11 | 2.0% | ⚠️ 警告：不足2人，不符青年保护政策 |
-| **1 人** | 68 | 12.39% | ⚠️ 警告：不足2人，不符青年保护政策 |
-| **2 人** | 455 | 82.88% | ✅ 标配（2名成人教练） |
-| **3 人** | 15 | 2.73% | ➕ 增配副教练/助理 |
+| **0 人** | 11 | 1.94% | ⚠️ 警告：不足2人，不符青年保护政策 |
+| **1 人** | 67 | 11.84% | ⚠️ 警告：不足2人，不符青年保护政策 |
+| **2 人** | 471 | 83.22% | ✅ 标配（2名成人教练） |
+| **3 人** | 17 | 3.0% | ➕ 增配副教练/助理 |
 
 
 ## 8. 队伍历史战绩与历届成绩综合分析 (Historical Performance & Veteran Analysis)
 
 > **数据整合来源**: 关联以往官方赛事库 (`data/mylumi.db` 中 `events`, `scores`, `awards`, `event_teams` 表)
 
-- **历史参赛战队覆盖率**: **305 支 / 519 支 (55.56%)** 拥有官方参赛记录。
+- **历史参赛战队覆盖率**: **321 支 / 519 支 (56.71%)** 拥有官方参赛记录。
 
-- **机器人比赛得分记录**: **207 支 (37.7%)** 记录有真实对战最高分。
+- **机器人比赛得分记录**: **269 支 (47.53%)** 记录有真实对战最高分。
 
-- **斩获官方奖项队伍**: **87 支 (15.85%)** 斩获过冠亚季军、核心价值或机器人设计等奖项。
+- **斩获官方奖项队伍**: **87 支 (15.37%)** 斩获过冠亚季军、核心价值或机器人设计等奖项。
 
 - **成功晋级更高级别队伍**: **70 支** 在往届资格赛中成功晋级。
 
@@ -205,40 +205,40 @@
 
 | 资历梯队 (Tier) | 队伍数量 | 占比 | 梯队特征描述 |
 | :--- | :---: | :---: | :--- |
-| **Rookie (新队伍)** | 244 队 | **44.44%** | 今年新注册或首次加入 MyLumi 系统的初生战队 |
-| **Veteran (老牌强队)** | 186 队 | **33.88%** | 跨多赛季参赛、晋级过 Championship 或斩获多项大奖的老牌王者 |
-| **Experienced (有参赛经验)** | 119 队 | **21.68%** | 参加过往届赛事，具备完整正赛与机器人调试经验 |
+| **Rookie (新队伍)** | 245 队 | **43.29%** | 今年新注册或首次加入 MyLumi 系统的初生战队 |
+| **Veteran (老牌强队)** | 189 队 | **33.39%** | 跨多赛季参赛、晋级过 Championship 或斩获多项大奖的老牌王者 |
+| **Experienced (有参赛经验)** | 132 队 | **23.32%** | 参加过往届赛事，具备完整正赛与机器人调试经验 |
 
 
 ### 8.2 历史战绩得分实力梯队 (Score Tier)
 
 | 历史最高分梯队 | 队伍数量 | 占总队伍比 | 战力梯队特征 |
 | :--- | :---: | :---: | :--- |
-| **暂无得分记录** | 342 队 | **62.3%** | - |
-| **<300 (入门发展)** | 132 队 | **24.04%** | 🌱 基础任务得分梯队，仍在成长与打磨中 |
-| **300-399 (中坚晋级)** | 56 队 | **10.2%** | 💪 地区晋级核心主力，具备稳健的机械与编程能力 |
-| **400-499 (一档强队)** | 15 队 | **2.73%** | ⚡ 具备稳进 Championship 实力的一档种子队 |
-| **500+ (争冠顶尖)** | 4 队 | **0.73%** | 🔥 绝对争冠梯队，场地任务全清或近乎满分 |
+| **暂无得分记录** | 297 队 | **52.47%** | - |
+| **<300 (入门发展)** | 165 队 | **29.15%** | 🌱 基础任务得分梯队，仍在成长与打磨中 |
+| **300-399 (中坚晋级)** | 82 队 | **14.49%** | 💪 地区晋级核心主力，具备稳健的机械与编程能力 |
+| **400-499 (一档强队)** | 18 队 | **3.18%** | ⚡ 具备稳进 Championship 实力的一档种子队 |
+| **500+ (争冠顶尖)** | 4 队 | **0.71%** | 🔥 绝对争冠梯队，场地任务全清或近乎满分 |
 
 
 ### 8.3 机器人对战生涯最高分排行榜 Top 15 (Top Career High Scores)
 
 | 排名 | 队号 | 队伍名称 | 城市 (大区域) | 生涯最高分 | 历史平均分 | 历史最佳排名 | 累计奖项 | 晋级次数 | 参赛赛季 |
 | :---: | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| 1 | `#64638` | **Brain Bots** | San Jose (南湾) | **540.0** | 480.0 | 第 1 名 | 🏆 11 | 🚀 2 | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
-| 2 | `#60085` | **Lego Artisans** | Cupertino (南湾) | **515.0** | 420.0 | 第 1 名 | 🏆 6 | 🚀 2 | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
-| 3 | `#60868` | **iBots** | San Jose (南湾) | **515.0** | 379.0 | 第 1 名 | 🏆 14 | 🚀 3 | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
-| 4 | `#17494` | **BioBots** | Santa Clara (南湾) | **505.0** | 395.0 | 第 1 名 | 🏆 1 | 🚀 0 | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
-| 5 | `#65258` | **CrypticButterflies** | San Jose (南湾) | **485.0** | 417.5 | 第 1 名 | 🏆 2 | 🚀 1 | 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
-| 6 | `#71606` | **Lego Legends** | Fremont (东湾) | **480.0** | 450.0 | 第 2 名 | 🏆 0 | 🚀 1 | 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
-| 7 | `#72905` | **Argo Cosmos** | Saratoga (南湾) | **470.0** | 435.0 | 第 3 名 | 🏆 1 | 🚀 1 | 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
+| 1 | `#64638` | **Brain Bots** | San Jose (南湾) | **540.0** | 384.0 | 第 1 名 | 🏆 11 | 🚀 2 | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
+| 2 | `#60085` | **Lego Artisans** | Cupertino (南湾) | **515.0** | 336.0 | 第 1 名 | 🏆 6 | 🚀 2 | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
+| 3 | `#60868` | **iBots** | San Jose (南湾) | **515.0** | 365.8 | 第 1 名 | 🏆 14 | 🚀 3 | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
+| 4 | `#17494` | **BioBots** | Santa Clara (南湾) | **505.0** | 330.0 | 第 1 名 | 🏆 1 | 🚀 0 | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
+| 5 | `#65258` | **CrypticButterflies** | San Jose (南湾) | **485.0** | 420.0 | 第 1 名 | 🏆 2 | 🚀 1 | 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
+| 6 | `#71606` | **Lego Legends** | Fremont (东湾) | **480.0** | 300.0 | 第 2 名 | 🏆 0 | 🚀 1 | 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
+| 7 | `#72905` | **Argo Cosmos** | Saratoga (南湾) | **470.0** | 341.7 | 第 3 名 | 🏆 1 | 🚀 1 | 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
 | 8 | `#52561` | **Brilliant Beavers** | San Carlos (半岛与旧金山) | **465.0** | 295.0 | 第 1 名 | 🏆 1 | 🚀 1 | 2023 - MASTERPIECE (Challenge), 2025 - UNEARTHED (Challenge) |
-| 9 | `#68040` | **MH Quantum** | Mountain House (首府圈与中谷) | **465.0** | 232.5 | 第 1 名 | 🏆 1 | 🚀 0 | 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
-| 10 | `#48793` | **Mountain House** | Mountain House (首府圈与中谷) | **455.0** | 319.0 | 第 2 名 | 🏆 4 | 🚀 3 | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
-| 11 | `#52363` | **TerraBytes** | San Jose (南湾) | **450.0** | 306.2 | 第 4 名 | 🏆 2 | 🚀 1 | 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
-| 12 | `#71232` | **Aura100%** | San Jose (南湾) | **440.0** | 410.0 | 第 1 名 | 🏆 1 | 🚀 1 | 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
-| 13 | `#71804` | **Astrobot** | Mountain House (首府圈与中谷) | **440.0** | 440.0 | 第 1 名 | 🏆 0 | 🚀 0 | 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
-| 14 | `#57382` | **RoboRise** | Foster City (半岛与旧金山) | **435.0** | 365.0 | 第 5 名 | 🏆 3 | 🚀 2 | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
+| 9 | `#68040` | **MH Quantum** | Mountain House (首府圈与中谷) | **465.0** | 266.7 | 第 1 名 | 🏆 1 | 🚀 0 | 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
+| 10 | `#48793` | **Mountain House** | Mountain House (首府圈与中谷) | **455.0** | 329.2 | 第 2 名 | 🏆 4 | 🚀 3 | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
+| 11 | `#52363` | **TerraBytes** | San Jose (南湾) | **450.0** | 245.0 | 第 4 名 | 🏆 2 | 🚀 1 | 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
+| 12 | `#71232` | **Aura100%** | San Jose (南湾) | **440.0** | 273.3 | 第 1 名 | 🏆 1 | 🚀 1 | 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
+| 13 | `#71804` | **Astrobot** | Mountain House (首府圈与中谷) | **440.0** | 405.0 | 第 1 名 | 🏆 0 | 🚀 0 | 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
+| 14 | `#57382` | **RoboRise** | Foster City (半岛与旧金山) | **435.0** | 372.0 | 第 2 名 | 🏆 3 | 🚀 2 | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge), 2025 - UNEARTHED (Challenge), 2026 - BIOGLOW (Challenge) |
 | 15 | `#44532` | **FLL-C 44532** | Piedmont (东湾) | **430.0** | 305.0 | 第 4 名 | 🏆 4 | 🚀 1 | 2023 - MASTERPIECE (Challenge), 2024 - SUBMERGED (Challenge) |
 
 
@@ -253,7 +253,7 @@
 | 5 | `#4979` | **Dirt Detectors** | Santa Clara | **🏆 4 个** | 380.0 分 | 🚀 3 次 | Core Values Award、Robot Design Award、Champion's Award |
 | 6 | `#44532` | **FLL-C 44532** | Piedmont | **🏆 4 个** | 430.0 分 | 🚀 1 次 | Champion's Award、Robot Performance Award、CT Kids Choice Award:  Favorite Robot and/or attachment |
 | 7 | `#48793` | **Mountain House** | Mountain House | **🏆 4 个** | 455.0 分 | 🚀 3 次 | Champion's Award、CT Kids Choice Award:  Best team giveaway、Champion's Award |
-| 8 | `#66292` | **CookieBots** | Danville | **🏆 4 个** | 350.0 分 | 🚀 2 次 | Robot Design Award、Coach/Mentor Award、Core Values Award |
+| 8 | `#66292` | **CookieBots** | Danville | **🏆 4 个** | 380.0 分 | 🚀 2 次 | Robot Design Award、Coach/Mentor Award、Core Values Award |
 | 9 | `#68202` | **Curious Earthlings** | Fremont | **🏆 4 个** | 375.0 分 | 🚀 2 次 | Robot Design Award、CT Kids Choice Award:  Favorite team chant、Champion's Award |
 | 10 | `#445` | **Matsuyama RoboPines** | Sacramento | **🏆 3 个** | 160.0 分 | 🚀 1 次 | Core Values Award、Core Values Award、Coach/Mentor Award |
 
@@ -262,9 +262,9 @@
 
 | 队伍资历梯队 | 队伍总数 | 全部就绪队伍 (Good) | 完全就绪率 (Readiness) | 深度洞察 |
 | :--- | :---: | :---: | :---: | :--- |
-| **Veteran (老牌强队)** | 186 | 142 | **76.34%** | 老牌队伍流程轻车熟路，教练指纹背景常驻有效，就绪率显著高于平均 |
-| **Experienced (有经验)** | 119 | 87 | **73.11%** | 中坚队伍就绪度平稳 |
-| **Rookie (新队伍)** | 244 | 18 | **7.38%** | 新手队伍大幅拖累整体就绪率，主要卡在加州指纹预约与队员邀请 |
+| **Veteran (老牌强队)** | 189 | 152 | **80.42%** | 老牌队伍流程轻车熟路，教练指纹背景常驻有效，就绪率显著高于平均 |
+| **Experienced (有经验)** | 132 | 98 | **74.24%** | 中坚队伍就绪度平稳 |
+| **Rookie (新队伍)** | 245 | 19 | **7.76%** | 新手队伍大幅拖累整体就绪率，主要卡在加州指纹预约与队员邀请 |
 
 
 ## 9. 给参赛队伍与组委会的行动建议 (Actionable Insights)

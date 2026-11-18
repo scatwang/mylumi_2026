@@ -309,6 +309,90 @@ def get_region_name(city: str) -> str:
     return "Bay Area (湾区)"
 
 
+def calculate_advancing_slots(team_count: int, is_challenge_qt: bool = True) -> int:
+    """
+    Official 2026 NorCal BIOGLOW Advancement Slot Allocation Breakdown:
+    - 8-10 participating teams -> 3 advancing slots
+    - 11-13 participating teams -> 4 advancing slots
+    - 14-16 participating teams -> 5 advancing slots
+    - 17-18 participating teams -> 6 advancing slots
+    """
+    if not is_challenge_qt or not team_count or team_count <= 0:
+        return 0
+    if team_count >= 17:
+        return 6
+    elif team_count >= 14:
+        return 5
+    elif team_count >= 11:
+        return 4
+    elif team_count >= 8:
+        return 3
+    return max(1, round(team_count * 0.3))
+
+
+def get_championship_info(event_id: int, venue_key: str, program_abbr: str, total_reg: int, capacity: int):
+    """Map 2026 Qualifier Tournament to its designated NorCal Regional Championship."""
+    crane_keys = {
+        "dorris_eaton", "basis_independent", "beyer_hs",
+        "pleasant_grove", "sf_day_school", "sf_town_school", "lowell_hs"
+    }
+    checkerspot_keys = {
+        "st_martin_tours", "kings_academy", "play_space",
+        "nueva_school", "gunn_hs", "epa_center", "sf_bay_university"
+    }
+    crane_ids = {302, 303, 304, 307, 312, 313, 314}
+    checkerspot_ids = {301, 305, 306, 308, 309, 310, 311, 317}
+
+    is_challenge_qt = (program_abbr == "fll_challenge") or (event_id in crane_ids) or (event_id in checkerspot_ids)
+    if not is_challenge_qt or event_id in {315, 316, 318}:
+        return {
+            "key": "other",
+            "name": "Non-Challenge QT (Future / Explore)",
+            "short_name": "其他组别 (Future/Explore)",
+            "cn_name": "非Challenge预选赛",
+            "icon": "🚀",
+            "is_challenge_qt": False,
+            "advancing_slots": 0,
+            "max_advancing_slots": 0,
+            "advancement_rate": 0.0,
+        }
+
+    if event_id in crane_ids or venue_key in crane_keys:
+        c_key = "crane"
+        c_name = "NorCal Delta Sandhill Crane Classic Championship"
+        c_short = "Delta Sandhill Crane (沙丘鹤)"
+        c_cn = "沙丘鹤总决赛区 (Sandhill Crane)"
+        c_icon = "🦩"
+    elif event_id in checkerspot_ids or venue_key in checkerspot_keys:
+        c_key = "checkerspot"
+        c_name = "NorCal Bay Checkerspot Classic Championship"
+        c_short = "Bay Checkerspot (湾斑蝶)"
+        c_cn = "湾斑蝶总决赛区 (Bay Checkerspot)"
+        c_icon = "🦋"
+    else:
+        c_key = "tbd"
+        c_name = "NorCal Regional Championship (TBD)"
+        c_short = "Championship TBD"
+        c_cn = "待定赛区"
+        c_icon = "🏆"
+
+    slots = calculate_advancing_slots(total_reg, True)
+    max_slots = calculate_advancing_slots(capacity or 18, True)
+    adv_rate = round((slots / total_reg) * 100, 1) if total_reg and total_reg > 0 else round((max_slots / (capacity or 18)) * 100, 1)
+
+    return {
+        "key": c_key,
+        "name": c_name,
+        "short_name": c_short,
+        "cn_name": c_cn,
+        "icon": c_icon,
+        "is_challenge_qt": True,
+        "advancing_slots": slots,
+        "max_advancing_slots": max_slots,
+        "advancement_rate": adv_rate,
+    }
+
+
 def main():
     conn = sqlite3.connect(DB_PATH)
     c = conn.cursor()
@@ -335,6 +419,7 @@ def main():
         reg_name = get_region_name(clean_city)
 
         metrics = compute_event_metrics(conn, eid)
+        champ_info = get_championship_info(eid, v_key, r[4], r[7] or 0, r[6] or 18) if year == 2026 else None
 
         event_obj = {
             "id": eid,
@@ -356,6 +441,7 @@ def main():
             "venue_key": v_key,
             "address": r[14],
             "website_uri": r[15],
+            "championship": champ_info,
             "metrics": metrics,
         }
         events_by_id[eid] = event_obj
@@ -685,11 +771,49 @@ def main():
         "2024 + 2025 双赛季聚合 (36 场实测·样本扩大)"
     )
 
-    # 6. Output full analysis package
+    # 6. Build Championship Summary for 2026 BIOGLOW QTs
+    championship_summary = {
+        "slot_allocation_rules": [
+            {"teams_range": "8 – 10", "slots": 3, "rate_desc": "30.0% ~ 37.5%"},
+            {"teams_range": "11 – 13", "slots": 4, "rate_desc": "30.8% ~ 36.4%"},
+            {"teams_range": "14 – 16", "slots": 5, "rate_desc": "31.3% ~ 35.7%"},
+            {"teams_range": "17 – 18", "slots": 6, "rate_desc": "33.3% ~ 35.3%"},
+        ],
+        "groups": {}
+    }
+    for c_key, c_meta in [
+        ("crane", {"name": "NorCal Delta Sandhill Crane Classic Championship", "short_name": "Delta Sandhill Crane (沙丘鹤)", "cn_name": "沙丘鹤总决赛区", "icon": "🦩"}),
+        ("checkerspot", {"name": "NorCal Bay Checkerspot Classic Championship", "short_name": "Bay Checkerspot (湾斑蝶)", "cn_name": "湾斑蝶总决赛区", "icon": "🦋"}),
+    ]:
+        grp_evts = [e for e in bioglow_events if (e.get("championship") or {}).get("key") == c_key]
+        active_grp_evts = [e for e in grp_evts if (e.get("total_registered") or 0) > 0]
+        tot_reg = sum(e.get("total_registered") or 0 for e in grp_evts)
+        tot_cap = sum(e.get("capacity") or 18 for e in grp_evts)
+        tot_slots = sum((e.get("championship") or {}).get("advancing_slots") or 0 for e in grp_evts)
+        max_slots = sum((e.get("championship") or {}).get("max_advancing_slots") or 0 for e in grp_evts)
+        ly_cutoffs = [
+            e["venue_history"]["benchmark"]["avg_advancement_cutoff"]
+            for e in grp_evts
+            if e.get("venue_history", {}).get("benchmark", {}).get("avg_advancement_cutoff")
+        ]
+        championship_summary["groups"][c_key] = {
+            **c_meta,
+            "events_count": len(grp_evts),
+            "active_events_count": len(active_grp_evts),
+            "total_registered": tot_reg,
+            "total_capacity": tot_cap,
+            "total_advancing_slots": tot_slots,
+            "max_advancing_slots": max_slots,
+            "avg_historical_cutoff": round(statistics.mean(ly_cutoffs), 1) if ly_cutoffs else None,
+            "event_ids": [e["id"] for e in grp_evts],
+        }
+
+    # 7. Output full analysis package
     analysis_payload = {
-        "generated_at": "2026-10-01",
+        "generated_at": "2026-11-05",
         "current_season": "2026 - BIOGLOW (Challenge)",
         "bioglow_events": bioglow_events,
+        "championship_summary": championship_summary,
         "all_qt_events": past_qt_events,
         "week_comparison_2025": week_comparison_2025,
         "datasets": {

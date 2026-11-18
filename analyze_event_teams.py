@@ -61,6 +61,100 @@ def get_team_region(city):
     return "其他地区 (Other)"
 
 
+def calculate_advancing_slots(team_count: int, is_challenge_qt: bool = True) -> int:
+    """
+    Official 2026 NorCal BIOGLOW Advancement Slot Allocation Breakdown:
+    - 8-10 participating teams -> 3 advancing slots
+    - 11-13 participating teams -> 4 advancing slots
+    - 14-16 participating teams -> 5 advancing slots
+    - 17-18 participating teams -> 6 advancing slots
+    """
+    if not is_challenge_qt or not team_count or team_count <= 0:
+        return 0
+    if team_count >= 17:
+        return 6
+    elif team_count >= 14:
+        return 5
+    elif team_count >= 11:
+        return 4
+    elif team_count >= 8:
+        return 3
+    return max(1, round(team_count * 0.3))
+
+
+def get_event_venue_and_championship(eid: int, ev_info: dict, total_reg: int, capacity: int):
+    """Resolve clean venue/city and Championship group mapping for a 2026 event."""
+    fallback_venues = {
+        301: ("St. Martin of Tours School", "San Jose"),
+        302: ("The Dorris-Eaton School", "San Ramon"),
+        303: ("Beyer High School", "Modesto"),
+        304: ("SF Day School", "San Francisco"),
+        305: ("The King's Academy", "Sunnyvale"),
+        306: ("San Francisco Bay University", "Fremont"),
+        307: ("SF Town School for Boys", "San Francisco"),
+        308: ("The Play Space", "San Jose"),
+        309: ("The Nueva School", "San Mateo"),
+        310: ("Gunn High School", "Palo Alto"),
+        311: ("Girl Scouts at EPA Center", "East Palo Alto"),
+        312: ("Lowell High School", "San Francisco"),
+        313: ("BASIS Independent School", "Dublin"),
+        314: ("Pleasant Grove High School", "Elk Grove"),
+        315: ("The Play Space", "San Jose"),
+        316: ("St. Ignatius College Prep HS", "San Francisco"),
+        317: ("The Play Space", "San Jose"),
+        318: ("The Play Space", "San Jose"),
+    }
+    v_name = ev_info.get("venue_name")
+    v_city = ev_info.get("venue_city")
+    fb_name, fb_city = fallback_venues.get(eid, ("TBD", "TBD"))
+    if not v_name or v_name in ("None", "TBD") or v_name == ev_info.get("name"):
+        v_name = fb_name
+    if not v_city or v_city in ("None", "TBD"):
+        v_city = fb_city
+
+    crane_ids = {302, 303, 304, 307, 312, 313, 314}
+    checkerspot_ids = {301, 305, 306, 308, 309, 310, 311, 317}
+
+    if eid in crane_ids:
+        c_key = "crane"
+        c_name = "NorCal Delta Sandhill Crane Classic Championship"
+        c_short = "Delta Sandhill Crane (沙丘鹤)"
+        c_cn = "沙丘鹤总决赛区"
+        c_icon = "🦩"
+        is_qt = True
+    elif eid in checkerspot_ids:
+        c_key = "checkerspot"
+        c_name = "NorCal Bay Checkerspot Classic Championship"
+        c_short = "Bay Checkerspot (湾斑蝶)"
+        c_cn = "湾斑蝶总决赛区"
+        c_icon = "🦋"
+        is_qt = True
+    else:
+        c_key = "other"
+        c_name = "Non-Challenge QT (Future / Explore)"
+        c_short = "其他组别 (Future/Explore)"
+        c_cn = "非Challenge预选赛"
+        c_icon = "🚀"
+        is_qt = False
+
+    slots = calculate_advancing_slots(total_reg, is_qt)
+    max_slots = calculate_advancing_slots(capacity or 18, is_qt)
+    adv_rate = round((slots / total_reg) * 100, 1) if (is_qt and total_reg > 0) else (round((max_slots / (capacity or 18)) * 100, 1) if is_qt else 0.0)
+
+    champ_obj = {
+        "key": c_key,
+        "name": c_name,
+        "short_name": c_short,
+        "cn_name": c_cn,
+        "icon": c_icon,
+        "is_challenge_qt": is_qt,
+        "advancing_slots": slots,
+        "max_advancing_slots": max_slots,
+        "advancement_rate": adv_rate,
+    }
+    return v_name, v_city, champ_obj
+
+
 def load_data():
     # 1. Load public teams map
     with open(PUBLIC_TEAMS_JSON, "r", encoding="utf-8") as f:
@@ -246,18 +340,21 @@ def analyze_single_event(eid, ev_info, teams_raw, teams_map):
     regions_dist = sorted([{"region": r, "count": cnt, "pct": round(cnt / total_reg * 100, 1)} for r, cnt in region_counts.items()], key=lambda x: x["count"], reverse=True)
     orgs_dist = sorted([{"org": o, "count": cnt, "pct": round(cnt / total_reg * 100, 1)} for o, cnt in org_counts.items()], key=lambda x: x["count"], reverse=True)
 
+    clean_v_name, clean_v_city, champ_obj = get_event_venue_and_championship(eid, ev_info, total_reg, capacity)
+
     return {
         "event_id": eid,
         "name": ev_info.get("name", f"Event #{eid}"),
         "season": ev_info.get("season", "2026 - BIOGLOW (Challenge)"),
         "program": ev_info.get("program", "FIRST LEGO League: Challenge"),
-        "venue_city": ev_info.get("venue_city") or "TBD",
-        "venue_name": ev_info.get("venue_name") or "TBD",
+        "venue_city": clean_v_city,
+        "venue_name": clean_v_name,
         "start_time": (ev_info.get("start_time") or "")[:10],
         "capacity": capacity,
         "total_registered": total_reg,
         "fill_rate": fill_rate,
         "spots_remaining": spots_remaining,
+        "championship": champ_obj,
         "ready_count": ready_count,
         "ready_pct": round(ready_count / total_reg * 100, 1) if total_reg > 0 else 0,
         "pending_count": total_reg - ready_count,
@@ -327,6 +424,41 @@ def generate_full_analysis():
                 "score": top_s
             }
 
+    # Build Championship Groups summary
+    championship_groups = {}
+    for c_key, c_meta in [
+        ("crane", {"key": "crane", "name": "NorCal Delta Sandhill Crane Classic Championship", "short_name": "Delta Sandhill Crane (沙丘鹤)", "cn_name": "沙丘鹤总决赛区", "icon": "🦩"}),
+        ("checkerspot", {"key": "checkerspot", "name": "NorCal Bay Checkerspot Classic Championship", "short_name": "Bay Checkerspot (湾斑蝶)", "cn_name": "湾斑蝶总决赛区", "icon": "🦋"}),
+        ("other", {"key": "other", "name": "Non-Challenge QT (Future / Explore)", "short_name": "其他组别 (Future/Explore)", "cn_name": "非Challenge预选赛", "icon": "🚀"}),
+    ]:
+        grp_evts = [ev for ev in event_analyses if (ev.get("championship") or {}).get("key") == c_key]
+        g_reg = sum(ev["total_registered"] for ev in grp_evts)
+        g_cap = sum(ev["capacity"] for ev in grp_evts)
+        g_slots = sum((ev.get("championship") or {}).get("advancing_slots") or 0 for ev in grp_evts)
+        g_max_slots = sum((ev.get("championship") or {}).get("max_advancing_slots") or 0 for ev in grp_evts)
+        g_vet = sum(ev["experience"]["veteran_count"] for ev in grp_evts)
+        g_tier_s = sum(ev["strength"]["tier_s_count"] for ev in grp_evts)
+        g_tier_a = sum(ev["strength"]["tier_a_count"] for ev in grp_evts)
+        g_awards = sum(ev["strength"]["total_career_awards"] for ev in grp_evts)
+        all_p_scores = [t.get("power_score") or 0.0 for ev in grp_evts for t in ev["teams"]]
+        championship_groups[c_key] = {
+            **c_meta,
+            "events_count": len(grp_evts),
+            "event_ids": [ev["event_id"] for ev in grp_evts],
+            "total_registered": g_reg,
+            "total_capacity": g_cap,
+            "fill_rate": round(g_reg / g_cap * 100, 1) if g_cap > 0 else 0,
+            "advancing_slots": g_slots,
+            "max_advancing_slots": g_max_slots,
+            "advancement_rate": round(g_slots / g_reg * 100, 1) if g_reg > 0 else 0,
+            "veteran_count": g_vet,
+            "tier_s_count": g_tier_s,
+            "tier_a_count": g_tier_a,
+            "powerhouse_count": g_tier_s + g_tier_a,
+            "total_career_awards": g_awards,
+            "avg_power_score": round(sum(all_p_scores) / len(all_p_scores), 1) if all_p_scores else 0.0,
+        }
+
     overall_summary = {
         "generated_at": datetime.now().strftime("%Y-%m-%d"),
         "total_events": len(event_analyses),
@@ -340,6 +472,13 @@ def generate_full_analysis():
         "overall_veteran_pct": round(all_veteran_count / total_registered * 100, 1) if total_registered else 0,
         "highest_overall_score": highest_overall_score if highest_overall_score >= 0 else None,
         "highest_scoring_team": highest_scoring_team,
+        "slot_allocation_rules": [
+            {"teams_range": "8 – 10", "slots": 3, "rate_desc": "30.0% ~ 37.5%"},
+            {"teams_range": "11 – 13", "slots": 4, "rate_desc": "30.8% ~ 36.4%"},
+            {"teams_range": "14 – 16", "slots": 5, "rate_desc": "31.3% ~ 35.7%"},
+            {"teams_range": "17 – 18", "slots": 6, "rate_desc": "33.3% ~ 35.3%"},
+        ],
+        "championship_groups": championship_groups,
         "events": event_analyses
     }
 
@@ -367,6 +506,9 @@ def generate_full_analysis():
 def generate_markdown_report(data):
     md_path = ROOT_DIR / "EVENT_TEAMS_ANALYSIS_REPORT.md"
     events = data["events"]
+    c_groups = data.get("championship_groups", {})
+    crane = c_groups.get("crane", {})
+    checkerspot = c_groups.get("checkerspot", {})
 
     lines = [
         "# NorCal FLL BIOGLOW 2026 · 每场比赛参赛队伍竞技与合规全景分析报告",
@@ -375,16 +517,30 @@ def generate_markdown_report(data):
         "",
         "---",
         "",
+        "## 零、 2026 NorCal Championship 两大总决赛分组与晋级名额规则",
+        "",
+        "- **官方晋级比例 (>30%)**: `8-10 队 → 3 席` | `11-13 队 → 4 席` | `14-16 队 → 5 席` | `17-18 队 → 6 席`",
+        "",
+        "| 总决赛分组 (Championship) | 涵盖预选赛 (QTs) | 已报队伍 / 容量 | 预计晋级名额 | S/A级强队 | 老牌强队 | 场均战力 |",
+        "|---|---|---|---|---|---|---|",
+        f"| **🦩 {crane.get('name', 'Delta Sandhill Crane')}** | {crane.get('events_count', 0)} 场 ({', '.join('#'+str(i) for i in crane.get('event_ids', []))}) | **{crane.get('total_registered', 0)}** / {crane.get('total_capacity', 0)} ({crane.get('fill_rate', 0)}%) | **{crane.get('advancing_slots', 0)} 席** (满额 {crane.get('max_advancing_slots', 0)} 席) | {crane.get('powerhouse_count', 0)} 队 (S:{crane.get('tier_s_count', 0)} / A:{crane.get('tier_a_count', 0)}) | {crane.get('veteran_count', 0)} 队 | {crane.get('avg_power_score', 0)} |",
+        f"| **🦋 {checkerspot.get('name', 'Bay Checkerspot')}** | {checkerspot.get('events_count', 0)} 场 ({', '.join('#'+str(i) for i in checkerspot.get('event_ids', []))}) | **{checkerspot.get('total_registered', 0)}** / {checkerspot.get('total_capacity', 0)} ({checkerspot.get('fill_rate', 0)}%) | **{checkerspot.get('advancing_slots', 0)} 席** (满额 {checkerspot.get('max_advancing_slots', 0)} 席) | {checkerspot.get('powerhouse_count', 0)} 队 (S:{checkerspot.get('tier_s_count', 0)} / A:{checkerspot.get('tier_a_count', 0)}) | {checkerspot.get('veteran_count', 0)} 队 | {checkerspot.get('avg_power_score', 0)} |",
+        "",
+        "---",
+        "",
         "## 一、 全部分站赛注册与竞技强度横向对比",
         "",
-        "| ID | 比赛名称 | 日期 | 城市 | 席位 | 报名数 | 饱和度 | 老牌强队 | 生涯最高纪录 | 合规就绪率 |",
-        "|---|---|---|---|---|---|---|---|---|---|"
+        "| ID | 比赛名称 | 日期 | 城市 | 总决赛分组 | 席位 | 报名数 | 晋级名额 | 老牌强队 | 生涯最高纪录 | 合规就绪率 |",
+        "|---|---|---|---|---|---|---|---|---|---|---|"
     ]
 
     for ev in events:
         top_s_txt = f"{ev['strength']['top_career_score']} 分 (#{ev['strength']['top_team_number']})" if ev['strength']['top_career_score'] else "暂无得分"
+        ch = ev.get("championship") or {}
+        ch_txt = f"{ch.get('icon', '')} {ch.get('cn_name', '-')}"
+        slot_txt = f"**{ch.get('advancing_slots', 0)} 席** ({ch.get('advancement_rate', 0)}%)" if ch.get("is_challenge_qt") else "-"
         lines.append(
-            f"| **#{ev['event_id']}** | {ev['name'][:35]}... | {ev['start_time']} | {ev['venue_city']} | {ev['capacity']} | **{ev['total_registered']}** | {ev['fill_rate']}% | {ev['experience']['veteran_count']}队 ({ev['experience']['veteran_pct']}%) | {top_s_txt} | {ev['ready_pct']}% |"
+            f"| **#{ev['event_id']}** | {ev['name'][:32]}... | {ev['start_time']} | {ev['venue_city']} | {ch_txt} | {ev['capacity']} | **{ev['total_registered']}** ({ev['fill_rate']}%) | {slot_txt} | {ev['experience']['veteran_count']}队 ({ev['experience']['veteran_pct']}%) | {top_s_txt} | {ev['ready_pct']}% |"
         )
 
     lines.extend([
@@ -396,8 +552,11 @@ def generate_markdown_report(data):
     ])
 
     for ev in events:
+        ch = ev.get("championship") or {}
         lines.append(f"### ⚔️ #{ev['event_id']}: {ev['name']}")
         lines.append(f"- **基本信息**: 📅 日期: {ev['start_time']} | 📍 场馆: {ev['venue_name']} ({ev['venue_city']})")
+        if ch.get("is_challenge_qt"):
+            lines.append(f"- **总决赛分组与晋级名额**: {ch.get('icon', '🏆')} **{ch.get('name')} ({ch.get('cn_name')})** | 🎯 预计晋级名额: **{ch.get('advancing_slots')} 席** (占当前报名队 {ch.get('advancement_rate')}%，满额最高 {ch.get('max_advancing_slots')} 席)")
         lines.append(f"- **容量饱和**: 已报 **{ev['total_registered']} / {ev['capacity']}** 队 ({ev['fill_rate']}%) | 剩余席位: {ev['spots_remaining']}")
         lines.append(f"- **合规就绪**: ✅ 合规就绪 **{ev['ready_count']}** 队 ({ev['ready_pct']}%) | ⚠️ 审查中 **{ev['pending_count']}** 队")
         lines.append(f"- **梯队构成**: 🛡️ 老牌强队: {ev['experience']['veteran_count']} 队 | 🎖️ 有经验: {ev['experience']['experienced_count']} 队 | 🌱 新队伍: {ev['experience']['rookie_count']} 队")

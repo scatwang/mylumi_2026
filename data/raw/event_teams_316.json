@@ -1,7 +1,7 @@
 {
   "event_id": 316,
   "event_name": "2026 NorCal FLL 6-8 FUTURE BIOGLOW Tournament- St Ignatius College Prep HS",
-  "count": 10,
+  "count": 11,
   "teams": [
     {
       "id": 2424,
@@ -52,6 +52,18 @@
       "advancing_wait_list": false
     },
     {
+      "id": 2531,
+      "team": {
+        "id": 2914,
+        "number": 600293,
+        "name": "Trivalley Tornadoes",
+        "city": "Pleasanton",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
       "id": 2491,
       "team": {
         "id": 2916,
@@ -80,7 +92,7 @@
       "team": {
         "id": 2991,
         "number": 600367,
-        "name": "Tsunamis",
+        "name": "Tsunami Robotics",
         "city": "Half Moon Bay",
         "org_name": "Boys & Girls Clubs of America"
       },
@@ -104,7 +116,7 @@
       "team": {
         "id": 2918,
         "number": 600444,
-        "name": "Machu Pikachu2",
+        "name": "BioBots",
         "city": "San Francisco",
         "org_name": "Lilienthal (Claire) Elementary"
       },

@@ -1,4 +1,857 @@
 {
   "status": "ok",
-  "schedules": null
+  "schedules": {
+    "match_headers": [
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table"
+    ],
+    "judging_area_headers": [
+      "Judging"
+    ],
+    "judging_headers": [
+      "#",
+      "Time",
+      "Room"
+    ],
+    "teams": [
+      {
+        "number": 37811,
+        "name": "Owls",
+        "matches": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-07 10:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": true
+          },
+          {
+            "number": 8,
+            "start_time_display": "2026-11-07 11:00:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 18,
+            "start_time_display": "2026-11-07 14:05:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 23,
+            "start_time_display": "2026-11-07 15:20:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-07 13:00:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 47206,
+        "name": "Owlz",
+        "matches": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-07 10:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": true
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-07 11:55:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-07 13:05:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 24,
+            "start_time_display": "2026-11-07 15:30:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-07 13:45:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 52522,
+        "name": "Parachuting Penguins",
+        "matches": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-07 10:15:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": true
+          },
+          {
+            "number": 9,
+            "start_time_display": "2026-11-07 11:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-07 13:05:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 22,
+            "start_time_display": "2026-11-07 15:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-07 13:45:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 66292,
+        "name": "CookieBots",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-07 09:15:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": true
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-07 11:40:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-07 13:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 19,
+            "start_time_display": "2026-11-07 14:30:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-07 10:00:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 71427,
+        "name": "Shark Masters",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-07 09:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": true
+          },
+          {
+            "number": 7,
+            "start_time_display": "2026-11-07 10:50:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-07 13:30:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 20,
+            "start_time_display": "2026-11-07 14:40:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-07 10:00:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 71771,
+        "name": "Quantum Big Macs = Big Backs",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-07 09:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": true
+          },
+          {
+            "number": 7,
+            "start_time_display": "2026-11-07 10:50:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 17,
+            "start_time_display": "2026-11-07 13:55:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 21,
+            "start_time_display": "2026-11-07 14:50:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-07 11:30:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 71804,
+        "name": "Astrobot",
+        "matches": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-07 10:00:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": true
+          },
+          {
+            "number": 10,
+            "start_time_display": "2026-11-07 11:25:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 18,
+            "start_time_display": "2026-11-07 14:05:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 22,
+            "start_time_display": "2026-11-07 15:10:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-07 13:00:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 74706,
+        "name": "Hexa-Gears",
+        "matches": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-07 10:30:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": true
+          },
+          {
+            "number": 10,
+            "start_time_display": "2026-11-07 11:25:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 14,
+            "start_time_display": "2026-11-07 13:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 23,
+            "start_time_display": "2026-11-07 15:20:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-07 14:30:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 75126,
+        "name": "Cyberx Mutants",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-07 09:45:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": true
+          },
+          {
+            "number": 8,
+            "start_time_display": "2026-11-07 11:00:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 17,
+            "start_time_display": "2026-11-07 13:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 20,
+            "start_time_display": "2026-11-07 14:40:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-07 11:30:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 75564,
+        "name": "Spidey Bots",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-07 09:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": true
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-07 11:40:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-07 13:40:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 21,
+            "start_time_display": "2026-11-07 14:50:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-07 10:45:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 76031,
+        "name": "Builder Bots",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-07 09:30:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": true
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-07 11:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-07 13:40:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 19,
+            "start_time_display": "2026-11-07 14:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-07 10:45:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      }
+    ],
+    "areas": [
+      {
+        "name": "Judging",
+        "table_header_class": "violet-300",
+        "rooms": [
+          {
+            "name": "YELLOW POD 1"
+          },
+          {
+            "name": "RED POD 2"
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time": "2026-11-07 10:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "66292 - CookieBots",
+              "71427 - Shark Masters"
+            ]
+          },
+          {
+            "number": 2,
+            "start_time": "2026-11-07 10:45:00-08:00",
+            "length": 30,
+            "rooms": [
+              "75564 - Spidey Bots",
+              "76031 - Builder Bots"
+            ]
+          },
+          {
+            "number": 3,
+            "start_time": "2026-11-07 11:30:00-08:00",
+            "length": 30,
+            "rooms": [
+              "75126 - Cyberx Mutants",
+              "71771 - Quantum Big Macs = Big Backs"
+            ]
+          },
+          {
+            "number": 4,
+            "start_time": "2026-11-07 13:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "71804 - Astrobot",
+              "37811 - Owls"
+            ]
+          },
+          {
+            "number": 5,
+            "start_time": "2026-11-07 13:45:00-08:00",
+            "length": 30,
+            "rooms": [
+              "47206 - Owlz",
+              "52522 - Parachuting Penguins"
+            ]
+          },
+          {
+            "number": 6,
+            "start_time": "2026-11-07 14:30:00-08:00",
+            "length": 30,
+            "rooms": [
+              "74706 - Hexa-Gears",
+              ""
+            ]
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "id": 1210,
+        "name": "Red TABLE A"
+      },
+      {
+        "id": 1211,
+        "name": "Blue TABLE B"
+      }
+    ],
+    "matches": [
+      {
+        "number": 1,
+        "start_time": "2026-11-07 09:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66292 - CookieBots",
+          "#71771 - Quantum Big Macs = Big Backs"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 2,
+        "start_time": "2026-11-07 09:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76031 - Builder Bots",
+          "#71427 - Shark Masters"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 3,
+        "start_time": "2026-11-07 09:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75126 - Cyberx Mutants",
+          "#75564 - Spidey Bots"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 4,
+        "start_time": "2026-11-07 10:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71804 - Astrobot",
+          ""
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 5,
+        "start_time": "2026-11-07 10:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#52522 - Parachuting Penguins",
+          "#37811 - Owls"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 6,
+        "start_time": "2026-11-07 10:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#74706 - Hexa-Gears",
+          "#47206 - Owlz"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 7,
+        "start_time": "2026-11-07 10:50:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71771 - Quantum Big Macs = Big Backs",
+          "#71427 - Shark Masters"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 8,
+        "start_time": "2026-11-07 11:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75126 - Cyberx Mutants",
+          "#37811 - Owls"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 9,
+        "start_time": "2026-11-07 11:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "",
+          "#52522 - Parachuting Penguins"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 10,
+        "start_time": "2026-11-07 11:25:00-08:00",
+        "length": 10,
+        "tables": [
+          "#74706 - Hexa-Gears",
+          "#71804 - Astrobot"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 11,
+        "start_time": "2026-11-07 11:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75564 - Spidey Bots",
+          "#66292 - CookieBots"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 12,
+        "start_time": "2026-11-07 11:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#47206 - Owlz",
+          "#76031 - Builder Bots"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 13,
+        "start_time": "2026-11-07 13:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#52522 - Parachuting Penguins",
+          "#47206 - Owlz"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 14,
+        "start_time": "2026-11-07 13:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "",
+          "#74706 - Hexa-Gears"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 15,
+        "start_time": "2026-11-07 13:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71427 - Shark Masters",
+          "#66292 - CookieBots"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 16,
+        "start_time": "2026-11-07 13:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76031 - Builder Bots",
+          "#75564 - Spidey Bots"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 17,
+        "start_time": "2026-11-07 13:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71771 - Quantum Big Macs = Big Backs",
+          "#75126 - Cyberx Mutants"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 18,
+        "start_time": "2026-11-07 14:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#37811 - Owls",
+          "#71804 - Astrobot"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 19,
+        "start_time": "2026-11-07 14:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66292 - CookieBots",
+          "#76031 - Builder Bots"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 20,
+        "start_time": "2026-11-07 14:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71427 - Shark Masters",
+          "#75126 - Cyberx Mutants"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 21,
+        "start_time": "2026-11-07 14:50:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75564 - Spidey Bots",
+          "#71771 - Quantum Big Macs = Big Backs"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 22,
+        "start_time": "2026-11-07 15:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71804 - Astrobot",
+          "#52522 - Parachuting Penguins"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 23,
+        "start_time": "2026-11-07 15:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#37811 - Owls",
+          "#74706 - Hexa-Gears"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 24,
+        "start_time": "2026-11-07 15:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#47206 - Owlz",
+          ""
+        ],
+        "round": "3",
+        "practice": false
+      }
+    ]
+  },
+  "schedule_config": {
+    "last_updated": "2026-11-05 01:03:00.521408+00:00",
+    "revision": 1
+  },
+  "season_flags": {
+    "is_fll_challenge": true
+  },
+  "teams_with_results": [
+    2400,
+    2281,
+    2409,
+    2365,
+    2351,
+    2384,
+    2359,
+    2393,
+    2363,
+    2428,
+    2333
+  ]
 }

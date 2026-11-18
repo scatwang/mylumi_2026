@@ -1,6 +1,368 @@
 {
   "status": "ok",
-  "scores": [],
-  "number_of_rounds": null,
-  "show_results": false
+  "scores": [
+    {
+      "ranking": 1,
+      "number": 73516,
+      "name": "Dino Nuggets (BBQ)",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 390,
+      "highest_display": 390,
+      "rounds": [
+        280,
+        390,
+        290
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        390,
+        290,
+        280
+      ],
+      "ordinal": "1st"
+    },
+    {
+      "ranking": 2,
+      "number": 66756,
+      "name": "Cryptobots",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 365,
+      "highest_display": 365,
+      "rounds": [
+        365,
+        330,
+        295
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        365,
+        330,
+        295
+      ],
+      "ordinal": "2nd"
+    },
+    {
+      "ranking": 3,
+      "number": 69015,
+      "name": "Quantum Tacocats",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 360,
+      "highest_display": 360,
+      "rounds": [
+        300,
+        360,
+        240
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        360,
+        300,
+        240
+      ],
+      "ordinal": "3rd"
+    },
+    {
+      "ranking": 4,
+      "number": 71748,
+      "name": "Volt Vipers",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 310,
+      "highest_display": 310,
+      "rounds": [
+        285,
+        300,
+        310
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        310,
+        300,
+        285
+      ],
+      "ordinal": "4th"
+    },
+    {
+      "ranking": 5,
+      "number": 72257,
+      "name": "Lego Benders",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 305,
+      "highest_display": 305,
+      "rounds": [
+        305,
+        285,
+        195
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        305,
+        285,
+        195
+      ],
+      "ordinal": "5th"
+    },
+    {
+      "ranking": 6,
+      "number": 75758,
+      "name": "Gryffindor Lions",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 295,
+      "highest_display": 295,
+      "rounds": [
+        295,
+        235,
+        225
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        295,
+        235,
+        225
+      ],
+      "ordinal": "6th"
+    },
+    {
+      "ranking": 7,
+      "number": 65685,
+      "name": "Existential BREAD (65685)",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 280,
+      "highest_display": 280,
+      "rounds": [
+        215,
+        255,
+        280
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        280,
+        255,
+        215
+      ],
+      "ordinal": "7th"
+    },
+    {
+      "ranking": 8,
+      "number": 74260,
+      "name": "EcoSpark",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 280,
+      "highest_display": 280,
+      "rounds": [
+        210,
+        235,
+        280
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        280,
+        235,
+        210
+      ],
+      "ordinal": "8th"
+    },
+    {
+      "ranking": 9,
+      "number": 66163,
+      "name": "Dino Nuggets (Ketchup)",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 280,
+      "highest_display": 280,
+      "rounds": [
+        280,
+        235,
+        85
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        280,
+        235,
+        85
+      ],
+      "ordinal": "9th"
+    },
+    {
+      "ranking": 10,
+      "number": 77089,
+      "name": "Team Ocean Reef",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 270,
+      "highest_display": 270,
+      "rounds": [
+        205,
+        195,
+        270
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        270,
+        205,
+        195
+      ],
+      "ordinal": "10th"
+    },
+    {
+      "ranking": 11,
+      "number": 60514,
+      "name": "CodeMasterz",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 225,
+      "highest_display": 225,
+      "rounds": [
+        185,
+        225,
+        175
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        225,
+        185,
+        175
+      ],
+      "ordinal": "11th"
+    },
+    {
+      "ranking": 12,
+      "number": 75563,
+      "name": "Team AVA",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 215,
+      "highest_display": 215,
+      "rounds": [
+        125,
+        210,
+        215
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        215,
+        210,
+        125
+      ],
+      "ordinal": "12th"
+    },
+    {
+      "ranking": 13,
+      "number": 69000,
+      "name": "King Khai Robotics",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 210,
+      "highest_display": 210,
+      "rounds": [
+        115,
+        135,
+        210
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        210,
+        135,
+        115
+      ],
+      "ordinal": "13th"
+    },
+    {
+      "ranking": 14,
+      "number": 72884,
+      "name": "FLL-C 72884 Cyber Cookies",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 200,
+      "highest_display": 200,
+      "rounds": [
+        200,
+        180,
+        165
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        200,
+        180,
+        165
+      ],
+      "ordinal": "14th"
+    },
+    {
+      "ranking": 15,
+      "number": 60502,
+      "name": "CodeBreakerz",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 195,
+      "highest_display": 195,
+      "rounds": [
+        155,
+        195,
+        130
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        195,
+        155,
+        130
+      ],
+      "ordinal": "15th"
+    },
+    {
+      "ranking": 16,
+      "number": 76254,
+      "name": "Chocolate Frogs",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 160,
+      "highest_display": 160,
+      "rounds": [
+        115,
+        160,
+        125
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        160,
+        125,
+        115
+      ],
+      "ordinal": "16th"
+    },
+    {
+      "ranking": 17,
+      "number": 75064,
+      "name": "Dolphin1",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 150,
+      "highest_display": 150,
+      "rounds": [
+        130,
+        150,
+        105
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        150,
+        130,
+        105
+      ],
+      "ordinal": "17th"
+    },
+    {
+      "ranking": 18,
+      "number": 75957,
+      "name": "PieceGalore",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 140,
+      "highest_display": 140,
+      "rounds": [
+        140,
+        135,
+        125
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        140,
+        135,
+        125
+      ],
+      "ordinal": "18th"
+    }
+  ],
+  "number_of_rounds": 3,
+  "show_results": true,
+  "show_gp": false
 }

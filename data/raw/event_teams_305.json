@@ -1,7 +1,7 @@
 {
   "event_id": 305,
   "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - The King's Academy, Sunnyvale",
-  "count": 16,
+  "count": 17,
   "teams": [
     {
       "id": 2313,
@@ -191,6 +191,18 @@
         "name": "Nerd Herd",
         "city": "Mountain View",
         "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2532,
+      "team": {
+        "id": 2638,
+        "number": 76197,
+        "name": "MidKnight Mystery",
+        "city": "Sunnyvale",
+        "org_name": "The King's Academy"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false

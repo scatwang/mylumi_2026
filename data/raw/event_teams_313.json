@@ -1,7 +1,7 @@
 {
   "event_id": 313,
   "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - BASIS Independent School, Dublin",
-  "count": 14,
+  "count": 18,
   "teams": [
     {
       "id": 2308,
@@ -112,6 +112,18 @@
       "advancing_wait_list": false
     },
     {
+      "id": 2504,
+      "team": {
+        "id": 2841,
+        "number": 72884,
+        "name": "FLL-C 72884 Cyber Cookies",
+        "city": "Pleasant Hill",
+        "org_name": "Piedmont Makers"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
       "id": 2321,
       "team": {
         "id": 2855,
@@ -136,6 +148,18 @@
       "advancing_wait_list": false
     },
     {
+      "id": 2509,
+      "team": {
+        "id": 3024,
+        "number": 75064,
+        "name": "Dolphin1",
+        "city": "Livermore",
+        "org_name": "East Avenue Middle, Livermore High"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
       "id": 2372,
       "team": {
         "id": 3038,
@@ -143,6 +167,30 @@
         "name": "Team AVA",
         "city": "Dublin",
         "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2540,
+      "team": {
+        "id": 3081,
+        "number": 75758,
+        "name": "Gryffindor Lions",
+        "city": "Fremont",
+        "org_name": "Glenmoor Elementary, J. Haley Durham Elementary"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2515,
+      "team": {
+        "id": 3090,
+        "number": 75957,
+        "name": "PieceGalore",
+        "city": "pleasanton",
+        "org_name": "Phoebe Apperson Hearst Elementary, Donlon Elementary, Lydiksen Elementary"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false

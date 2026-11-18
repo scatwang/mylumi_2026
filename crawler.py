@@ -187,7 +187,7 @@ class MyLumiCrawler:
         # 1. Fetch fixed endpoints
         for fname, url in endpoints:
             fpath = event_dir / fname
-            if not self.force and not (is_active and fname == "details.json") and fpath.exists():
+            if not self.force and not is_active and fpath.exists():
                 continue
             data = fetch_url(url)
             if data is not None:

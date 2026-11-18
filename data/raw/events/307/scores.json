@@ -1,6 +1,368 @@
 {
   "status": "ok",
-  "scores": [],
-  "number_of_rounds": null,
-  "show_results": false
+  "scores": [
+    {
+      "ranking": 1,
+      "number": 60788,
+      "name": "Sea Tractor",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 380,
+      "highest_display": 380,
+      "rounds": [
+        380,
+        320,
+        340
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        380,
+        340,
+        320
+      ],
+      "ordinal": "1st"
+    },
+    {
+      "ranking": 2,
+      "number": 66219,
+      "name": "CougarBots",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 340,
+      "highest_display": 340,
+      "rounds": [
+        180,
+        340,
+        280
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        340,
+        280,
+        180
+      ],
+      "ordinal": "2nd"
+    },
+    {
+      "ranking": 3,
+      "number": 68202,
+      "name": "Curious Earthlings",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 330,
+      "highest_display": 330,
+      "rounds": [
+        290,
+        330,
+        330
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        330,
+        330,
+        290
+      ],
+      "ordinal": "3rd"
+    },
+    {
+      "ranking": 4,
+      "number": 70000,
+      "name": "Bulldog Bots",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 330,
+      "highest_display": 330,
+      "rounds": [
+        215,
+        300,
+        330
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        330,
+        300,
+        215
+      ],
+      "ordinal": "4th"
+    },
+    {
+      "ranking": 5,
+      "number": 71616,
+      "name": "  dumbots",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 310,
+      "highest_display": 310,
+      "rounds": [
+        250,
+        290,
+        310
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        310,
+        290,
+        250
+      ],
+      "ordinal": "5th"
+    },
+    {
+      "ranking": 6,
+      "number": 75803,
+      "name": "Evolution Bots",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 305,
+      "highest_display": 305,
+      "rounds": [
+        285,
+        255,
+        305
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        305,
+        285,
+        255
+      ],
+      "ordinal": "6th"
+    },
+    {
+      "ranking": 7,
+      "number": 76443,
+      "name": "Robox",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 280,
+      "highest_display": 280,
+      "rounds": [
+        240,
+        280,
+        210
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        280,
+        240,
+        210
+      ],
+      "ordinal": "7th"
+    },
+    {
+      "ranking": 8,
+      "number": 37484,
+      "name": "Nope",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 280,
+      "highest_display": 280,
+      "rounds": [
+        205,
+        235,
+        280
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        280,
+        235,
+        205
+      ],
+      "ordinal": "8th"
+    },
+    {
+      "ranking": 9,
+      "number": 29151,
+      "name": "Tiger Robotics 3",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 270,
+      "highest_display": 270,
+      "rounds": [
+        270,
+        185,
+        270
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        270,
+        270,
+        185
+      ],
+      "ordinal": "9th"
+    },
+    {
+      "ranking": 10,
+      "number": 53592,
+      "name": "Tiger Robotics 1",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 270,
+      "highest_display": 270,
+      "rounds": [
+        145,
+        270,
+        235
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        270,
+        235,
+        145
+      ],
+      "ordinal": "10th"
+    },
+    {
+      "ranking": 11,
+      "number": 66764,
+      "name": "Celsius and Beyond Lemons",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 260,
+      "highest_display": 260,
+      "rounds": [
+        210,
+        220,
+        260
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        260,
+        220,
+        210
+      ],
+      "ordinal": "11th"
+    },
+    {
+      "ranking": 12,
+      "number": 76253,
+      "name": "Biomes",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 240,
+      "highest_display": 240,
+      "rounds": [
+        240,
+        230,
+        195
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        240,
+        230,
+        195
+      ],
+      "ordinal": "12th"
+    },
+    {
+      "ranking": 13,
+      "number": 7460,
+      "name": "Tiger Robotics 4",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 230,
+      "highest_display": 230,
+      "rounds": [
+        180,
+        150,
+        230
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        230,
+        180,
+        150
+      ],
+      "ordinal": "13th"
+    },
+    {
+      "ranking": 14,
+      "number": 66668,
+      "name": "Springer Legonauts",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 195,
+      "highest_display": 195,
+      "rounds": [
+        145,
+        195,
+        185
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        195,
+        185,
+        145
+      ],
+      "ordinal": "14th"
+    },
+    {
+      "ranking": 15,
+      "number": 76238,
+      "name": "Lego Legends",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 190,
+      "highest_display": 190,
+      "rounds": [
+        190,
+        170,
+        165
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        190,
+        170,
+        165
+      ],
+      "ordinal": "15th"
+    },
+    {
+      "ranking": 16,
+      "number": 68218,
+      "name": "Tiger Robotics 5",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 170,
+      "highest_display": 170,
+      "rounds": [
+        155,
+        135,
+        170
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        170,
+        155,
+        135
+      ],
+      "ordinal": "16th"
+    },
+    {
+      "ranking": 17,
+      "number": 72904,
+      "name": "Tiger Robotics 6",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 160,
+      "highest_display": 160,
+      "rounds": [
+        160,
+        160,
+        140
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        160,
+        160,
+        140
+      ],
+      "ordinal": "17th"
+    },
+    {
+      "ranking": 18,
+      "number": 77241,
+      "name": "Tiger Robotics 7",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 130,
+      "highest_display": 130,
+      "rounds": [
+        100,
+        120,
+        130
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        130,
+        120,
+        100
+      ],
+      "ordinal": "18th"
+    }
+  ],
+  "number_of_rounds": 3,
+  "show_results": true,
+  "show_gp": false
 }

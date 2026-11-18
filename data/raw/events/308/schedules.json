@@ -1,4 +1,900 @@
 {
   "status": "ok",
-  "schedules": null
+  "schedules": {
+    "match_headers": [
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table"
+    ],
+    "judging_area_headers": [
+      "Judging"
+    ],
+    "judging_headers": [
+      "#",
+      "Time",
+      "Room"
+    ],
+    "teams": [
+      {
+        "number": 2848,
+        "name": "Glowbal Guardians ",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-15 09:15:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": true
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-15 11:40:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-15 13:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 19,
+            "start_time_display": "2026-11-15 14:30:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-15 10:00:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 8560,
+        "name": "ProGRAHAMers1",
+        "matches": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-15 10:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": true
+          },
+          {
+            "number": 8,
+            "start_time_display": "2026-11-15 11:00:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 18,
+            "start_time_display": "2026-11-15 14:05:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 23,
+            "start_time_display": "2026-11-15 15:20:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-15 13:00:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 25571,
+        "name": "Hungry Hungry Hippos",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-15 09:30:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": true
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-15 11:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-15 13:40:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 19,
+            "start_time_display": "2026-11-15 14:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-15 10:45:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 51196,
+        "name": "Robo Rangers ",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-15 09:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": true
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-15 11:40:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-15 13:40:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 21,
+            "start_time_display": "2026-11-15 14:50:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-15 10:45:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 60869,
+        "name": "Techno Troopers",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-15 09:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": true
+          },
+          {
+            "number": 7,
+            "start_time_display": "2026-11-15 10:50:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 17,
+            "start_time_display": "2026-11-15 13:55:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 21,
+            "start_time_display": "2026-11-15 14:50:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-15 11:30:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 60958,
+        "name": "Beach Bananas",
+        "matches": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-15 10:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": true
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-15 11:55:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-15 13:05:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 24,
+            "start_time_display": "2026-11-15 15:30:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-15 13:45:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 65801,
+        "name": "The Lego Ducks",
+        "matches": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-15 10:30:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": true
+          },
+          {
+            "number": 10,
+            "start_time_display": "2026-11-15 11:25:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 14,
+            "start_time_display": "2026-11-15 13:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 23,
+            "start_time_display": "2026-11-15 15:20:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-15 14:30:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 66817,
+        "name": "Reid-Hillview Airport Robotics",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-15 09:45:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": true
+          },
+          {
+            "number": 8,
+            "start_time_display": "2026-11-15 11:00:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 17,
+            "start_time_display": "2026-11-15 13:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 20,
+            "start_time_display": "2026-11-15 14:40:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-15 11:30:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 72231,
+        "name": "Thunderbird",
+        "matches": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-15 10:00:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": true
+          },
+          {
+            "number": 10,
+            "start_time_display": "2026-11-15 11:25:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 18,
+            "start_time_display": "2026-11-15 14:05:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 22,
+            "start_time_display": "2026-11-15 15:10:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-15 13:00:00-08:00",
+            "room_name": "YELLOW POD 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 72909,
+        "name": "Argo SIM",
+        "matches": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-15 10:00:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": true
+          },
+          {
+            "number": 9,
+            "start_time_display": "2026-11-15 11:15:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 14,
+            "start_time_display": "2026-11-15 13:15:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 24,
+            "start_time_display": "2026-11-15 15:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-15 14:30:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 75516,
+        "name": "Eco Champions",
+        "matches": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-15 10:15:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": true
+          },
+          {
+            "number": 9,
+            "start_time_display": "2026-11-15 11:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-15 13:05:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 22,
+            "start_time_display": "2026-11-15 15:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-15 13:45:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 76468,
+        "name": "Rainforest Engineers",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-15 09:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": true
+          },
+          {
+            "number": 7,
+            "start_time_display": "2026-11-15 10:50:00-08:00",
+            "length": 10,
+            "table_name": "Blue TABLE B",
+            "practice": false
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-15 13:30:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          },
+          {
+            "number": 20,
+            "start_time_display": "2026-11-15 14:40:00-08:00",
+            "length": 10,
+            "table_name": "Red TABLE A",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-15 10:00:00-08:00",
+            "room_name": "RED POD 2",
+            "length": 30
+          }
+        ]
+      }
+    ],
+    "areas": [
+      {
+        "name": "Judging",
+        "table_header_class": "violet-300",
+        "rooms": [
+          {
+            "name": "YELLOW POD 1"
+          },
+          {
+            "name": "RED POD 2"
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time": "2026-11-15 10:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "2848 - Glowbal Guardians ",
+              "76468 - Rainforest Engineers"
+            ]
+          },
+          {
+            "number": 2,
+            "start_time": "2026-11-15 10:45:00-08:00",
+            "length": 30,
+            "rooms": [
+              "51196 - Robo Rangers ",
+              "25571 - Hungry Hungry Hippos"
+            ]
+          },
+          {
+            "number": 3,
+            "start_time": "2026-11-15 11:30:00-08:00",
+            "length": 30,
+            "rooms": [
+              "66817 - Reid-Hillview Airport Robotics",
+              "60869 - Techno Troopers"
+            ]
+          },
+          {
+            "number": 4,
+            "start_time": "2026-11-15 13:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "72231 - Thunderbird",
+              "8560 - ProGRAHAMers1"
+            ]
+          },
+          {
+            "number": 5,
+            "start_time": "2026-11-15 13:45:00-08:00",
+            "length": 30,
+            "rooms": [
+              "60958 - Beach Bananas",
+              "75516 - Eco Champions"
+            ]
+          },
+          {
+            "number": 6,
+            "start_time": "2026-11-15 14:30:00-08:00",
+            "length": 30,
+            "rooms": [
+              "65801 - The Lego Ducks",
+              "72909 - Argo SIM"
+            ]
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "id": 1273,
+        "name": "Red TABLE A"
+      },
+      {
+        "id": 1274,
+        "name": "Blue TABLE B"
+      }
+    ],
+    "matches": [
+      {
+        "number": 1,
+        "start_time": "2026-11-15 09:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#2848 - Glowbal Guardians ",
+          "#60869 - Techno Troopers"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 2,
+        "start_time": "2026-11-15 09:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#25571 - Hungry Hungry Hippos",
+          "#76468 - Rainforest Engineers"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 3,
+        "start_time": "2026-11-15 09:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66817 - Reid-Hillview Airport Robotics",
+          "#51196 - Robo Rangers "
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 4,
+        "start_time": "2026-11-15 10:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72231 - Thunderbird",
+          "#72909 - Argo SIM"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 5,
+        "start_time": "2026-11-15 10:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75516 - Eco Champions",
+          "#8560 - ProGRAHAMers1"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 6,
+        "start_time": "2026-11-15 10:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#65801 - The Lego Ducks",
+          "#60958 - Beach Bananas"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 7,
+        "start_time": "2026-11-15 10:50:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60869 - Techno Troopers",
+          "#76468 - Rainforest Engineers"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 8,
+        "start_time": "2026-11-15 11:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#66817 - Reid-Hillview Airport Robotics",
+          "#8560 - ProGRAHAMers1"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 9,
+        "start_time": "2026-11-15 11:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72909 - Argo SIM",
+          "#75516 - Eco Champions"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 10,
+        "start_time": "2026-11-15 11:25:00-08:00",
+        "length": 10,
+        "tables": [
+          "#65801 - The Lego Ducks",
+          "#72231 - Thunderbird"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 11,
+        "start_time": "2026-11-15 11:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#51196 - Robo Rangers ",
+          "#2848 - Glowbal Guardians "
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 12,
+        "start_time": "2026-11-15 11:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60958 - Beach Bananas",
+          "#25571 - Hungry Hungry Hippos"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 13,
+        "start_time": "2026-11-15 13:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75516 - Eco Champions",
+          "#60958 - Beach Bananas"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 14,
+        "start_time": "2026-11-15 13:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72909 - Argo SIM",
+          "#65801 - The Lego Ducks"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 15,
+        "start_time": "2026-11-15 13:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76468 - Rainforest Engineers",
+          "#2848 - Glowbal Guardians "
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 16,
+        "start_time": "2026-11-15 13:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#25571 - Hungry Hungry Hippos",
+          "#51196 - Robo Rangers "
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 17,
+        "start_time": "2026-11-15 13:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60869 - Techno Troopers",
+          "#66817 - Reid-Hillview Airport Robotics"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 18,
+        "start_time": "2026-11-15 14:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#8560 - ProGRAHAMers1",
+          "#72231 - Thunderbird"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 19,
+        "start_time": "2026-11-15 14:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#2848 - Glowbal Guardians ",
+          "#25571 - Hungry Hungry Hippos"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 20,
+        "start_time": "2026-11-15 14:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76468 - Rainforest Engineers",
+          "#66817 - Reid-Hillview Airport Robotics"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 21,
+        "start_time": "2026-11-15 14:50:00-08:00",
+        "length": 10,
+        "tables": [
+          "#51196 - Robo Rangers ",
+          "#60869 - Techno Troopers"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 22,
+        "start_time": "2026-11-15 15:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72231 - Thunderbird",
+          "#75516 - Eco Champions"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 23,
+        "start_time": "2026-11-15 15:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#8560 - ProGRAHAMers1",
+          "#65801 - The Lego Ducks"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 24,
+        "start_time": "2026-11-15 15:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60958 - Beach Bananas",
+          "#72909 - Argo SIM"
+        ],
+        "round": "3",
+        "practice": false
+      }
+    ]
+  },
+  "schedule_config": {
+    "last_updated": "2026-11-09 05:16:30.324081+00:00",
+    "revision": 1
+  },
+  "season_flags": {
+    "is_fll_challenge": true
+  },
+  "teams_with_results": [
+    2487,
+    2276,
+    2278,
+    2279,
+    2280,
+    2284,
+    2287,
+    2293,
+    2295,
+    2299,
+    2300,
+    2302
+  ]
 }

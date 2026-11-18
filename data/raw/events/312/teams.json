@@ -1,5 +1,5 @@
 {
-  "count": 15,
+  "count": 17,
   "results": [
     {
       "id": 2275,
@@ -38,18 +38,6 @@
       "advancing_wait_list": false
     },
     {
-      "id": 2325,
-      "team": {
-        "id": 2728,
-        "number": 60507,
-        "name": "Team Prime",
-        "city": "Mountain House",
-        "org_name": "Family/Community"
-      },
-      "advancing_to_next_level": false,
-      "advancing_wait_list": false
-    },
-    {
       "id": 2315,
       "team": {
         "id": 2741,
@@ -80,6 +68,18 @@
         "number": 70221,
         "name": "Hydrobots - SBR",
         "city": "Sunnyvale",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2496,
+      "team": {
+        "id": 2798,
+        "number": 71232,
+        "name": "Aura100%",
+        "city": "San Jose",
         "org_name": "Family/Community"
       },
       "advancing_to_next_level": false,
@@ -150,7 +150,7 @@
       "team": {
         "id": 2851,
         "number": 73059,
-        "name": "LegoBots",
+        "name": "Robotic Chicken",
         "city": "Cupertino",
         "org_name": "Family/Community"
       },
@@ -170,12 +170,36 @@
       "advancing_wait_list": false
     },
     {
+      "id": 2534,
+      "team": {
+        "id": 3014,
+        "number": 75632,
+        "name": "F1FIFA",
+        "city": "San Jose",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
       "id": 2445,
       "team": {
         "id": 2635,
         "number": 76167,
         "name": "THE Bots",
         "city": "Los Gatos",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2495,
+      "team": {
+        "id": 2646,
+        "number": 76308,
+        "name": "Eco Explorers",
+        "city": "San Jose",
         "org_name": "Family/Community"
       },
       "advancing_to_next_level": false,

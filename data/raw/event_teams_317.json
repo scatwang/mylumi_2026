@@ -1,31 +1,6 @@
 {
   "event_id": 317,
   "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - NOV 21 The Play Space, San Jose",
-  "count": 2,
-  "teams": [
-    {
-      "id": 2496,
-      "team": {
-        "id": 2798,
-        "number": 71232,
-        "name": "Aura100%",
-        "city": "San Jose",
-        "org_name": "Family/Community"
-      },
-      "advancing_to_next_level": false,
-      "advancing_wait_list": false
-    },
-    {
-      "id": 2495,
-      "team": {
-        "id": 2646,
-        "number": 76308,
-        "name": "Eco Explorers",
-        "city": "San Jose",
-        "org_name": "Family/Community"
-      },
-      "advancing_to_next_level": false,
-      "advancing_wait_list": false
-    }
-  ]
+  "count": 0,
+  "teams": []
 }

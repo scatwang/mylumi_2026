@@ -1,6 +1,348 @@
 {
   "status": "ok",
-  "scores": [],
-  "number_of_rounds": null,
-  "show_results": false
+  "scores": [
+    {
+      "ranking": 1,
+      "number": 75887,
+      "name": "CookieShark",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 390,
+      "highest_display": 390,
+      "rounds": [
+        370,
+        310,
+        390
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        390,
+        370,
+        310
+      ],
+      "ordinal": "1st"
+    },
+    {
+      "ranking": 2,
+      "number": 67749,
+      "name": "ML Infinity Bots",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 380,
+      "highest_display": 380,
+      "rounds": [
+        310,
+        290,
+        380
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        380,
+        310,
+        290
+      ],
+      "ordinal": "2nd"
+    },
+    {
+      "ranking": 3,
+      "number": 73699,
+      "name": "Cambrian Titans",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 340,
+      "highest_display": 340,
+      "rounds": [
+        280,
+        340,
+        310
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        340,
+        310,
+        280
+      ],
+      "ordinal": "3rd"
+    },
+    {
+      "ranking": 4,
+      "number": 12287,
+      "name": "Canopy Coders",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 310,
+      "highest_display": 310,
+      "rounds": [
+        190,
+        250,
+        310
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        310,
+        250,
+        190
+      ],
+      "ordinal": "4th"
+    },
+    {
+      "ranking": 5,
+      "number": 61949,
+      "name": "Ultraviolet",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 300,
+      "highest_display": 300,
+      "rounds": [
+        280,
+        300,
+        270
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        300,
+        280,
+        270
+      ],
+      "ordinal": "5th"
+    },
+    {
+      "ranking": 6,
+      "number": 76053,
+      "name": "Nerd Herd",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 290,
+      "highest_display": 290,
+      "rounds": [
+        290,
+        285,
+        290
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        290,
+        290,
+        285
+      ],
+      "ordinal": "6th"
+    },
+    {
+      "ranking": 7,
+      "number": 25573,
+      "name": "Sharknados",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 270,
+      "highest_display": 270,
+      "rounds": [
+        270,
+        250,
+        230
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        270,
+        250,
+        230
+      ],
+      "ordinal": "7th"
+    },
+    {
+      "ranking": 8,
+      "number": 2713,
+      "name": "Error Executioners",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 260,
+      "highest_display": 260,
+      "rounds": [
+        185,
+        260,
+        205
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        260,
+        205,
+        185
+      ],
+      "ordinal": "8th"
+    },
+    {
+      "ranking": 9,
+      "number": 76197,
+      "name": "MidKnight Mystery",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 250,
+      "highest_display": 250,
+      "rounds": [
+        250,
+        235,
+        220
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        250,
+        235,
+        220
+      ],
+      "ordinal": "9th"
+    },
+    {
+      "ranking": 10,
+      "number": 61932,
+      "name": "BCS Gold Team",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 225,
+      "highest_display": 225,
+      "rounds": [
+        225,
+        205,
+        175
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        225,
+        205,
+        175
+      ],
+      "ordinal": "10th"
+    },
+    {
+      "ranking": 11,
+      "number": 75128,
+      "name": "Corrupted Robot",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 210,
+      "highest_display": 210,
+      "rounds": [
+        180,
+        200,
+        210
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        210,
+        200,
+        180
+      ],
+      "ordinal": "11th"
+    },
+    {
+      "ranking": 12,
+      "number": 72910,
+      "name": "Argo Supernova",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 205,
+      "highest_display": 205,
+      "rounds": [
+        190,
+        205,
+        205
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        205,
+        205,
+        190
+      ],
+      "ordinal": "12th"
+    },
+    {
+      "ranking": 13,
+      "number": 56793,
+      "name": "BCS Blue Team",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 200,
+      "highest_display": 200,
+      "rounds": [
+        195,
+        200,
+        145
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        200,
+        195,
+        145
+      ],
+      "ordinal": "13th"
+    },
+    {
+      "ranking": 14,
+      "number": 7434,
+      "name": "The Exploding Cucumbers",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 200,
+      "highest_display": 200,
+      "rounds": [
+        175,
+        135,
+        200
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        200,
+        175,
+        135
+      ],
+      "ordinal": "14th"
+    },
+    {
+      "ranking": 15,
+      "number": 25572,
+      "name": "Team Monkeys",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 160,
+      "highest_display": 160,
+      "rounds": [
+        160,
+        155,
+        160
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        160,
+        160,
+        155
+      ],
+      "ordinal": "15th"
+    },
+    {
+      "ranking": 16,
+      "number": 72905,
+      "name": "Argo Cosmos",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 155,
+      "highest_display": 155,
+      "rounds": [
+        115,
+        155,
+        150
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        155,
+        150,
+        115
+      ],
+      "ordinal": "16th"
+    },
+    {
+      "ranking": 17,
+      "number": 4978,
+      "name": "The Loraxes",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 130,
+      "highest_display": 130,
+      "rounds": [
+        125,
+        130,
+        115
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        130,
+        125,
+        115
+      ],
+      "ordinal": "17th"
+    }
+  ],
+  "number_of_rounds": 3,
+  "show_results": true,
+  "show_gp": false
 }

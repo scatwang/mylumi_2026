@@ -1,4 +1,1238 @@
 {
   "status": "ok",
-  "schedules": null
+  "schedules": {
+    "match_headers": [
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table",
+      "#",
+      "Time",
+      "Table"
+    ],
+    "judging_area_headers": [
+      "Judging"
+    ],
+    "judging_headers": [
+      "#",
+      "Time",
+      "Room"
+    ],
+    "teams": [
+      {
+        "number": 4416,
+        "name": "F1L Racers",
+        "matches": [
+          {
+            "number": 8,
+            "start_time_display": "2026-11-21 10:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 18,
+            "start_time_display": "2026-11-21 13:10:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 25,
+            "start_time_display": "2026-11-21 14:35:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 33,
+            "start_time_display": "2026-11-21 16:05:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-21 11:30:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 58666,
+        "name": "Allstars Jaguars",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-21 09:20:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-21 12:05:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 23,
+            "start_time_display": "2026-11-21 14:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 29,
+            "start_time_display": "2026-11-21 15:25:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-21 10:45:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 60085,
+        "name": "Lego Artisans",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-21 09:30:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 16,
+            "start_time_display": "2026-11-21 12:05:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 22,
+            "start_time_display": "2026-11-21 14:00:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 28,
+            "start_time_display": "2026-11-21 15:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-21 10:45:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 65020,
+        "name": "The Golden Huskies",
+        "matches": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-21 09:20:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-21 11:55:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 22,
+            "start_time_display": "2026-11-21 14:00:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 30,
+            "start_time_display": "2026-11-21 15:35:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-21 10:00:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 68575,
+        "name": "Titan-Botics",
+        "matches": [
+          {
+            "number": 9,
+            "start_time_display": "2026-11-21 10:40:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 18,
+            "start_time_display": "2026-11-21 13:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 24,
+            "start_time_display": "2026-11-21 14:25:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 32,
+            "start_time_display": "2026-11-21 15:55:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-21 11:30:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 70148,
+        "name": "TerraKnights",
+        "matches": [
+          {
+            "number": 7,
+            "start_time_display": "2026-11-21 10:20:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 17,
+            "start_time_display": "2026-11-21 13:00:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 24,
+            "start_time_display": "2026-11-21 14:25:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 31,
+            "start_time_display": "2026-11-21 15:45:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-21 11:30:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 71606,
+        "name": "Lego Legends",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-21 09:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 17,
+            "start_time_display": "2026-11-21 13:00:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 23,
+            "start_time_display": "2026-11-21 14:10:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 30,
+            "start_time_display": "2026-11-21 15:35:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 2,
+            "start_time_display": "2026-11-21 10:45:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 72540,
+        "name": "Brickers",
+        "matches": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-21 09:45:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 10,
+            "start_time_display": "2026-11-21 11:00:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 27,
+            "start_time_display": "2026-11-21 14:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 34,
+            "start_time_display": "2026-11-21 16:15:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-21 14:00:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 72906,
+        "name": "Argo Leafy Cats",
+        "matches": [
+          {
+            "number": 9,
+            "start_time_display": "2026-11-21 10:40:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-21 11:35:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 25,
+            "start_time_display": "2026-11-21 14:35:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 31,
+            "start_time_display": "2026-11-21 15:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-21 13:15:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 72908,
+        "name": "Argo RAD 2.0",
+        "matches": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-21 10:05:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-21 11:10:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 27,
+            "start_time_display": "2026-11-21 14:55:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 35,
+            "start_time_display": "2026-11-21 16:25:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-21 14:00:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 73068,
+        "name": "Tracy Tech Titans",
+        "matches": [
+          {
+            "number": 3,
+            "start_time_display": "2026-11-21 09:30:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 14,
+            "start_time_display": "2026-11-21 11:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 21,
+            "start_time_display": "2026-11-21 13:50:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 29,
+            "start_time_display": "2026-11-21 15:25:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-21 10:00:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 75933,
+        "name": "The Square Roots",
+        "matches": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-21 09:10:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 15,
+            "start_time_display": "2026-11-21 11:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 21,
+            "start_time_display": "2026-11-21 13:50:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 28,
+            "start_time_display": "2026-11-21 15:15:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time_display": "2026-11-21 10:00:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 76109,
+        "name": "Battle Bots",
+        "matches": [
+          {
+            "number": 5,
+            "start_time_display": "2026-11-21 09:55:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-21 11:20:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 20,
+            "start_time_display": "2026-11-21 13:40:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 35,
+            "start_time_display": "2026-11-21 16:25:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-21 14:45:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 76187,
+        "name": "TechnoElite",
+        "matches": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-21 09:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 11,
+            "start_time_display": "2026-11-21 11:10:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 20,
+            "start_time_display": "2026-11-21 13:40:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 36,
+            "start_time_display": "2026-11-21 16:35:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-21 14:45:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 76237,
+        "name": "PentaBotz1",
+        "matches": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-21 10:05:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 12,
+            "start_time_display": "2026-11-21 11:20:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 19,
+            "start_time_display": "2026-11-21 13:30:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 34,
+            "start_time_display": "2026-11-21 16:15:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 6,
+            "start_time_display": "2026-11-21 14:45:00-08:00",
+            "room_name": "Yellow Pod 1",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 76717,
+        "name": "Sapphire",
+        "matches": [
+          {
+            "number": 8,
+            "start_time_display": "2026-11-21 10:30:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": true
+          },
+          {
+            "number": 14,
+            "start_time_display": "2026-11-21 11:45:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 26,
+            "start_time_display": "2026-11-21 14:45:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          },
+          {
+            "number": 32,
+            "start_time_display": "2026-11-21 15:55:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-21 13:15:00-08:00",
+            "room_name": "Red Pod 2",
+            "length": 30
+          }
+        ]
+      },
+      {
+        "number": 77156,
+        "name": "Gear Grinders",
+        "matches": [
+          {
+            "number": 7,
+            "start_time_display": "2026-11-21 10:20:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": true
+          },
+          {
+            "number": 13,
+            "start_time_display": "2026-11-21 11:35:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 26,
+            "start_time_display": "2026-11-21 14:45:00-08:00",
+            "length": 10,
+            "table_name": "Red Table",
+            "practice": false
+          },
+          {
+            "number": 33,
+            "start_time_display": "2026-11-21 16:05:00-08:00",
+            "length": 10,
+            "table_name": "Blue Table",
+            "practice": false
+          }
+        ],
+        "sessions": [
+          {
+            "number": 4,
+            "start_time_display": "2026-11-21 13:15:00-08:00",
+            "room_name": "Green Pod 3",
+            "length": 30
+          }
+        ]
+      }
+    ],
+    "areas": [
+      {
+        "name": "Judging",
+        "table_header_class": "violet-300",
+        "rooms": [
+          {
+            "name": "Yellow Pod 1"
+          },
+          {
+            "name": "Red Pod 2"
+          },
+          {
+            "name": "Green Pod 3"
+          }
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "start_time": "2026-11-21 10:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "75933",
+              "73068",
+              "65020"
+            ]
+          },
+          {
+            "number": 2,
+            "start_time": "2026-11-21 10:45:00-08:00",
+            "length": 30,
+            "rooms": [
+              "60085",
+              "58666",
+              "71606"
+            ]
+          },
+          {
+            "number": 3,
+            "start_time": "2026-11-21 11:30:00-08:00",
+            "length": 30,
+            "rooms": [
+              "70148",
+              "68575",
+              "4416"
+            ]
+          },
+          {
+            "number": 4,
+            "start_time": "2026-11-21 13:15:00-08:00",
+            "length": 30,
+            "rooms": [
+              "72906",
+              "76717",
+              "77156"
+            ]
+          },
+          {
+            "number": 5,
+            "start_time": "2026-11-21 14:00:00-08:00",
+            "length": 30,
+            "rooms": [
+              "72540",
+              "72908",
+              ""
+            ]
+          },
+          {
+            "number": 6,
+            "start_time": "2026-11-21 14:45:00-08:00",
+            "length": 30,
+            "rooms": [
+              "76237",
+              "76109",
+              "76187"
+            ]
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "id": 1254,
+        "name": "Red Table"
+      },
+      {
+        "id": 1255,
+        "name": "Blue Table"
+      }
+    ],
+    "matches": [
+      {
+        "number": 1,
+        "start_time": "2026-11-21 09:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75933 - The Square Roots",
+          "#71606 - Lego Legends"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 2,
+        "start_time": "2026-11-21 09:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#58666 - Allstars Jaguars",
+          "#65020 - The Golden Huskies"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 3,
+        "start_time": "2026-11-21 09:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60085 - Lego Artisans",
+          "#73068 - Tracy Tech Titans"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 4,
+        "start_time": "2026-11-21 09:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72540 - Brickers",
+          "#76187 - TechnoElite"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 5,
+        "start_time": "2026-11-21 09:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76109 - Battle Bots",
+          ""
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 6,
+        "start_time": "2026-11-21 10:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76237 - PentaBotz1",
+          "#72908 - Argo RAD 2.0"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 7,
+        "start_time": "2026-11-21 10:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#70148 - TerraKnights",
+          "#77156 - Gear Grinders"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 8,
+        "start_time": "2026-11-21 10:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76717 - Sapphire",
+          "#4416 - F1L Racers"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 9,
+        "start_time": "2026-11-21 10:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72906 - Argo Leafy Cats",
+          "#68575 - Titan-Botics"
+        ],
+        "round": "P",
+        "practice": true
+      },
+      {
+        "number": 10,
+        "start_time": "2026-11-21 11:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "",
+          "#72540 - Brickers"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 11,
+        "start_time": "2026-11-21 11:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76187 - TechnoElite",
+          "#72908 - Argo RAD 2.0"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 12,
+        "start_time": "2026-11-21 11:20:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76109 - Battle Bots",
+          "#76237 - PentaBotz1"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 13,
+        "start_time": "2026-11-21 11:35:00-08:00",
+        "length": 10,
+        "tables": [
+          "#77156 - Gear Grinders",
+          "#72906 - Argo Leafy Cats"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 14,
+        "start_time": "2026-11-21 11:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76717 - Sapphire",
+          "#73068 - Tracy Tech Titans"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 15,
+        "start_time": "2026-11-21 11:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#65020 - The Golden Huskies",
+          "#75933 - The Square Roots"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 16,
+        "start_time": "2026-11-21 12:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#58666 - Allstars Jaguars",
+          "#60085 - Lego Artisans"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 17,
+        "start_time": "2026-11-21 13:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71606 - Lego Legends",
+          "#70148 - TerraKnights"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 18,
+        "start_time": "2026-11-21 13:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#4416 - F1L Racers",
+          "#68575 - Titan-Botics"
+        ],
+        "round": "1",
+        "practice": false
+      },
+      {
+        "number": 19,
+        "start_time": "2026-11-21 13:30:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76237 - PentaBotz1",
+          ""
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 20,
+        "start_time": "2026-11-21 13:40:00-08:00",
+        "length": 10,
+        "tables": [
+          "#76187 - TechnoElite",
+          "#76109 - Battle Bots"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 21,
+        "start_time": "2026-11-21 13:50:00-08:00",
+        "length": 10,
+        "tables": [
+          "#73068 - Tracy Tech Titans",
+          "#75933 - The Square Roots"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 22,
+        "start_time": "2026-11-21 14:00:00-08:00",
+        "length": 10,
+        "tables": [
+          "#60085 - Lego Artisans",
+          "#65020 - The Golden Huskies"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 23,
+        "start_time": "2026-11-21 14:10:00-08:00",
+        "length": 10,
+        "tables": [
+          "#71606 - Lego Legends",
+          "#58666 - Allstars Jaguars"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 24,
+        "start_time": "2026-11-21 14:25:00-08:00",
+        "length": 10,
+        "tables": [
+          "#68575 - Titan-Botics",
+          "#70148 - TerraKnights"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 25,
+        "start_time": "2026-11-21 14:35:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72906 - Argo Leafy Cats",
+          "#4416 - F1L Racers"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 26,
+        "start_time": "2026-11-21 14:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#77156 - Gear Grinders",
+          "#76717 - Sapphire"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 27,
+        "start_time": "2026-11-21 14:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72908 - Argo RAD 2.0",
+          "#72540 - Brickers"
+        ],
+        "round": "2",
+        "practice": false
+      },
+      {
+        "number": 28,
+        "start_time": "2026-11-21 15:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#75933 - The Square Roots",
+          "#60085 - Lego Artisans"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 29,
+        "start_time": "2026-11-21 15:25:00-08:00",
+        "length": 10,
+        "tables": [
+          "#73068 - Tracy Tech Titans",
+          "#58666 - Allstars Jaguars"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 30,
+        "start_time": "2026-11-21 15:35:00-08:00",
+        "length": 10,
+        "tables": [
+          "#65020 - The Golden Huskies",
+          "#71606 - Lego Legends"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 31,
+        "start_time": "2026-11-21 15:45:00-08:00",
+        "length": 10,
+        "tables": [
+          "#70148 - TerraKnights",
+          "#72906 - Argo Leafy Cats"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 32,
+        "start_time": "2026-11-21 15:55:00-08:00",
+        "length": 10,
+        "tables": [
+          "#68575 - Titan-Botics",
+          "#76717 - Sapphire"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 33,
+        "start_time": "2026-11-21 16:05:00-08:00",
+        "length": 10,
+        "tables": [
+          "#4416 - F1L Racers",
+          "#77156 - Gear Grinders"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 34,
+        "start_time": "2026-11-21 16:15:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72540 - Brickers",
+          "#76237 - PentaBotz1"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 35,
+        "start_time": "2026-11-21 16:25:00-08:00",
+        "length": 10,
+        "tables": [
+          "#72908 - Argo RAD 2.0",
+          "#76109 - Battle Bots"
+        ],
+        "round": "3",
+        "practice": false
+      },
+      {
+        "number": 36,
+        "start_time": "2026-11-21 16:35:00-08:00",
+        "length": 10,
+        "tables": [
+          "",
+          "#76187 - TechnoElite"
+        ],
+        "round": "3",
+        "practice": false
+      }
+    ]
+  },
+  "schedule_config": {
+    "last_updated": "2026-11-09 04:01:46.438294+00:00",
+    "revision": 1
+  },
+  "season_flags": {
+    "is_fll_challenge": true
+  },
+  "teams_with_results": []
 }

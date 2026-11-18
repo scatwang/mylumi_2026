@@ -78,21 +78,32 @@
 
   <!-- Controls Bar (Filter, Sort, Search) -->
   <section class="controls-section">
-    <div class="controls-bar">
+    <div class="controls-bar" style="flex-wrap: wrap; gap: 12px;">
       <!-- Weekend Filter Pills -->
       <div class="weekend-pills" id="weekend-pills">
-        <button class="pill-btn active" data-filter="all" onclick="filterWeekend('all')">All Weekends (14)</button>
+        <button class="pill-btn active" data-filter="all" onclick="filterWeekend('all')">All Events (18)</button>
         <button class="pill-btn" data-filter="1" onclick="filterWeekend('1')">Week 1 (Nov 7-8)</button>
         <button class="pill-btn" data-filter="2" onclick="filterWeekend('2')">Week 2 (Nov 14-15)</button>
         <button class="pill-btn" data-filter="3" onclick="filterWeekend('3')">Week 3 (Nov 21-22)</button>
       </div>
 
+      <!-- Championship Filter Pills -->
+      <div class="weekend-pills" id="championship-pills" style="border-color: rgba(56, 189, 248, 0.3);">
+        <button class="pill-btn champ-pill active" data-champ="all" onclick="filterChampionship('all')">🏆 全部赛区</button>
+        <button class="pill-btn champ-pill" data-champ="crane" onclick="filterChampionship('crane')" title="NorCal Delta Sandhill Crane Classic Championship">🦩 沙丘鹤总决赛区 (7)</button>
+        <button class="pill-btn champ-pill" data-champ="checkerspot" onclick="filterChampionship('checkerspot')" title="NorCal Bay Checkerspot Classic Championship">🦋 湾斑蝶总决赛区 (8)</button>
+        <button class="pill-btn champ-pill" data-champ="other" onclick="filterChampionship('other')" title="Future Edition / Explore Festival">🚀 其他组别 (3)</button>
+      </div>
+
       <!-- Quick Search & Reset -->
       <div class="filter-controls">
         <div class="search-box">
-          <input type="text" id="venue-search" placeholder="搜索赛场、城市、学校..." oninput="handleSearch(this.value)">
+          <input type="text" id="venue-search" placeholder="搜索赛场、城市、学校、总决赛区..." oninput="handleSearch(this.value)">
           <span class="search-icon">🔍</span>
         </div>
+        <button class="tab-btn" id="btn-toggle-championship" onclick="toggleChampionshipPanel()" style="border-color: rgba(250, 204, 21, 0.45); color: #fde047;">
+          <span class="tab-icon">🏆</span> 总决赛分组与晋级规则
+        </button>
         <button class="tab-btn" id="btn-toggle-progression" onclick="toggleProgressionPanel()">
           <span class="tab-icon">📈</span> 周末膨胀趋势分析
         </button>
@@ -105,6 +116,104 @@
 
   <!-- Main Container -->
   <main class="main-container">
+    <!-- Collapsible Championship Grouping & Advancement Rules Panel -->
+    <div id="championship-panel" class="progression-panel" style="display: block; margin-bottom: 1.5rem;">
+      <div class="progression-panel-inner" style="border: 1px solid rgba(56, 189, 248, 0.3); background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.9));">
+        <div class="panel-header">
+          <div>
+            <div class="panel-badge" style="display:inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; background: rgba(250, 204, 21, 0.15); color: #fde047; border: 1px solid rgba(250, 204, 21, 0.35); margin-bottom: 6px;">
+              2026 BIOGLOW 官方晋级指南 (Advancement to Championship)
+            </div>
+            <h3>两大 Regional Championship 分组映射与 30%+ 晋级名额分配规则</h3>
+            <p class="panel-desc">本赛季北加州设有两场平行总决赛（预计于 1 月至 2 月初举行），每场预选赛（QT）按比赛日实际参赛队伍数超 30% 比例分配晋级名额，并定向晋级至对应的总决赛：</p>
+          </div>
+          <button class="btn-close-panel" onclick="toggleChampionshipPanel()">✕</button>
+        </div>
+
+        <div class="analysis-cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 14px;">
+          <!-- Card 1: Delta Sandhill Crane Classic -->
+          <div class="analysis-card" style="border-color: rgba(244, 114, 182, 0.35); background: rgba(244, 114, 182, 0.05);">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <span style="padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; background: rgba(244, 114, 182, 0.18); color: #f472b6; border: 1px solid rgba(244, 114, 182, 0.4);">🦩 沙丘鹤总决赛区 (7 场 QT)</span>
+              <button class="pill-btn" style="padding: 3px 10px; font-size: 0.75rem;" onclick="filterChampionship('crane')">筛选该区 →</button>
+            </div>
+            <h4 style="color: #fff; font-size: 1rem; margin-bottom: 6px;">NorCal Delta Sandhill Crane Classic Championship</h4>
+            <div class="metric-row">
+              <span class="metric-label">当前已报队伍 / 总容量</span>
+              <span class="metric-val text-cyan">100 / 114 队 (87.7%)</span>
+            </div>
+            <div class="metric-row highlight">
+              <span class="metric-label">预计产生总决赛晋级名额</span>
+              <span class="metric-val text-amber">34 席 (满额 38 席)</span>
+            </div>
+            <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 10px; line-height: 1.6;">
+              <strong>对应 7 场预选赛：</strong><br>
+              • <strong>#302</strong> The Dorris-Eaton School, San Ramon (11队 → 4席)<br>
+              • <strong>#303</strong> Beyer High School, Modesto (8队 → 3席)<br>
+              • <strong>#304</strong> SF Day School, San Francisco (15队 → 5席)<br>
+              • <strong>#307</strong> Town School, San Francisco (18队 → 6席)<br>
+              • <strong>#312</strong> Lowell High School, San Francisco (16队 → 5席)<br>
+              • <strong>#313</strong> BASIS Independent School, Dublin (17队 → 6席)<br>
+              • <strong>#314</strong> Pleasant Grove High School, Elk Grove (15队 → 5席)
+            </div>
+          </div>
+
+          <!-- Card 2: Bay Checkerspot Classic -->
+          <div class="analysis-card" style="border-color: rgba(56, 189, 248, 0.35); background: rgba(56, 189, 248, 0.05);">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <span style="padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; background: rgba(56, 189, 248, 0.18); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4);">🦋 湾斑蝶总决赛区 (7+1 场 QT)</span>
+              <button class="pill-btn" style="padding: 3px 10px; font-size: 0.75rem;" onclick="filterChampionship('checkerspot')">筛选该区 →</button>
+            </div>
+            <h4 style="color: #fff; font-size: 1rem; margin-bottom: 6px;">NorCal Bay Checkerspot Classic Championship</h4>
+            <div class="metric-row">
+              <span class="metric-label">当前已报队伍 / 总容量</span>
+              <span class="metric-val text-cyan">109 / 122 队 (主力7站 99.1%)</span>
+            </div>
+            <div class="metric-row highlight">
+              <span class="metric-label">预计产生总决赛晋级名额</span>
+              <span class="metric-val text-amber">37 席 (满额 41 席)</span>
+            </div>
+            <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 10px; line-height: 1.6;">
+              <strong>对应预选赛：</strong><br>
+              • <strong>#301</strong> St. Martin of Tours School, San Jose (14队 → 5席)<br>
+              • <strong>#305</strong> The King's Academy, Sunnyvale (17队 → 6席)<br>
+              • <strong>#306</strong> San Francisco Bay University, Fremont (18队 → 6席)<br>
+              • <strong>#308</strong> The Play Space, San Jose (12队 → 4席) <em>(含 #317)</em><br>
+              • <strong>#309</strong> The Nueva School, San Mateo (18队 → 6席)<br>
+              • <strong>#310</strong> Gunn High School, Palo Alto (18队 → 6席)<br>
+              • <strong>#311</strong> EPA Center, East Palo Alto (12队 → 4席)
+            </div>
+          </div>
+
+          <!-- Card 3: Slot Allocation Breakdown & Rules -->
+          <div class="analysis-card" style="border-color: rgba(250, 204, 21, 0.35); background: rgba(250, 204, 21, 0.04);">
+            <div style="margin-bottom:8px;">
+              <span style="padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; background: rgba(250, 204, 21, 0.18); color: #fde047; border: 1px solid rgba(250, 204, 21, 0.4);">📐 晋级名额阶梯表 (>30% 比例)</span>
+            </div>
+            <h4 style="color: #fff; font-size: 1rem; margin-bottom: 8px;">Advancement Slot Allocation Breakdown</h4>
+            <div class="metric-row">
+              <span class="metric-label"><strong>8 – 10 支</strong>实际参赛队</span>
+              <span class="metric-val text-emerald">晋级 <strong>3 席</strong> (30.0%~37.5%)</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-label"><strong>11 – 13 支</strong>实际参赛队</span>
+              <span class="metric-val text-cyan">晋级 <strong>4 席</strong> (30.8%~36.4%)</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-label"><strong>14 – 16 支</strong>实际参赛队</span>
+              <span class="metric-val text-purple">晋级 <strong>5 席</strong> (31.3%~35.7%)</span>
+            </div>
+            <div class="metric-row highlight">
+              <span class="metric-label"><strong>17 – 18 支</strong>实际参赛队</span>
+              <span class="metric-val text-amber">晋级 <strong>6 席</strong> (33.3%~35.3%)</span>
+            </div>
+            <p class="card-insight" style="margin-top: 8px; font-size: 0.76rem; line-height: 1.5;">
+              <strong>核心晋级资格要求</strong>：① 按比赛当日实际到场参赛队数核定最终名额；② 必须完成全部三项评审（创新项目、机器人设计、核心价值观）、至少参加一场正式机器人计分赛，并提供规定成人志愿者；③ 依据 Champions Award 综合排名顺位晋级。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
     <!-- Collapsible Region vs Weekend Induction Panel -->
     <div id="induction-panel" class="induction-panel" style="display: none;">
       <div class="induction-panel-inner">
@@ -418,8 +527,11 @@
               <th class="th-sortable" data-sort="city" onclick="sortTable('city')">
                 城市 (City) <span class="sort-icon" id="sort-city"></span>
               </th>
+              <th class="th-sortable" data-sort="championship" onclick="sortTable('championship')">
+                总决赛分组 (Championship) <span class="sort-icon" id="sort-championship"></span>
+              </th>
               <th class="th-sortable text-center" data-sort="capacity" onclick="sortTable('capacity')">
-                容量 <span class="sort-icon" id="sort-capacity"></span>
+                报名 / 晋级名额 <span class="sort-icon" id="sort-capacity"></span>
               </th>
               <th class="text-center">
                 去年(2025)对应场次
@@ -523,7 +635,7 @@
   </div>
 
   <!-- Scripts -->
-  <script src="data.js?v=20261027_sync_v8"></script>
-  <script src="app.js?v=20261027_sync_v8"></script>
+  <script src="data.js?v=20261118_sync_v11"></script>
+  <script src="app.js?v=20261118_sync_v11"></script>
 </body>
 </html>

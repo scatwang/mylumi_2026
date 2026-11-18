@@ -1,6 +1,308 @@
 {
   "status": "ok",
-  "scores": [],
-  "number_of_rounds": null,
-  "show_results": false
+  "scores": [
+    {
+      "ranking": 1,
+      "number": 60507,
+      "name": "Team Prime",
+      "judging_lane_name": "RED POD 2",
+      "highest": 390,
+      "highest_display": 390,
+      "rounds": [
+        310,
+        390,
+        350
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        390,
+        350,
+        310
+      ],
+      "ordinal": "1st"
+    },
+    {
+      "ranking": 2,
+      "number": 61351,
+      "name": "RRR Rockets",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 380,
+      "highest_display": 380,
+      "rounds": [
+        310,
+        340,
+        380
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        380,
+        340,
+        310
+      ],
+      "ordinal": "2nd"
+    },
+    {
+      "ranking": 3,
+      "number": 64898,
+      "name": "Circuit Breakers",
+      "judging_lane_name": "GREEN POD 3",
+      "highest": 350,
+      "highest_display": 350,
+      "rounds": [
+        310,
+        235,
+        350
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        350,
+        310,
+        235
+      ],
+      "ordinal": "3rd"
+    },
+    {
+      "ranking": 4,
+      "number": 72699,
+      "name": "Fantastic Four",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 340,
+      "highest_display": 340,
+      "rounds": [
+        195,
+        340,
+        265
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        340,
+        265,
+        195
+      ],
+      "ordinal": "4th"
+    },
+    {
+      "ranking": 5,
+      "number": 75809,
+      "name": "CyberBots",
+      "judging_lane_name": "GREEN POD 3",
+      "highest": 335,
+      "highest_display": 335,
+      "rounds": [
+        335,
+        225,
+        290
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        335,
+        290,
+        225
+      ],
+      "ordinal": "5th"
+    },
+    {
+      "ranking": 6,
+      "number": 67074,
+      "name": "Rad_Robos",
+      "judging_lane_name": "GREEN POD 3",
+      "highest": 295,
+      "highest_display": 295,
+      "rounds": [
+        250,
+        295,
+        185
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        295,
+        250,
+        185
+      ],
+      "ordinal": "6th"
+    },
+    {
+      "ranking": 7,
+      "number": 76170,
+      "name": "Rocking Creators",
+      "judging_lane_name": "RED POD 2",
+      "highest": 290,
+      "highest_display": 290,
+      "rounds": [
+        235,
+        135,
+        290
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        290,
+        235,
+        135
+      ],
+      "ordinal": "7th"
+    },
+    {
+      "ranking": 8,
+      "number": 72683,
+      "name": "Team Samurai",
+      "judging_lane_name": "RED POD 2",
+      "highest": 280,
+      "highest_display": 280,
+      "rounds": [
+        275,
+        180,
+        280
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        280,
+        275,
+        180
+      ],
+      "ordinal": "8th"
+    },
+    {
+      "ranking": 9,
+      "number": 75882,
+      "name": "Rainforest Rangers",
+      "judging_lane_name": "RED POD 2",
+      "highest": 275,
+      "highest_display": 275,
+      "rounds": [
+        225,
+        270,
+        275
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        275,
+        270,
+        225
+      ],
+      "ordinal": "9th"
+    },
+    {
+      "ranking": 10,
+      "number": 66342,
+      "name": "CheddarRaptors",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 275,
+      "highest_display": 275,
+      "rounds": [
+        260,
+        275,
+        205
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        275,
+        260,
+        205
+      ],
+      "ordinal": "10th"
+    },
+    {
+      "ranking": 11,
+      "number": 52305,
+      "name": "Master Oogway",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 275,
+      "highest_display": 275,
+      "rounds": [
+        175,
+        275,
+        170
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        275,
+        175,
+        170
+      ],
+      "ordinal": "11th"
+    },
+    {
+      "ranking": 12,
+      "number": 73742,
+      "name": "Sphere Scavengers",
+      "judging_lane_name": "GREEN POD 3",
+      "highest": 250,
+      "highest_display": 250,
+      "rounds": [
+        250,
+        250,
+        240
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        250,
+        250,
+        240
+      ],
+      "ordinal": "12th"
+    },
+    {
+      "ranking": 13,
+      "number": 75874,
+      "name": "ABotTime",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 230,
+      "highest_display": 230,
+      "rounds": [
+        230,
+        220,
+        215
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        230,
+        220,
+        215
+      ],
+      "ordinal": "13th"
+    },
+    {
+      "ranking": 14,
+      "number": 75631,
+      "name": "Master Oogway",
+      "judging_lane_name": "GREEN POD 3",
+      "highest": 215,
+      "highest_display": 215,
+      "rounds": [
+        155,
+        215,
+        145
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        215,
+        155,
+        145
+      ],
+      "ordinal": "14th"
+    },
+    {
+      "ranking": 15,
+      "number": 4506,
+      "name": "Techno Cavs",
+      "judging_lane_name": "RED POD 2",
+      "highest": 185,
+      "highest_display": 185,
+      "rounds": [
+        185,
+        160,
+        125
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        185,
+        160,
+        125
+      ],
+      "ordinal": "15th"
+    }
+  ],
+  "number_of_rounds": 3,
+  "show_results": true,
+  "show_gp": false
 }

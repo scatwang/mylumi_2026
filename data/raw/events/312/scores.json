@@ -1,6 +1,348 @@
 {
   "status": "ok",
-  "scores": [],
-  "number_of_rounds": null,
-  "show_results": false
+  "scores": [
+    {
+      "ranking": "",
+      "number": 7052,
+      "name": "BioBees",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 7453,
+      "name": "Harmonic Hummingbirds",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 40997,
+      "name": "Denman Robotics",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 64638,
+      "name": "Brain Bots",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 66137,
+      "name": "Robo Pets - SBR",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 70221,
+      "name": "Hydrobots - SBR",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 71232,
+      "name": "Aura100%",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 71598,
+      "name": "Bobstormers",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 72207,
+      "name": "Digital Circuits",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 72371,
+      "name": "Blue Macaws - SBR",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 72379,
+      "name": "Bamboo Bots - SBR",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 72979,
+      "name": "Space Invaders",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 73059,
+      "name": "Robotic Chicken",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 75135,
+      "name": "Robotic Dragons - SBR",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 75632,
+      "name": "F1FIFA",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 76167,
+      "name": "THE Bots",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    },
+    {
+      "ranking": "",
+      "number": 76308,
+      "name": "Eco Explorers",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 0,
+      "highest_display": 0,
+      "rounds": [
+        "",
+        "",
+        ""
+      ],
+      "has_scores": false,
+      "rounds_sorted": [
+        0,
+        0,
+        0
+      ],
+      "ordinal": ""
+    }
+  ],
+  "number_of_rounds": 3,
+  "show_results": false,
+  "show_gp": false
 }

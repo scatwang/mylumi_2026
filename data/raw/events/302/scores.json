@@ -1,6 +1,228 @@
 {
   "status": "ok",
-  "scores": [],
-  "number_of_rounds": null,
-  "show_results": false
+  "scores": [
+    {
+      "ranking": 1,
+      "number": 66292,
+      "name": "CookieBots",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 380,
+      "highest_display": 380,
+      "rounds": [
+        330,
+        355,
+        380
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        380,
+        355,
+        330
+      ],
+      "ordinal": "1st"
+    },
+    {
+      "ranking": 2,
+      "number": 71804,
+      "name": "Astrobot",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 370,
+      "highest_display": 370,
+      "rounds": [
+        340,
+        330,
+        370
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        370,
+        340,
+        330
+      ],
+      "ordinal": "2nd"
+    },
+    {
+      "ranking": 3,
+      "number": 74706,
+      "name": "Hexa-Gears",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 340,
+      "highest_display": 340,
+      "rounds": [
+        340,
+        330,
+        290
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        340,
+        330,
+        290
+      ],
+      "ordinal": "3rd"
+    },
+    {
+      "ranking": 4,
+      "number": 75126,
+      "name": "Cyberx Mutants",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 330,
+      "highest_display": 330,
+      "rounds": [
+        300,
+        270,
+        330
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        330,
+        300,
+        270
+      ],
+      "ordinal": "4th"
+    },
+    {
+      "ranking": 5,
+      "number": 71771,
+      "name": "Quantum Big Macs = Big Backs",
+      "judging_lane_name": "RED POD 2",
+      "highest": 320,
+      "highest_display": 320,
+      "rounds": [
+        320,
+        320,
+        310
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        320,
+        320,
+        310
+      ],
+      "ordinal": "5th"
+    },
+    {
+      "ranking": 6,
+      "number": 71427,
+      "name": "Shark Masters",
+      "judging_lane_name": "RED POD 2",
+      "highest": 320,
+      "highest_display": 320,
+      "rounds": [
+        225,
+        280,
+        320
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        320,
+        280,
+        225
+      ],
+      "ordinal": "6th"
+    },
+    {
+      "ranking": 7,
+      "number": 75564,
+      "name": "Spidey Bots",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 300,
+      "highest_display": 300,
+      "rounds": [
+        275,
+        185,
+        300
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        300,
+        275,
+        185
+      ],
+      "ordinal": "7th"
+    },
+    {
+      "ranking": 8,
+      "number": 76031,
+      "name": "Builder Bots",
+      "judging_lane_name": "RED POD 2",
+      "highest": 280,
+      "highest_display": 280,
+      "rounds": [
+        280,
+        220,
+        270
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        280,
+        270,
+        220
+      ],
+      "ordinal": "8th"
+    },
+    {
+      "ranking": 9,
+      "number": 52522,
+      "name": "Parachuting Penguins",
+      "judging_lane_name": "RED POD 2",
+      "highest": 230,
+      "highest_display": 230,
+      "rounds": [
+        205,
+        185,
+        230
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        230,
+        205,
+        185
+      ],
+      "ordinal": "9th"
+    },
+    {
+      "ranking": 10,
+      "number": 37811,
+      "name": "Owls",
+      "judging_lane_name": "RED POD 2",
+      "highest": 215,
+      "highest_display": 215,
+      "rounds": [
+        180,
+        215,
+        210
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        215,
+        210,
+        180
+      ],
+      "ordinal": "10th"
+    },
+    {
+      "ranking": 11,
+      "number": 47206,
+      "name": "Owlz",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 205,
+      "highest_display": 205,
+      "rounds": [
+        160,
+        205,
+        130
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        205,
+        160,
+        130
+      ],
+      "ordinal": "11th"
+    }
+  ],
+  "number_of_rounds": 3,
+  "show_results": true,
+  "show_gp": false
 }

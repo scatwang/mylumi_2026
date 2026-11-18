@@ -1,6 +1,168 @@
 {
   "status": "ok",
-  "scores": [],
-  "number_of_rounds": null,
-  "show_results": false
+  "scores": [
+    {
+      "ranking": 1,
+      "number": 72684,
+      "name": "ThunderBots",
+      "judging_lane_name": "RED POD 2",
+      "highest": 400,
+      "highest_display": 400,
+      "rounds": [
+        330,
+        400,
+        390
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        400,
+        390,
+        330
+      ],
+      "ordinal": "1st"
+    },
+    {
+      "ranking": 2,
+      "number": 48793,
+      "name": "Mountain House",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 380,
+      "highest_display": 380,
+      "rounds": [
+        195,
+        310,
+        380
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        380,
+        310,
+        195
+      ],
+      "ordinal": "2nd"
+    },
+    {
+      "ranking": 3,
+      "number": 71252,
+      "name": "CrossWired",
+      "judging_lane_name": "RED POD 2",
+      "highest": 350,
+      "highest_display": 350,
+      "rounds": [
+        320,
+        340,
+        350
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        350,
+        340,
+        320
+      ],
+      "ordinal": "3rd"
+    },
+    {
+      "ranking": 4,
+      "number": 68040,
+      "name": "MH Quantum",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 335,
+      "highest_display": 335,
+      "rounds": [
+        325,
+        335,
+        320
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        335,
+        325,
+        320
+      ],
+      "ordinal": "4th"
+    },
+    {
+      "ranking": 5,
+      "number": 61139,
+      "name": "Lightning Squad",
+      "judging_lane_name": "RED POD 2",
+      "highest": 270,
+      "highest_display": 270,
+      "rounds": [
+        270,
+        170,
+        225
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        270,
+        225,
+        170
+      ],
+      "ordinal": "5th"
+    },
+    {
+      "ranking": 6,
+      "number": 71772,
+      "name": "Quantum (A to Z) Square",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 260,
+      "highest_display": 260,
+      "rounds": [
+        175,
+        260,
+        220
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        260,
+        220,
+        175
+      ],
+      "ordinal": "6th"
+    },
+    {
+      "ranking": 7,
+      "number": 71435,
+      "name": "Servo Dei",
+      "judging_lane_name": "RED POD 2",
+      "highest": 245,
+      "highest_display": 245,
+      "rounds": [
+        95,
+        115,
+        245
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        245,
+        115,
+        95
+      ],
+      "ordinal": "7th"
+    },
+    {
+      "ranking": 8,
+      "number": 17494,
+      "name": "BioBots",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 200,
+      "highest_display": 200,
+      "rounds": [
+        125,
+        200,
+        120
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        200,
+        125,
+        120
+      ],
+      "ordinal": "8th"
+    }
+  ],
+  "number_of_rounds": 3,
+  "show_results": true,
+  "show_gp": false
 }

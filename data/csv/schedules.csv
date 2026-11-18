@@ -6260,3 +6260,843 @@ event_id,team_number,team_name,item_type,session_number,start_time,location_name
 280,75163,Master Builders (SP),match,7,2026-05-03 10:45:00-07:00,TABLE A,10,False
 280,75163,Master Builders (SP),match,15,2026-05-03 13:45:00-07:00,TABLE A,10,False
 280,75163,Master Builders (SP),match,21,2026-05-03 15:30:00-07:00,TABLE B,10,False
+301,461,Terminatorz,match,7,2026-11-07 10:30:00-08:00,BLUE TABLE B,10,True
+301,461,Terminatorz,match,9,2026-11-07 11:00:00-08:00,BLUE TABLE B,10,False
+301,461,Terminatorz,match,19,2026-11-07 13:40:00-08:00,RED TABLE A,10,False
+301,461,Terminatorz,match,28,2026-11-07 15:30:00-08:00,RED TABLE A,10,False
+301,10585,Creative Cookies,match,2,2026-11-07 09:30:00-08:00,BLUE TABLE B,10,True
+301,10585,Creative Cookies,match,12,2026-11-07 11:35:00-08:00,RED TABLE A,10,False
+301,10585,Creative Cookies,match,16,2026-11-07 13:10:00-08:00,BLUE TABLE B,10,False
+301,10585,Creative Cookies,match,23,2026-11-07 14:40:00-08:00,RED TABLE A,10,False
+301,17493,Johnson,match,1,2026-11-07 09:15:00-08:00,BLUE TABLE B,10,True
+301,17493,Johnson,match,14,2026-11-07 11:55:00-08:00,BLUE TABLE B,10,False
+301,17493,Johnson,match,16,2026-11-07 13:10:00-08:00,RED TABLE A,10,False
+301,17493,Johnson,match,22,2026-11-07 14:30:00-08:00,RED TABLE A,10,False
+301,56993,SuperChargers ,match,5,2026-11-07 10:05:00-08:00,BLUE TABLE B,10,True
+301,56993,SuperChargers ,match,13,2026-11-07 11:45:00-08:00,BLUE TABLE B,10,False
+301,56993,SuperChargers ,match,18,2026-11-07 13:30:00-08:00,RED TABLE A,10,False
+301,56993,SuperChargers ,match,26,2026-11-07 15:10:00-08:00,RED TABLE A,10,False
+301,60956,Guardians of the Galax-trees,match,3,2026-11-07 09:45:00-08:00,RED TABLE A,10,True
+301,60956,Guardians of the Galax-trees,match,8,2026-11-07 10:50:00-08:00,RED TABLE A,10,False
+301,60956,Guardians of the Galax-trees,match,19,2026-11-07 13:40:00-08:00,BLUE TABLE B,10,False
+301,60956,Guardians of the Galax-trees,match,22,2026-11-07 14:30:00-08:00,BLUE TABLE B,10,False
+301,60987,Freshly Minted Freedom Glow Frogs,match,5,2026-11-07 10:05:00-08:00,RED TABLE A,10,True
+301,60987,Freshly Minted Freedom Glow Frogs,match,8,2026-11-07 10:50:00-08:00,BLUE TABLE B,10,False
+301,60987,Freshly Minted Freedom Glow Frogs,match,21,2026-11-07 14:00:00-08:00,RED TABLE A,10,False
+301,60987,Freshly Minted Freedom Glow Frogs,match,25,2026-11-07 15:00:00-08:00,BLUE TABLE B,10,False
+301,66280,DELTABOTS,match,6,2026-11-07 10:20:00-08:00,BLUE TABLE B,10,True
+301,66280,DELTABOTS,match,14,2026-11-07 11:55:00-08:00,RED TABLE A,10,False
+301,66280,DELTABOTS,match,18,2026-11-07 13:30:00-08:00,BLUE TABLE B,10,False
+301,66280,DELTABOTS,match,27,2026-11-07 15:20:00-08:00,RED TABLE A,10,False
+301,68707,Scuttle Budders,match,2,2026-11-07 09:30:00-08:00,RED TABLE A,10,True
+301,68707,Scuttle Budders,match,9,2026-11-07 11:00:00-08:00,RED TABLE A,10,False
+301,68707,Scuttle Budders,match,20,2026-11-07 13:50:00-08:00,BLUE TABLE B,10,False
+301,68707,Scuttle Budders,match,24,2026-11-07 14:50:00-08:00,BLUE TABLE B,10,False
+301,71033,TechnoTigers,match,4,2026-11-07 09:55:00-08:00,BLUE TABLE B,10,True
+301,71033,TechnoTigers,match,13,2026-11-07 11:45:00-08:00,RED TABLE A,10,False
+301,71033,TechnoTigers,match,17,2026-11-07 13:20:00-08:00,BLUE TABLE B,10,False
+301,71033,TechnoTigers,match,25,2026-11-07 15:00:00-08:00,RED TABLE A,10,False
+301,76444,Blue Bots,match,1,2026-11-07 09:15:00-08:00,RED TABLE A,10,True
+301,76444,Blue Bots,match,10,2026-11-07 11:10:00-08:00,BLUE TABLE B,10,False
+301,76444,Blue Bots,match,20,2026-11-07 13:50:00-08:00,RED TABLE A,10,False
+301,76444,Blue Bots,match,23,2026-11-07 14:40:00-08:00,BLUE TABLE B,10,False
+301,76623,Climate Crew,match,3,2026-11-07 09:45:00-08:00,BLUE TABLE B,10,True
+301,76623,Climate Crew,match,12,2026-11-07 11:35:00-08:00,BLUE TABLE B,10,False
+301,76623,Climate Crew,match,17,2026-11-07 13:20:00-08:00,RED TABLE A,10,False
+301,76623,Climate Crew,match,24,2026-11-07 14:50:00-08:00,RED TABLE A,10,False
+301,76624,Aqua Alliance ,match,7,2026-11-07 10:30:00-08:00,RED TABLE A,10,True
+301,76624,Aqua Alliance ,match,11,2026-11-07 11:20:00-08:00,BLUE TABLE B,10,False
+301,76624,Aqua Alliance ,match,15,2026-11-07 13:00:00-08:00,RED TABLE A,10,False
+301,76624,Aqua Alliance ,match,27,2026-11-07 15:20:00-08:00,BLUE TABLE B,10,False
+301,77135,Mecha Whales,match,6,2026-11-07 10:20:00-08:00,RED TABLE A,10,True
+301,77135,Mecha Whales,match,10,2026-11-07 11:10:00-08:00,RED TABLE A,10,False
+301,77135,Mecha Whales,match,15,2026-11-07 13:00:00-08:00,BLUE TABLE B,10,False
+301,77135,Mecha Whales,match,28,2026-11-07 15:30:00-08:00,BLUE TABLE B,10,False
+301,77162,Coding Wolves,match,4,2026-11-07 09:55:00-08:00,RED TABLE A,10,True
+301,77162,Coding Wolves,match,11,2026-11-07 11:20:00-08:00,RED TABLE A,10,False
+301,77162,Coding Wolves,match,21,2026-11-07 14:00:00-08:00,BLUE TABLE B,10,False
+301,77162,Coding Wolves,match,26,2026-11-07 15:10:00-08:00,BLUE TABLE B,10,False
+302,37811,Owls,match,5,2026-11-07 10:15:00-08:00,Blue TABLE B,10,True
+302,37811,Owls,match,8,2026-11-07 11:00:00-08:00,Blue TABLE B,10,False
+302,37811,Owls,match,18,2026-11-07 14:05:00-08:00,Red TABLE A,10,False
+302,37811,Owls,match,23,2026-11-07 15:20:00-08:00,Red TABLE A,10,False
+302,47206,Owlz,match,6,2026-11-07 10:30:00-08:00,Blue TABLE B,10,True
+302,47206,Owlz,match,12,2026-11-07 11:55:00-08:00,Red TABLE A,10,False
+302,47206,Owlz,match,13,2026-11-07 13:05:00-08:00,Blue TABLE B,10,False
+302,47206,Owlz,match,24,2026-11-07 15:30:00-08:00,Red TABLE A,10,False
+302,52522,Parachuting Penguins,match,5,2026-11-07 10:15:00-08:00,Red TABLE A,10,True
+302,52522,Parachuting Penguins,match,9,2026-11-07 11:15:00-08:00,Blue TABLE B,10,False
+302,52522,Parachuting Penguins,match,13,2026-11-07 13:05:00-08:00,Red TABLE A,10,False
+302,52522,Parachuting Penguins,match,22,2026-11-07 15:10:00-08:00,Blue TABLE B,10,False
+302,66292,CookieBots,match,1,2026-11-07 09:15:00-08:00,Red TABLE A,10,True
+302,66292,CookieBots,match,11,2026-11-07 11:40:00-08:00,Blue TABLE B,10,False
+302,66292,CookieBots,match,15,2026-11-07 13:30:00-08:00,Blue TABLE B,10,False
+302,66292,CookieBots,match,19,2026-11-07 14:30:00-08:00,Red TABLE A,10,False
+302,71427,Shark Masters,match,2,2026-11-07 09:30:00-08:00,Blue TABLE B,10,True
+302,71427,Shark Masters,match,7,2026-11-07 10:50:00-08:00,Blue TABLE B,10,False
+302,71427,Shark Masters,match,15,2026-11-07 13:30:00-08:00,Red TABLE A,10,False
+302,71427,Shark Masters,match,20,2026-11-07 14:40:00-08:00,Red TABLE A,10,False
+302,71771,Quantum Big Macs = Big Backs,match,1,2026-11-07 09:15:00-08:00,Blue TABLE B,10,True
+302,71771,Quantum Big Macs = Big Backs,match,7,2026-11-07 10:50:00-08:00,Red TABLE A,10,False
+302,71771,Quantum Big Macs = Big Backs,match,17,2026-11-07 13:55:00-08:00,Red TABLE A,10,False
+302,71771,Quantum Big Macs = Big Backs,match,21,2026-11-07 14:50:00-08:00,Blue TABLE B,10,False
+302,71804,Astrobot,match,4,2026-11-07 10:00:00-08:00,Red TABLE A,10,True
+302,71804,Astrobot,match,10,2026-11-07 11:25:00-08:00,Blue TABLE B,10,False
+302,71804,Astrobot,match,18,2026-11-07 14:05:00-08:00,Blue TABLE B,10,False
+302,71804,Astrobot,match,22,2026-11-07 15:10:00-08:00,Red TABLE A,10,False
+302,74706,Hexa-Gears,match,6,2026-11-07 10:30:00-08:00,Red TABLE A,10,True
+302,74706,Hexa-Gears,match,10,2026-11-07 11:25:00-08:00,Red TABLE A,10,False
+302,74706,Hexa-Gears,match,14,2026-11-07 13:15:00-08:00,Blue TABLE B,10,False
+302,74706,Hexa-Gears,match,23,2026-11-07 15:20:00-08:00,Blue TABLE B,10,False
+302,75126,Cyberx Mutants,match,3,2026-11-07 09:45:00-08:00,Red TABLE A,10,True
+302,75126,Cyberx Mutants,match,8,2026-11-07 11:00:00-08:00,Red TABLE A,10,False
+302,75126,Cyberx Mutants,match,17,2026-11-07 13:55:00-08:00,Blue TABLE B,10,False
+302,75126,Cyberx Mutants,match,20,2026-11-07 14:40:00-08:00,Blue TABLE B,10,False
+302,75564,Spidey Bots,match,3,2026-11-07 09:45:00-08:00,Blue TABLE B,10,True
+302,75564,Spidey Bots,match,11,2026-11-07 11:40:00-08:00,Red TABLE A,10,False
+302,75564,Spidey Bots,match,16,2026-11-07 13:40:00-08:00,Blue TABLE B,10,False
+302,75564,Spidey Bots,match,21,2026-11-07 14:50:00-08:00,Red TABLE A,10,False
+302,76031,Builder Bots,match,2,2026-11-07 09:30:00-08:00,Red TABLE A,10,True
+302,76031,Builder Bots,match,12,2026-11-07 11:55:00-08:00,Blue TABLE B,10,False
+302,76031,Builder Bots,match,16,2026-11-07 13:40:00-08:00,Red TABLE A,10,False
+302,76031,Builder Bots,match,19,2026-11-07 14:30:00-08:00,Blue TABLE B,10,False
+303,17494,BioBots,match,2,2026-11-14 09:30:00-08:00,RED TABLE A,10,True
+303,17494,BioBots,match,8,2026-11-14 11:45:00-08:00,BLUE TABLE B,10,False
+303,17494,BioBots,match,11,2026-11-14 13:45:00-08:00,RED TABLE A,10,False
+303,17494,BioBots,match,13,2026-11-14 14:30:00-08:00,BLUE TABLE B,10,False
+303,48793,Mountain House,match,1,2026-11-14 09:15:00-08:00,BLUE TABLE B,10,True
+303,48793,Mountain House,match,6,2026-11-14 11:15:00-08:00,BLUE TABLE B,10,False
+303,48793,Mountain House,match,9,2026-11-14 13:15:00-08:00,RED TABLE A,10,False
+303,48793,Mountain House,match,13,2026-11-14 14:30:00-08:00,RED TABLE A,10,False
+303,61139,Lightning Squad,match,1,2026-11-14 09:15:00-08:00,RED TABLE A,10,True
+303,61139,Lightning Squad,match,8,2026-11-14 11:45:00-08:00,RED TABLE A,10,False
+303,61139,Lightning Squad,match,12,2026-11-14 14:00:00-08:00,BLUE TABLE B,10,False
+303,61139,Lightning Squad,match,14,2026-11-14 14:40:00-08:00,BLUE TABLE B,10,False
+303,68040,MH Quantum,match,3,2026-11-14 09:45:00-08:00,RED TABLE A,10,True
+303,68040,MH Quantum,match,7,2026-11-14 11:30:00-08:00,RED TABLE A,10,False
+303,68040,MH Quantum,match,11,2026-11-14 13:45:00-08:00,BLUE TABLE B,10,False
+303,68040,MH Quantum,match,15,2026-11-14 14:50:00-08:00,BLUE TABLE B,10,False
+303,71252,CrossWired,match,3,2026-11-14 09:45:00-08:00,BLUE TABLE B,10,True
+303,71252,CrossWired,match,5,2026-11-14 11:00:00-08:00,BLUE TABLE B,10,False
+303,71252,CrossWired,match,10,2026-11-14 13:30:00-08:00,RED TABLE A,10,False
+303,71252,CrossWired,match,16,2026-11-14 15:00:00-08:00,RED TABLE A,10,False
+303,71435,Servo Dei,match,4,2026-11-14 10:00:00-08:00,RED TABLE A,10,True
+303,71435,Servo Dei,match,7,2026-11-14 11:30:00-08:00,BLUE TABLE B,10,False
+303,71435,Servo Dei,match,12,2026-11-14 14:00:00-08:00,RED TABLE A,10,False
+303,71435,Servo Dei,match,16,2026-11-14 15:00:00-08:00,BLUE TABLE B,10,False
+303,71772,Quantum (A to Z) Square,match,4,2026-11-14 10:00:00-08:00,BLUE TABLE B,10,True
+303,71772,Quantum (A to Z) Square,match,5,2026-11-14 11:00:00-08:00,RED TABLE A,10,False
+303,71772,Quantum (A to Z) Square,match,9,2026-11-14 13:15:00-08:00,BLUE TABLE B,10,False
+303,71772,Quantum (A to Z) Square,match,15,2026-11-14 14:50:00-08:00,RED TABLE A,10,False
+303,72684,ThunderBots,match,2,2026-11-14 09:30:00-08:00,BLUE TABLE B,10,True
+303,72684,ThunderBots,match,6,2026-11-14 11:15:00-08:00,RED TABLE A,10,False
+303,72684,ThunderBots,match,10,2026-11-14 13:30:00-08:00,BLUE TABLE B,10,False
+303,72684,ThunderBots,match,14,2026-11-14 14:40:00-08:00,RED TABLE A,10,False
+304,52943,Some Assembly Required,match,5,2026-11-14 09:45:00-08:00,RED TABLE A,10,True
+304,52943,Some Assembly Required,match,12,2026-11-14 11:10:00-08:00,RED TABLE A,10,False
+304,52943,Some Assembly Required,match,24,2026-11-14 14:20:00-08:00,BLUE TABLE B,10,False
+304,52943,Some Assembly Required,match,32,2026-11-14 15:55:00-08:00,BLUE TABLE B,10,False
+304,52944,Root and Reef Robotics,match,3,2026-11-14 09:20:00-08:00,BLUE TABLE B,10,True
+304,52944,Root and Reef Robotics,match,15,2026-11-14 11:45:00-08:00,BLUE TABLE B,10,False
+304,52944,Root and Reef Robotics,match,19,2026-11-14 13:25:00-08:00,RED TABLE A,10,False
+304,52944,Root and Reef Robotics,match,26,2026-11-14 14:55:00-08:00,RED TABLE A,10,False
+304,53591,Tiger Robotics 2,match,1,2026-11-14 09:00:00-08:00,BLUE TABLE B,10,True
+304,53591,Tiger Robotics 2,match,15,2026-11-14 11:45:00-08:00,RED TABLE A,10,False
+304,53591,Tiger Robotics 2,match,21,2026-11-14 13:50:00-08:00,RED TABLE A,10,False
+304,53591,Tiger Robotics 2,match,27,2026-11-14 15:05:00-08:00,BLUE TABLE B,10,False
+304,56271,BioClucks,match,7,2026-11-14 10:05:00-08:00,BLUE TABLE B,10,True
+304,56271,BioClucks,match,13,2026-11-14 11:25:00-08:00,RED TABLE A,10,False
+304,56271,BioClucks,match,18,2026-11-14 13:15:00-08:00,BLUE TABLE B,10,False
+304,56271,BioClucks,match,30,2026-11-14 15:35:00-08:00,BLUE TABLE B,10,False
+304,57382,RoboRise,match,4,2026-11-14 09:30:00-08:00,BLUE TABLE B,10,True
+304,57382,RoboRise,match,11,2026-11-14 11:00:00-08:00,BLUE TABLE B,10,False
+304,57382,RoboRise,match,24,2026-11-14 14:20:00-08:00,RED TABLE A,10,False
+304,57382,RoboRise,match,29,2026-11-14 15:25:00-08:00,RED TABLE A,10,False
+304,57759,Phoenixes,match,2,2026-11-14 09:10:00-08:00,BLUE TABLE B,10,True
+304,57759,Phoenixes,match,14,2026-11-14 11:35:00-08:00,RED TABLE A,10,False
+304,57759,Phoenixes,match,20,2026-11-14 13:35:00-08:00,BLUE TABLE B,10,False
+304,57759,Phoenixes,match,27,2026-11-14 15:05:00-08:00,RED TABLE A,10,False
+304,68910,Monkey Bricks,match,3,2026-11-14 09:20:00-08:00,RED TABLE A,10,True
+304,68910,Monkey Bricks,match,16,2026-11-14 11:55:00-08:00,BLUE TABLE B,10,False
+304,68910,Monkey Bricks,match,20,2026-11-14 13:35:00-08:00,RED TABLE A,10,False
+304,68910,Monkey Bricks,match,28,2026-11-14 15:15:00-08:00,BLUE TABLE B,10,False
+304,71480,Westlake Robotics Gold,match,1,2026-11-14 09:00:00-08:00,RED TABLE A,10,True
+304,71480,Westlake Robotics Gold,match,14,2026-11-14 11:35:00-08:00,BLUE TABLE B,10,False
+304,71480,Westlake Robotics Gold,match,19,2026-11-14 13:25:00-08:00,BLUE TABLE B,10,False
+304,71480,Westlake Robotics Gold,match,25,2026-11-14 14:45:00-08:00,RED TABLE A,10,False
+304,71481,Westlake Robotics Emerald,match,6,2026-11-14 09:55:00-08:00,RED TABLE A,10,True
+304,71481,Westlake Robotics Emerald,match,13,2026-11-14 11:25:00-08:00,BLUE TABLE B,10,False
+304,71481,Westlake Robotics Emerald,match,23,2026-11-14 14:10:00-08:00,RED TABLE A,10,False
+304,71481,Westlake Robotics Emerald,match,31,2026-11-14 15:45:00-08:00,BLUE TABLE B,10,False
+304,75446,Bronco Bots,match,7,2026-11-14 10:05:00-08:00,RED TABLE A,10,True
+304,75446,Bronco Bots,match,11,2026-11-14 11:00:00-08:00,RED TABLE A,10,False
+304,75446,Bronco Bots,match,17,2026-11-14 13:05:00-08:00,BLUE TABLE B,10,False
+304,75446,Bronco Bots,match,32,2026-11-14 15:55:00-08:00,RED TABLE A,10,False
+304,75798,Shark Bytes,match,4,2026-11-14 09:30:00-08:00,RED TABLE A,10,True
+304,75798,Shark Bytes,match,10,2026-11-14 10:50:00-08:00,BLUE TABLE B,10,False
+304,75798,Shark Bytes,match,22,2026-11-14 14:00:00-08:00,BLUE TABLE B,10,False
+304,75798,Shark Bytes,match,28,2026-11-14 15:15:00-08:00,RED TABLE A,10,False
+304,76108,PinkOreos!,match,2,2026-11-14 09:10:00-08:00,RED TABLE A,10,True
+304,76108,PinkOreos!,match,16,2026-11-14 11:55:00-08:00,RED TABLE A,10,False
+304,76108,PinkOreos!,match,21,2026-11-14 13:50:00-08:00,BLUE TABLE B,10,False
+304,76108,PinkOreos!,match,26,2026-11-14 14:55:00-08:00,BLUE TABLE B,10,False
+304,76441,The Legends Foothill,match,8,2026-11-14 10:15:00-08:00,BLUE TABLE B,10,True
+304,76441,The Legends Foothill,match,12,2026-11-14 11:10:00-08:00,BLUE TABLE B,10,False
+304,76441,The Legends Foothill,match,18,2026-11-14 13:15:00-08:00,RED TABLE A,10,False
+304,76441,The Legends Foothill,match,31,2026-11-14 15:45:00-08:00,RED TABLE A,10,False
+304,76986,Robo Glow,match,5,2026-11-14 09:45:00-08:00,BLUE TABLE B,10,True
+304,76986,Robo Glow,match,10,2026-11-14 10:50:00-08:00,RED TABLE A,10,False
+304,76986,Robo Glow,match,23,2026-11-14 14:10:00-08:00,BLUE TABLE B,10,False
+304,76986,Robo Glow,match,30,2026-11-14 15:35:00-08:00,RED TABLE A,10,False
+304,77242,Tiger Robotics 8,match,6,2026-11-14 09:55:00-08:00,BLUE TABLE B,10,True
+304,77242,Tiger Robotics 8,match,9,2026-11-14 10:40:00-08:00,RED TABLE A,10,False
+304,77242,Tiger Robotics 8,match,22,2026-11-14 14:00:00-08:00,RED TABLE A,10,False
+304,77242,Tiger Robotics 8,match,29,2026-11-14 15:25:00-08:00,BLUE TABLE B,10,False
+305,2713,Error Executioners,match,2,2026-11-14 09:20:00-08:00,Blue Table,10,True
+305,2713,Error Executioners,match,15,2026-11-14 11:55:00-08:00,Red Table,10,False
+305,2713,Error Executioners,match,22,2026-11-14 14:00:00-08:00,Blue Table,10,False
+305,2713,Error Executioners,match,30,2026-11-14 15:35:00-08:00,Red Table,10,False
+305,4978,The Loraxes,match,1,2026-11-14 09:10:00-08:00,Blue Table,10,True
+305,4978,The Loraxes,match,17,2026-11-14 13:00:00-08:00,Red Table,10,False
+305,4978,The Loraxes,match,23,2026-11-14 14:10:00-08:00,Red Table,10,False
+305,4978,The Loraxes,match,30,2026-11-14 15:35:00-08:00,Blue Table,10,False
+305,7434,The Exploding Cucumbers,match,5,2026-11-14 09:55:00-08:00,Red Table,10,True
+305,7434,The Exploding Cucumbers,match,12,2026-11-14 11:20:00-08:00,Red Table,10,False
+305,7434,The Exploding Cucumbers,match,20,2026-11-14 13:40:00-08:00,Blue Table,10,False
+305,7434,The Exploding Cucumbers,match,35,2026-11-14 16:25:00-08:00,Blue Table,10,False
+305,12287,Canopy Coders,match,9,2026-11-14 10:40:00-08:00,Red Table,10,True
+305,12287,Canopy Coders,match,13,2026-11-14 11:35:00-08:00,Blue Table,10,False
+305,12287,Canopy Coders,match,25,2026-11-14 14:35:00-08:00,Red Table,10,False
+305,12287,Canopy Coders,match,31,2026-11-14 15:45:00-08:00,Blue Table,10,False
+305,25572,Team Monkeys,match,8,2026-11-14 10:30:00-08:00,Blue Table,10,True
+305,25572,Team Monkeys,match,18,2026-11-14 13:10:00-08:00,Red Table,10,False
+305,25572,Team Monkeys,match,25,2026-11-14 14:35:00-08:00,Blue Table,10,False
+305,25572,Team Monkeys,match,33,2026-11-14 16:05:00-08:00,Red Table,10,False
+305,25573,Sharknados,match,7,2026-11-14 10:20:00-08:00,Red Table,10,True
+305,25573,Sharknados,match,17,2026-11-14 13:00:00-08:00,Blue Table,10,False
+305,25573,Sharknados,match,24,2026-11-14 14:25:00-08:00,Blue Table,10,False
+305,25573,Sharknados,match,31,2026-11-14 15:45:00-08:00,Red Table,10,False
+305,56793,BCS Blue Team,match,9,2026-11-14 10:40:00-08:00,Blue Table,10,True
+305,56793,BCS Blue Team,match,18,2026-11-14 13:10:00-08:00,Blue Table,10,False
+305,56793,BCS Blue Team,match,24,2026-11-14 14:25:00-08:00,Red Table,10,False
+305,56793,BCS Blue Team,match,32,2026-11-14 15:55:00-08:00,Red Table,10,False
+305,61932,BCS Gold Team,match,2,2026-11-14 09:20:00-08:00,Red Table,10,True
+305,61932,BCS Gold Team,match,16,2026-11-14 12:05:00-08:00,Red Table,10,False
+305,61932,BCS Gold Team,match,23,2026-11-14 14:10:00-08:00,Blue Table,10,False
+305,61932,BCS Gold Team,match,29,2026-11-14 15:25:00-08:00,Blue Table,10,False
+305,61949,Ultraviolet,match,8,2026-11-14 10:30:00-08:00,Red Table,10,True
+305,61949,Ultraviolet,match,14,2026-11-14 11:45:00-08:00,Red Table,10,False
+305,61949,Ultraviolet,match,26,2026-11-14 14:45:00-08:00,Blue Table,10,False
+305,61949,Ultraviolet,match,32,2026-11-14 15:55:00-08:00,Blue Table,10,False
+305,67749,ML Infinity Bots,match,6,2026-11-14 10:05:00-08:00,Blue Table,10,True
+305,67749,ML Infinity Bots,match,11,2026-11-14 11:10:00-08:00,Blue Table,10,False
+305,67749,ML Infinity Bots,match,27,2026-11-14 14:55:00-08:00,Red Table,10,False
+305,67749,ML Infinity Bots,match,35,2026-11-14 16:25:00-08:00,Red Table,10,False
+305,72905,Argo Cosmos,match,4,2026-11-14 09:45:00-08:00,Red Table,10,True
+305,72905,Argo Cosmos,match,10,2026-11-14 11:00:00-08:00,Blue Table,10,False
+305,72905,Argo Cosmos,match,27,2026-11-14 14:55:00-08:00,Blue Table,10,False
+305,72905,Argo Cosmos,match,34,2026-11-14 16:15:00-08:00,Red Table,10,False
+305,72910,Argo Supernova,match,3,2026-11-14 09:30:00-08:00,Red Table,10,True
+305,72910,Argo Supernova,match,16,2026-11-14 12:05:00-08:00,Blue Table,10,False
+305,72910,Argo Supernova,match,22,2026-11-14 14:00:00-08:00,Red Table,10,False
+305,72910,Argo Supernova,match,28,2026-11-14 15:15:00-08:00,Blue Table,10,False
+305,73699,Cambrian Titans,match,6,2026-11-14 10:05:00-08:00,Red Table,10,True
+305,73699,Cambrian Titans,match,12,2026-11-14 11:20:00-08:00,Blue Table,10,False
+305,73699,Cambrian Titans,match,19,2026-11-14 13:30:00-08:00,Red Table,10,False
+305,73699,Cambrian Titans,match,34,2026-11-14 16:15:00-08:00,Blue Table,10,False
+305,75128,Corrupted Robot,match,7,2026-11-14 10:20:00-08:00,Blue Table,10,True
+305,75128,Corrupted Robot,match,13,2026-11-14 11:35:00-08:00,Red Table,10,False
+305,75128,Corrupted Robot,match,26,2026-11-14 14:45:00-08:00,Red Table,10,False
+305,75128,Corrupted Robot,match,33,2026-11-14 16:05:00-08:00,Blue Table,10,False
+305,75887,CookieShark,match,1,2026-11-14 09:10:00-08:00,Red Table,10,True
+305,75887,CookieShark,match,15,2026-11-14 11:55:00-08:00,Blue Table,10,False
+305,75887,CookieShark,match,21,2026-11-14 13:50:00-08:00,Blue Table,10,False
+305,75887,CookieShark,match,28,2026-11-14 15:15:00-08:00,Red Table,10,False
+305,76053,Nerd Herd,match,5,2026-11-14 09:55:00-08:00,Blue Table,10,True
+305,76053,Nerd Herd,match,10,2026-11-14 11:00:00-08:00,Red Table,10,False
+305,76053,Nerd Herd,match,19,2026-11-14 13:30:00-08:00,Blue Table,10,False
+305,76053,Nerd Herd,match,36,2026-11-14 16:35:00-08:00,Red Table,10,False
+305,76197,MidKnight Mystery,match,3,2026-11-14 09:30:00-08:00,Blue Table,10,True
+305,76197,MidKnight Mystery,match,14,2026-11-14 11:45:00-08:00,Blue Table,10,False
+305,76197,MidKnight Mystery,match,21,2026-11-14 13:50:00-08:00,Red Table,10,False
+305,76197,MidKnight Mystery,match,29,2026-11-14 15:25:00-08:00,Red Table,10,False
+306,2847,The Rootvis,match,8,2026-11-14 10:30:00-08:00,Blue Table,10,True
+306,2847,The Rootvis,match,18,2026-11-14 13:10:00-08:00,Red Table,10,False
+306,2847,The Rootvis,match,25,2026-11-14 14:35:00-08:00,Blue Table,10,False
+306,2847,The Rootvis,match,33,2026-11-14 16:05:00-08:00,Red Table,10,False
+306,4979,Dirt Detectors,match,2,2026-11-14 09:20:00-08:00,Blue Table,10,True
+306,4979,Dirt Detectors,match,15,2026-11-14 11:55:00-08:00,Red Table,10,False
+306,4979,Dirt Detectors,match,22,2026-11-14 14:00:00-08:00,Blue Table,10,False
+306,4979,Dirt Detectors,match,30,2026-11-14 15:35:00-08:00,Red Table,10,False
+306,9726,Biobots,match,8,2026-11-14 10:30:00-08:00,Red Table,10,True
+306,9726,Biobots,match,14,2026-11-14 11:45:00-08:00,Red Table,10,False
+306,9726,Biobots,match,26,2026-11-14 14:45:00-08:00,Blue Table,10,False
+306,9726,Biobots,match,32,2026-11-14 15:55:00-08:00,Blue Table,10,False
+306,17491,The Bioluminaries,match,5,2026-11-14 09:55:00-08:00,Blue Table,10,True
+306,17491,The Bioluminaries,match,10,2026-11-14 11:00:00-08:00,Red Table,10,False
+306,17491,The Bioluminaries,match,19,2026-11-14 13:30:00-08:00,Blue Table,10,False
+306,17491,The Bioluminaries,match,36,2026-11-14 16:35:00-08:00,Red Table,10,False
+306,17492,Dashing Dachshunds,match,7,2026-11-14 10:20:00-08:00,Red Table,10,True
+306,17492,Dashing Dachshunds,match,17,2026-11-14 13:00:00-08:00,Blue Table,10,False
+306,17492,Dashing Dachshunds,match,24,2026-11-14 14:25:00-08:00,Blue Table,10,False
+306,17492,Dashing Dachshunds,match,31,2026-11-14 15:45:00-08:00,Red Table,10,False
+306,60868,iBots,match,1,2026-11-14 09:10:00-08:00,Red Table,10,True
+306,60868,iBots,match,15,2026-11-14 11:55:00-08:00,Blue Table,10,False
+306,60868,iBots,match,21,2026-11-14 13:50:00-08:00,Blue Table,10,False
+306,60868,iBots,match,28,2026-11-14 15:15:00-08:00,Red Table,10,False
+306,65258,CrypticButterflies,match,6,2026-11-14 10:05:00-08:00,Blue Table,10,True
+306,65258,CrypticButterflies,match,11,2026-11-14 11:10:00-08:00,Blue Table,10,False
+306,65258,CrypticButterflies,match,27,2026-11-14 14:55:00-08:00,Red Table,10,False
+306,65258,CrypticButterflies,match,35,2026-11-14 16:25:00-08:00,Red Table,10,False
+306,65319,DCADS Robo Cubs,match,2,2026-11-14 09:20:00-08:00,Red Table,10,True
+306,65319,DCADS Robo Cubs,match,16,2026-11-14 12:05:00-08:00,Red Table,10,False
+306,65319,DCADS Robo Cubs,match,23,2026-11-14 14:10:00-08:00,Blue Table,10,False
+306,65319,DCADS Robo Cubs,match,29,2026-11-14 15:25:00-08:00,Blue Table,10,False
+306,67056,Wavebots,match,7,2026-11-14 10:20:00-08:00,Blue Table,10,True
+306,67056,Wavebots,match,13,2026-11-14 11:35:00-08:00,Red Table,10,False
+306,67056,Wavebots,match,26,2026-11-14 14:45:00-08:00,Red Table,10,False
+306,67056,Wavebots,match,33,2026-11-14 16:05:00-08:00,Blue Table,10,False
+306,67727,Thunderbolts,match,9,2026-11-14 10:40:00-08:00,Blue Table,10,True
+306,67727,Thunderbolts,match,18,2026-11-14 13:10:00-08:00,Blue Table,10,False
+306,67727,Thunderbolts,match,24,2026-11-14 14:25:00-08:00,Red Table,10,False
+306,67727,Thunderbolts,match,32,2026-11-14 15:55:00-08:00,Red Table,10,False
+306,67854,Superstars,match,6,2026-11-14 10:05:00-08:00,Red Table,10,True
+306,67854,Superstars,match,12,2026-11-14 11:20:00-08:00,Blue Table,10,False
+306,67854,Superstars,match,19,2026-11-14 13:30:00-08:00,Red Table,10,False
+306,67854,Superstars,match,34,2026-11-14 16:15:00-08:00,Blue Table,10,False
+306,73526,Evergreen Mangoes,match,5,2026-11-14 09:55:00-08:00,Red Table,10,True
+306,73526,Evergreen Mangoes,match,12,2026-11-14 11:20:00-08:00,Red Table,10,False
+306,73526,Evergreen Mangoes,match,20,2026-11-14 13:40:00-08:00,Blue Table,10,False
+306,73526,Evergreen Mangoes,match,35,2026-11-14 16:25:00-08:00,Blue Table,10,False
+306,73984,S0lar Sl0ths,match,9,2026-11-14 10:40:00-08:00,Red Table,10,True
+306,73984,S0lar Sl0ths,match,13,2026-11-14 11:35:00-08:00,Blue Table,10,False
+306,73984,S0lar Sl0ths,match,25,2026-11-14 14:35:00-08:00,Red Table,10,False
+306,73984,S0lar Sl0ths,match,31,2026-11-14 15:45:00-08:00,Blue Table,10,False
+306,75521,The Bio Bots,match,1,2026-11-14 09:10:00-08:00,Blue Table,10,True
+306,75521,The Bio Bots,match,17,2026-11-14 13:00:00-08:00,Red Table,10,False
+306,75521,The Bio Bots,match,23,2026-11-14 14:10:00-08:00,Red Table,10,False
+306,75521,The Bio Bots,match,30,2026-11-14 15:35:00-08:00,Blue Table,10,False
+306,76208,VCES,match,4,2026-11-14 09:45:00-08:00,Blue Table,10,True
+306,76208,VCES,match,11,2026-11-14 11:10:00-08:00,Red Table,10,False
+306,76208,VCES,match,20,2026-11-14 13:40:00-08:00,Red Table,10,False
+306,76208,VCES,match,36,2026-11-14 16:35:00-08:00,Blue Table,10,False
+306,76258,Alpha Avengers,match,3,2026-11-14 09:30:00-08:00,Blue Table,10,True
+306,76258,Alpha Avengers,match,14,2026-11-14 11:45:00-08:00,Blue Table,10,False
+306,76258,Alpha Avengers,match,21,2026-11-14 13:50:00-08:00,Red Table,10,False
+306,76258,Alpha Avengers,match,29,2026-11-14 15:25:00-08:00,Red Table,10,False
+306,76524,Argo Metallics,match,3,2026-11-14 09:30:00-08:00,Red Table,10,True
+306,76524,Argo Metallics,match,16,2026-11-14 12:05:00-08:00,Blue Table,10,False
+306,76524,Argo Metallics,match,22,2026-11-14 14:00:00-08:00,Red Table,10,False
+306,76524,Argo Metallics,match,28,2026-11-14 15:15:00-08:00,Blue Table,10,False
+306,76762,BiomeBuddies,match,4,2026-11-14 09:45:00-08:00,Red Table,10,True
+306,76762,BiomeBuddies,match,10,2026-11-14 11:00:00-08:00,Blue Table,10,False
+306,76762,BiomeBuddies,match,27,2026-11-14 14:55:00-08:00,Blue Table,10,False
+306,76762,BiomeBuddies,match,34,2026-11-14 16:15:00-08:00,Red Table,10,False
+307,7460,Tiger Robotics 4,match,3,2026-11-15 09:30:00-08:00,Red Table,10,True
+307,7460,Tiger Robotics 4,match,16,2026-11-15 12:05:00-08:00,Blue Table,10,False
+307,7460,Tiger Robotics 4,match,22,2026-11-15 14:00:00-08:00,Red Table,10,False
+307,7460,Tiger Robotics 4,match,28,2026-11-15 15:15:00-08:00,Blue Table,10,False
+307,29151,Tiger Robotics 3,match,7,2026-11-15 10:20:00-08:00,Red Table,10,True
+307,29151,Tiger Robotics 3,match,17,2026-11-15 13:00:00-08:00,Blue Table,10,False
+307,29151,Tiger Robotics 3,match,24,2026-11-15 14:25:00-08:00,Blue Table,10,False
+307,29151,Tiger Robotics 3,match,31,2026-11-15 15:45:00-08:00,Red Table,10,False
+307,37484,Nope,match,9,2026-11-15 10:40:00-08:00,Blue Table,10,True
+307,37484,Nope,match,18,2026-11-15 13:10:00-08:00,Blue Table,10,False
+307,37484,Nope,match,24,2026-11-15 14:25:00-08:00,Red Table,10,False
+307,37484,Nope,match,32,2026-11-15 15:55:00-08:00,Red Table,10,False
+307,53592,Tiger Robotics 1,match,1,2026-11-15 09:10:00-08:00,Red Table,10,True
+307,53592,Tiger Robotics 1,match,15,2026-11-15 11:55:00-08:00,Blue Table,10,False
+307,53592,Tiger Robotics 1,match,21,2026-11-15 13:50:00-08:00,Blue Table,10,False
+307,53592,Tiger Robotics 1,match,28,2026-11-15 15:15:00-08:00,Red Table,10,False
+307,60788,Sea Tractor,match,6,2026-11-15 10:05:00-08:00,Blue Table,10,True
+307,60788,Sea Tractor,match,11,2026-11-15 11:10:00-08:00,Blue Table,10,False
+307,60788,Sea Tractor,match,27,2026-11-15 14:55:00-08:00,Red Table,10,False
+307,60788,Sea Tractor,match,35,2026-11-15 16:25:00-08:00,Red Table,10,False
+307,66219,CougarBots,match,2,2026-11-15 09:20:00-08:00,Blue Table,10,True
+307,66219,CougarBots,match,15,2026-11-15 11:55:00-08:00,Red Table,10,False
+307,66219,CougarBots,match,22,2026-11-15 14:00:00-08:00,Blue Table,10,False
+307,66219,CougarBots,match,30,2026-11-15 15:35:00-08:00,Red Table,10,False
+307,66668,Springer Legonauts,match,8,2026-11-15 10:30:00-08:00,Red Table,10,True
+307,66668,Springer Legonauts,match,14,2026-11-15 11:45:00-08:00,Red Table,10,False
+307,66668,Springer Legonauts,match,26,2026-11-15 14:45:00-08:00,Blue Table,10,False
+307,66668,Springer Legonauts,match,32,2026-11-15 15:55:00-08:00,Blue Table,10,False
+307,66764,Celsius and Beyond Lemons,match,3,2026-11-15 09:30:00-08:00,Blue Table,10,True
+307,66764,Celsius and Beyond Lemons,match,14,2026-11-15 11:45:00-08:00,Blue Table,10,False
+307,66764,Celsius and Beyond Lemons,match,21,2026-11-15 13:50:00-08:00,Red Table,10,False
+307,66764,Celsius and Beyond Lemons,match,29,2026-11-15 15:25:00-08:00,Red Table,10,False
+307,68202,Curious Earthlings,match,9,2026-11-15 10:40:00-08:00,Red Table,10,True
+307,68202,Curious Earthlings,match,13,2026-11-15 11:35:00-08:00,Blue Table,10,False
+307,68202,Curious Earthlings,match,25,2026-11-15 14:35:00-08:00,Red Table,10,False
+307,68202,Curious Earthlings,match,31,2026-11-15 15:45:00-08:00,Blue Table,10,False
+307,68218,Tiger Robotics 5,match,4,2026-11-15 09:45:00-08:00,Blue Table,10,True
+307,68218,Tiger Robotics 5,match,11,2026-11-15 11:10:00-08:00,Red Table,10,False
+307,68218,Tiger Robotics 5,match,20,2026-11-15 13:40:00-08:00,Red Table,10,False
+307,68218,Tiger Robotics 5,match,36,2026-11-15 16:35:00-08:00,Blue Table,10,False
+307,70000,Bulldog Bots,match,8,2026-11-15 10:30:00-08:00,Blue Table,10,True
+307,70000,Bulldog Bots,match,18,2026-11-15 13:10:00-08:00,Red Table,10,False
+307,70000,Bulldog Bots,match,25,2026-11-15 14:35:00-08:00,Blue Table,10,False
+307,70000,Bulldog Bots,match,33,2026-11-15 16:05:00-08:00,Red Table,10,False
+307,71616,  dumbots,match,1,2026-11-15 09:10:00-08:00,Blue Table,10,True
+307,71616,  dumbots,match,17,2026-11-15 13:00:00-08:00,Red Table,10,False
+307,71616,  dumbots,match,23,2026-11-15 14:10:00-08:00,Red Table,10,False
+307,71616,  dumbots,match,30,2026-11-15 15:35:00-08:00,Blue Table,10,False
+307,72904,Tiger Robotics 6,match,7,2026-11-15 10:20:00-08:00,Blue Table,10,True
+307,72904,Tiger Robotics 6,match,13,2026-11-15 11:35:00-08:00,Red Table,10,False
+307,72904,Tiger Robotics 6,match,26,2026-11-15 14:45:00-08:00,Red Table,10,False
+307,72904,Tiger Robotics 6,match,33,2026-11-15 16:05:00-08:00,Blue Table,10,False
+307,75803,Evolution Bots,match,5,2026-11-15 09:55:00-08:00,Red Table,10,True
+307,75803,Evolution Bots,match,12,2026-11-15 11:20:00-08:00,Red Table,10,False
+307,75803,Evolution Bots,match,20,2026-11-15 13:40:00-08:00,Blue Table,10,False
+307,75803,Evolution Bots,match,35,2026-11-15 16:25:00-08:00,Blue Table,10,False
+307,76238,Lego Legends,match,2,2026-11-15 09:20:00-08:00,Red Table,10,True
+307,76238,Lego Legends,match,16,2026-11-15 12:05:00-08:00,Red Table,10,False
+307,76238,Lego Legends,match,23,2026-11-15 14:10:00-08:00,Blue Table,10,False
+307,76238,Lego Legends,match,29,2026-11-15 15:25:00-08:00,Blue Table,10,False
+307,76253,Biomes,match,6,2026-11-15 10:05:00-08:00,Red Table,10,True
+307,76253,Biomes,match,12,2026-11-15 11:20:00-08:00,Blue Table,10,False
+307,76253,Biomes,match,19,2026-11-15 13:30:00-08:00,Red Table,10,False
+307,76253,Biomes,match,34,2026-11-15 16:15:00-08:00,Blue Table,10,False
+307,76443,Robox,match,4,2026-11-15 09:45:00-08:00,Red Table,10,True
+307,76443,Robox,match,10,2026-11-15 11:00:00-08:00,Blue Table,10,False
+307,76443,Robox,match,27,2026-11-15 14:55:00-08:00,Blue Table,10,False
+307,76443,Robox,match,34,2026-11-15 16:15:00-08:00,Red Table,10,False
+307,77241,Tiger Robotics 7,match,5,2026-11-15 09:55:00-08:00,Blue Table,10,True
+307,77241,Tiger Robotics 7,match,10,2026-11-15 11:00:00-08:00,Red Table,10,False
+307,77241,Tiger Robotics 7,match,19,2026-11-15 13:30:00-08:00,Blue Table,10,False
+307,77241,Tiger Robotics 7,match,36,2026-11-15 16:35:00-08:00,Red Table,10,False
+308,2848,Glowbal Guardians ,match,1,2026-11-15 09:15:00-08:00,Red TABLE A,10,True
+308,2848,Glowbal Guardians ,match,11,2026-11-15 11:40:00-08:00,Blue TABLE B,10,False
+308,2848,Glowbal Guardians ,match,15,2026-11-15 13:30:00-08:00,Blue TABLE B,10,False
+308,2848,Glowbal Guardians ,match,19,2026-11-15 14:30:00-08:00,Red TABLE A,10,False
+308,8560,ProGRAHAMers1,match,5,2026-11-15 10:15:00-08:00,Blue TABLE B,10,True
+308,8560,ProGRAHAMers1,match,8,2026-11-15 11:00:00-08:00,Blue TABLE B,10,False
+308,8560,ProGRAHAMers1,match,18,2026-11-15 14:05:00-08:00,Red TABLE A,10,False
+308,8560,ProGRAHAMers1,match,23,2026-11-15 15:20:00-08:00,Red TABLE A,10,False
+308,25571,Hungry Hungry Hippos,match,2,2026-11-15 09:30:00-08:00,Red TABLE A,10,True
+308,25571,Hungry Hungry Hippos,match,12,2026-11-15 11:55:00-08:00,Blue TABLE B,10,False
+308,25571,Hungry Hungry Hippos,match,16,2026-11-15 13:40:00-08:00,Red TABLE A,10,False
+308,25571,Hungry Hungry Hippos,match,19,2026-11-15 14:30:00-08:00,Blue TABLE B,10,False
+308,51196,Robo Rangers ,match,3,2026-11-15 09:45:00-08:00,Blue TABLE B,10,True
+308,51196,Robo Rangers ,match,11,2026-11-15 11:40:00-08:00,Red TABLE A,10,False
+308,51196,Robo Rangers ,match,16,2026-11-15 13:40:00-08:00,Blue TABLE B,10,False
+308,51196,Robo Rangers ,match,21,2026-11-15 14:50:00-08:00,Red TABLE A,10,False
+308,60869,Techno Troopers,match,1,2026-11-15 09:15:00-08:00,Blue TABLE B,10,True
+308,60869,Techno Troopers,match,7,2026-11-15 10:50:00-08:00,Red TABLE A,10,False
+308,60869,Techno Troopers,match,17,2026-11-15 13:55:00-08:00,Red TABLE A,10,False
+308,60869,Techno Troopers,match,21,2026-11-15 14:50:00-08:00,Blue TABLE B,10,False
+308,60958,Beach Bananas,match,6,2026-11-15 10:30:00-08:00,Blue TABLE B,10,True
+308,60958,Beach Bananas,match,12,2026-11-15 11:55:00-08:00,Red TABLE A,10,False
+308,60958,Beach Bananas,match,13,2026-11-15 13:05:00-08:00,Blue TABLE B,10,False
+308,60958,Beach Bananas,match,24,2026-11-15 15:30:00-08:00,Red TABLE A,10,False
+308,65801,The Lego Ducks,match,6,2026-11-15 10:30:00-08:00,Red TABLE A,10,True
+308,65801,The Lego Ducks,match,10,2026-11-15 11:25:00-08:00,Red TABLE A,10,False
+308,65801,The Lego Ducks,match,14,2026-11-15 13:15:00-08:00,Blue TABLE B,10,False
+308,65801,The Lego Ducks,match,23,2026-11-15 15:20:00-08:00,Blue TABLE B,10,False
+308,66817,Reid-Hillview Airport Robotics,match,3,2026-11-15 09:45:00-08:00,Red TABLE A,10,True
+308,66817,Reid-Hillview Airport Robotics,match,8,2026-11-15 11:00:00-08:00,Red TABLE A,10,False
+308,66817,Reid-Hillview Airport Robotics,match,17,2026-11-15 13:55:00-08:00,Blue TABLE B,10,False
+308,66817,Reid-Hillview Airport Robotics,match,20,2026-11-15 14:40:00-08:00,Blue TABLE B,10,False
+308,72231,Thunderbird,match,4,2026-11-15 10:00:00-08:00,Red TABLE A,10,True
+308,72231,Thunderbird,match,10,2026-11-15 11:25:00-08:00,Blue TABLE B,10,False
+308,72231,Thunderbird,match,18,2026-11-15 14:05:00-08:00,Blue TABLE B,10,False
+308,72231,Thunderbird,match,22,2026-11-15 15:10:00-08:00,Red TABLE A,10,False
+308,72909,Argo SIM,match,4,2026-11-15 10:00:00-08:00,Blue TABLE B,10,True
+308,72909,Argo SIM,match,9,2026-11-15 11:15:00-08:00,Red TABLE A,10,False
+308,72909,Argo SIM,match,14,2026-11-15 13:15:00-08:00,Red TABLE A,10,False
+308,72909,Argo SIM,match,24,2026-11-15 15:30:00-08:00,Blue TABLE B,10,False
+308,75516,Eco Champions,match,5,2026-11-15 10:15:00-08:00,Red TABLE A,10,True
+308,75516,Eco Champions,match,9,2026-11-15 11:15:00-08:00,Blue TABLE B,10,False
+308,75516,Eco Champions,match,13,2026-11-15 13:05:00-08:00,Red TABLE A,10,False
+308,75516,Eco Champions,match,22,2026-11-15 15:10:00-08:00,Blue TABLE B,10,False
+308,76468,Rainforest Engineers,match,2,2026-11-15 09:30:00-08:00,Blue TABLE B,10,True
+308,76468,Rainforest Engineers,match,7,2026-11-15 10:50:00-08:00,Blue TABLE B,10,False
+308,76468,Rainforest Engineers,match,15,2026-11-15 13:30:00-08:00,Red TABLE A,10,False
+308,76468,Rainforest Engineers,match,20,2026-11-15 14:40:00-08:00,Red TABLE A,10,False
+309,10586,The Minifigs,match,7,2026-11-15 10:20:00-08:00,Blue Table,10,True
+309,10586,The Minifigs,match,13,2026-11-15 11:35:00-08:00,Red Table,10,False
+309,10586,The Minifigs,match,26,2026-11-15 14:45:00-08:00,Red Table,10,False
+309,10586,The Minifigs,match,33,2026-11-15 16:05:00-08:00,Blue Table,10,False
+309,10589,The DMV Carrots,match,2,2026-11-15 09:20:00-08:00,Red Table,10,True
+309,10589,The DMV Carrots,match,16,2026-11-15 12:05:00-08:00,Red Table,10,False
+309,10589,The DMV Carrots,match,23,2026-11-15 14:10:00-08:00,Blue Table,10,False
+309,10589,The DMV Carrots,match,29,2026-11-15 15:25:00-08:00,Blue Table,10,False
+309,54977,Menlo Park Narleaotters,match,3,2026-11-15 09:30:00-08:00,Red Table,10,True
+309,54977,Menlo Park Narleaotters,match,16,2026-11-15 12:05:00-08:00,Blue Table,10,False
+309,54977,Menlo Park Narleaotters,match,22,2026-11-15 14:00:00-08:00,Red Table,10,False
+309,54977,Menlo Park Narleaotters,match,28,2026-11-15 15:15:00-08:00,Blue Table,10,False
+309,60702,Robochickens,match,7,2026-11-15 10:20:00-08:00,Red Table,10,True
+309,60702,Robochickens,match,17,2026-11-15 13:00:00-08:00,Blue Table,10,False
+309,60702,Robochickens,match,24,2026-11-15 14:25:00-08:00,Blue Table,10,False
+309,60702,Robochickens,match,31,2026-11-15 15:45:00-08:00,Red Table,10,False
+309,65193,Quantum Bricks Bots,match,6,2026-11-15 10:05:00-08:00,Blue Table,10,True
+309,65193,Quantum Bricks Bots,match,11,2026-11-15 11:10:00-08:00,Blue Table,10,False
+309,65193,Quantum Bricks Bots,match,27,2026-11-15 14:55:00-08:00,Red Table,10,False
+309,65193,Quantum Bricks Bots,match,35,2026-11-15 16:25:00-08:00,Red Table,10,False
+309,67635,Mission LEGO Legends,match,6,2026-11-15 10:05:00-08:00,Red Table,10,True
+309,67635,Mission LEGO Legends,match,12,2026-11-15 11:20:00-08:00,Blue Table,10,False
+309,67635,Mission LEGO Legends,match,19,2026-11-15 13:30:00-08:00,Red Table,10,False
+309,67635,Mission LEGO Legends,match,34,2026-11-15 16:15:00-08:00,Blue Table,10,False
+309,69118,Chickens in the Tree,match,5,2026-11-15 09:55:00-08:00,Red Table,10,True
+309,69118,Chickens in the Tree,match,12,2026-11-15 11:20:00-08:00,Red Table,10,False
+309,69118,Chickens in the Tree,match,20,2026-11-15 13:40:00-08:00,Blue Table,10,False
+309,69118,Chickens in the Tree,match,35,2026-11-15 16:25:00-08:00,Blue Table,10,False
+309,69281,Kitty Carrots,match,1,2026-11-15 09:10:00-08:00,Red Table,10,True
+309,69281,Kitty Carrots,match,15,2026-11-15 11:55:00-08:00,Blue Table,10,False
+309,69281,Kitty Carrots,match,21,2026-11-15 13:50:00-08:00,Blue Table,10,False
+309,69281,Kitty Carrots,match,28,2026-11-15 15:15:00-08:00,Red Table,10,False
+309,72907,Argo RAVAgers,match,9,2026-11-15 10:40:00-08:00,Blue Table,10,True
+309,72907,Argo RAVAgers,match,18,2026-11-15 13:10:00-08:00,Blue Table,10,False
+309,72907,Argo RAVAgers,match,24,2026-11-15 14:25:00-08:00,Red Table,10,False
+309,72907,Argo RAVAgers,match,32,2026-11-15 15:55:00-08:00,Red Table,10,False
+309,74094,Cre8tors,match,5,2026-11-15 09:55:00-08:00,Blue Table,10,True
+309,74094,Cre8tors,match,10,2026-11-15 11:00:00-08:00,Red Table,10,False
+309,74094,Cre8tors,match,19,2026-11-15 13:30:00-08:00,Blue Table,10,False
+309,74094,Cre8tors,match,36,2026-11-15 16:35:00-08:00,Red Table,10,False
+309,75317,TechTigers01,match,3,2026-11-15 09:30:00-08:00,Blue Table,10,True
+309,75317,TechTigers01,match,14,2026-11-15 11:45:00-08:00,Blue Table,10,False
+309,75317,TechTigers01,match,21,2026-11-15 13:50:00-08:00,Red Table,10,False
+309,75317,TechTigers01,match,29,2026-11-15 15:25:00-08:00,Red Table,10,False
+309,75450,Apex Beasts,match,4,2026-11-15 09:45:00-08:00,Red Table,10,True
+309,75450,Apex Beasts,match,10,2026-11-15 11:00:00-08:00,Blue Table,10,False
+309,75450,Apex Beasts,match,27,2026-11-15 14:55:00-08:00,Blue Table,10,False
+309,75450,Apex Beasts,match,34,2026-11-15 16:15:00-08:00,Red Table,10,False
+309,75626,BioBlitzers,match,9,2026-11-15 10:40:00-08:00,Red Table,10,True
+309,75626,BioBlitzers,match,13,2026-11-15 11:35:00-08:00,Blue Table,10,False
+309,75626,BioBlitzers,match,25,2026-11-15 14:35:00-08:00,Red Table,10,False
+309,75626,BioBlitzers,match,31,2026-11-15 15:45:00-08:00,Blue Table,10,False
+309,75778,San Mateo Roboteers,match,8,2026-11-15 10:30:00-08:00,Red Table,10,True
+309,75778,San Mateo Roboteers,match,14,2026-11-15 11:45:00-08:00,Red Table,10,False
+309,75778,San Mateo Roboteers,match,26,2026-11-15 14:45:00-08:00,Blue Table,10,False
+309,75778,San Mateo Roboteers,match,32,2026-11-15 15:55:00-08:00,Blue Table,10,False
+309,75913,Technic Tyrants,match,1,2026-11-15 09:10:00-08:00,Blue Table,10,True
+309,75913,Technic Tyrants,match,17,2026-11-15 13:00:00-08:00,Red Table,10,False
+309,75913,Technic Tyrants,match,23,2026-11-15 14:10:00-08:00,Red Table,10,False
+309,75913,Technic Tyrants,match,30,2026-11-15 15:35:00-08:00,Blue Table,10,False
+309,76087,Photon Forcers,match,8,2026-11-15 10:30:00-08:00,Blue Table,10,True
+309,76087,Photon Forcers,match,18,2026-11-15 13:10:00-08:00,Red Table,10,False
+309,76087,Photon Forcers,match,25,2026-11-15 14:35:00-08:00,Blue Table,10,False
+309,76087,Photon Forcers,match,33,2026-11-15 16:05:00-08:00,Red Table,10,False
+309,76260,MechaBots,match,2,2026-11-15 09:20:00-08:00,Blue Table,10,True
+309,76260,MechaBots,match,15,2026-11-15 11:55:00-08:00,Red Table,10,False
+309,76260,MechaBots,match,22,2026-11-15 14:00:00-08:00,Blue Table,10,False
+309,76260,MechaBots,match,30,2026-11-15 15:35:00-08:00,Red Table,10,False
+309,77091,RogueRobots,match,4,2026-11-15 09:45:00-08:00,Blue Table,10,True
+309,77091,RogueRobots,match,11,2026-11-15 11:10:00-08:00,Red Table,10,False
+309,77091,RogueRobots,match,20,2026-11-15 13:40:00-08:00,Red Table,10,False
+309,77091,RogueRobots,match,36,2026-11-15 16:35:00-08:00,Blue Table,10,False
+310,4416,F1L Racers,match,8,2026-11-21 10:30:00-08:00,Blue Table,10,True
+310,4416,F1L Racers,match,18,2026-11-21 13:10:00-08:00,Red Table,10,False
+310,4416,F1L Racers,match,25,2026-11-21 14:35:00-08:00,Blue Table,10,False
+310,4416,F1L Racers,match,33,2026-11-21 16:05:00-08:00,Red Table,10,False
+310,58666,Allstars Jaguars,match,2,2026-11-21 09:20:00-08:00,Red Table,10,True
+310,58666,Allstars Jaguars,match,16,2026-11-21 12:05:00-08:00,Red Table,10,False
+310,58666,Allstars Jaguars,match,23,2026-11-21 14:10:00-08:00,Blue Table,10,False
+310,58666,Allstars Jaguars,match,29,2026-11-21 15:25:00-08:00,Blue Table,10,False
+310,60085,Lego Artisans,match,3,2026-11-21 09:30:00-08:00,Red Table,10,True
+310,60085,Lego Artisans,match,16,2026-11-21 12:05:00-08:00,Blue Table,10,False
+310,60085,Lego Artisans,match,22,2026-11-21 14:00:00-08:00,Red Table,10,False
+310,60085,Lego Artisans,match,28,2026-11-21 15:15:00-08:00,Blue Table,10,False
+310,65020,The Golden Huskies,match,2,2026-11-21 09:20:00-08:00,Blue Table,10,True
+310,65020,The Golden Huskies,match,15,2026-11-21 11:55:00-08:00,Red Table,10,False
+310,65020,The Golden Huskies,match,22,2026-11-21 14:00:00-08:00,Blue Table,10,False
+310,65020,The Golden Huskies,match,30,2026-11-21 15:35:00-08:00,Red Table,10,False
+310,68575,Titan-Botics,match,9,2026-11-21 10:40:00-08:00,Blue Table,10,True
+310,68575,Titan-Botics,match,18,2026-11-21 13:10:00-08:00,Blue Table,10,False
+310,68575,Titan-Botics,match,24,2026-11-21 14:25:00-08:00,Red Table,10,False
+310,68575,Titan-Botics,match,32,2026-11-21 15:55:00-08:00,Red Table,10,False
+310,70148,TerraKnights,match,7,2026-11-21 10:20:00-08:00,Red Table,10,True
+310,70148,TerraKnights,match,17,2026-11-21 13:00:00-08:00,Blue Table,10,False
+310,70148,TerraKnights,match,24,2026-11-21 14:25:00-08:00,Blue Table,10,False
+310,70148,TerraKnights,match,31,2026-11-21 15:45:00-08:00,Red Table,10,False
+310,71606,Lego Legends,match,1,2026-11-21 09:10:00-08:00,Blue Table,10,True
+310,71606,Lego Legends,match,17,2026-11-21 13:00:00-08:00,Red Table,10,False
+310,71606,Lego Legends,match,23,2026-11-21 14:10:00-08:00,Red Table,10,False
+310,71606,Lego Legends,match,30,2026-11-21 15:35:00-08:00,Blue Table,10,False
+310,72540,Brickers,match,4,2026-11-21 09:45:00-08:00,Red Table,10,True
+310,72540,Brickers,match,10,2026-11-21 11:00:00-08:00,Blue Table,10,False
+310,72540,Brickers,match,27,2026-11-21 14:55:00-08:00,Blue Table,10,False
+310,72540,Brickers,match,34,2026-11-21 16:15:00-08:00,Red Table,10,False
+310,72906,Argo Leafy Cats,match,9,2026-11-21 10:40:00-08:00,Red Table,10,True
+310,72906,Argo Leafy Cats,match,13,2026-11-21 11:35:00-08:00,Blue Table,10,False
+310,72906,Argo Leafy Cats,match,25,2026-11-21 14:35:00-08:00,Red Table,10,False
+310,72906,Argo Leafy Cats,match,31,2026-11-21 15:45:00-08:00,Blue Table,10,False
+310,72908,Argo RAD 2.0,match,6,2026-11-21 10:05:00-08:00,Blue Table,10,True
+310,72908,Argo RAD 2.0,match,11,2026-11-21 11:10:00-08:00,Blue Table,10,False
+310,72908,Argo RAD 2.0,match,27,2026-11-21 14:55:00-08:00,Red Table,10,False
+310,72908,Argo RAD 2.0,match,35,2026-11-21 16:25:00-08:00,Red Table,10,False
+310,73068,Tracy Tech Titans,match,3,2026-11-21 09:30:00-08:00,Blue Table,10,True
+310,73068,Tracy Tech Titans,match,14,2026-11-21 11:45:00-08:00,Blue Table,10,False
+310,73068,Tracy Tech Titans,match,21,2026-11-21 13:50:00-08:00,Red Table,10,False
+310,73068,Tracy Tech Titans,match,29,2026-11-21 15:25:00-08:00,Red Table,10,False
+310,75933,The Square Roots,match,1,2026-11-21 09:10:00-08:00,Red Table,10,True
+310,75933,The Square Roots,match,15,2026-11-21 11:55:00-08:00,Blue Table,10,False
+310,75933,The Square Roots,match,21,2026-11-21 13:50:00-08:00,Blue Table,10,False
+310,75933,The Square Roots,match,28,2026-11-21 15:15:00-08:00,Red Table,10,False
+310,76109,Battle Bots,match,5,2026-11-21 09:55:00-08:00,Red Table,10,True
+310,76109,Battle Bots,match,12,2026-11-21 11:20:00-08:00,Red Table,10,False
+310,76109,Battle Bots,match,20,2026-11-21 13:40:00-08:00,Blue Table,10,False
+310,76109,Battle Bots,match,35,2026-11-21 16:25:00-08:00,Blue Table,10,False
+310,76187,TechnoElite,match,4,2026-11-21 09:45:00-08:00,Blue Table,10,True
+310,76187,TechnoElite,match,11,2026-11-21 11:10:00-08:00,Red Table,10,False
+310,76187,TechnoElite,match,20,2026-11-21 13:40:00-08:00,Red Table,10,False
+310,76187,TechnoElite,match,36,2026-11-21 16:35:00-08:00,Blue Table,10,False
+310,76237,PentaBotz1,match,6,2026-11-21 10:05:00-08:00,Red Table,10,True
+310,76237,PentaBotz1,match,12,2026-11-21 11:20:00-08:00,Blue Table,10,False
+310,76237,PentaBotz1,match,19,2026-11-21 13:30:00-08:00,Red Table,10,False
+310,76237,PentaBotz1,match,34,2026-11-21 16:15:00-08:00,Blue Table,10,False
+310,76717,Sapphire,match,8,2026-11-21 10:30:00-08:00,Red Table,10,True
+310,76717,Sapphire,match,14,2026-11-21 11:45:00-08:00,Red Table,10,False
+310,76717,Sapphire,match,26,2026-11-21 14:45:00-08:00,Blue Table,10,False
+310,76717,Sapphire,match,32,2026-11-21 15:55:00-08:00,Blue Table,10,False
+310,77156,Gear Grinders,match,7,2026-11-21 10:20:00-08:00,Blue Table,10,True
+310,77156,Gear Grinders,match,13,2026-11-21 11:35:00-08:00,Red Table,10,False
+310,77156,Gear Grinders,match,26,2026-11-21 14:45:00-08:00,Red Table,10,False
+310,77156,Gear Grinders,match,33,2026-11-21 16:05:00-08:00,Blue Table,10,False
+311,5254,EPAGlow,match,1,2026-11-22 09:15:00-08:00,TABLE B,10,True
+311,5254,EPAGlow,match,12,2026-11-22 11:55:00-08:00,TABLE A,10,False
+311,5254,EPAGlow,match,14,2026-11-22 13:10:00-08:00,TABLE A,10,False
+311,5254,EPAGlow,match,21,2026-11-22 14:50:00-08:00,TABLE B,10,False
+311,52363,TerraBytes,match,4,2026-11-22 10:00:00-08:00,TABLE A,10,True
+311,52363,TerraBytes,match,7,2026-11-22 11:00:00-08:00,TABLE B,10,False
+311,52363,TerraBytes,match,16,2026-11-22 13:35:00-08:00,TABLE B,10,False
+311,52363,TerraBytes,match,22,2026-11-22 15:05:00-08:00,TABLE A,10,False
+311,65018,Brickbots,match,4,2026-11-22 10:00:00-08:00,TABLE B,10,True
+311,65018,Brickbots,match,9,2026-11-22 11:20:00-08:00,TABLE A,10,False
+311,65018,Brickbots,match,17,2026-11-22 13:50:00-08:00,TABLE A,10,False
+311,65018,Brickbots,match,24,2026-11-22 15:25:00-08:00,TABLE B,10,False
+311,66820,W Robotics,match,2,2026-11-22 09:30:00-08:00,TABLE B,10,True
+311,66820,W Robotics,match,10,2026-11-22 11:35:00-08:00,TABLE A,10,False
+311,66820,W Robotics,match,14,2026-11-22 13:10:00-08:00,TABLE B,10,False
+311,66820,W Robotics,match,20,2026-11-22 14:40:00-08:00,TABLE A,10,False
+311,72123,Tech Titans,match,6,2026-11-22 10:30:00-08:00,TABLE A,10,True
+311,72123,Tech Titans,match,9,2026-11-22 11:20:00-08:00,TABLE B,10,False
+311,72123,Tech Titans,match,18,2026-11-22 14:00:00-08:00,TABLE A,10,False
+311,72123,Tech Titans,match,23,2026-11-22 15:15:00-08:00,TABLE B,10,False
+311,72968,robojets,match,3,2026-11-22 09:45:00-08:00,TABLE A,10,True
+311,72968,robojets,match,12,2026-11-22 11:55:00-08:00,TABLE B,10,False
+311,72968,robojets,match,15,2026-11-22 13:25:00-08:00,TABLE A,10,False
+311,72968,robojets,match,20,2026-11-22 14:40:00-08:00,TABLE B,10,False
+311,74190,Vulcan,match,1,2026-11-22 09:15:00-08:00,TABLE A,10,True
+311,74190,Vulcan,match,10,2026-11-22 11:35:00-08:00,TABLE B,10,False
+311,74190,Vulcan,match,13,2026-11-22 13:00:00-08:00,TABLE B,10,False
+311,74190,Vulcan,match,19,2026-11-22 14:30:00-08:00,TABLE A,10,False
+311,75400,Mission Possible,match,6,2026-11-22 10:30:00-08:00,TABLE B,10,True
+311,75400,Mission Possible,match,8,2026-11-22 11:10:00-08:00,TABLE B,10,False
+311,75400,Mission Possible,match,16,2026-11-22 13:35:00-08:00,TABLE A,10,False
+311,75400,Mission Possible,match,24,2026-11-22 15:25:00-08:00,TABLE A,10,False
+311,75555,The Block Busters,match,2,2026-11-22 09:30:00-08:00,TABLE A,10,True
+311,75555,The Block Busters,match,11,2026-11-22 11:45:00-08:00,TABLE A,10,False
+311,75555,The Block Busters,match,15,2026-11-22 13:25:00-08:00,TABLE B,10,False
+311,75555,The Block Busters,match,19,2026-11-22 14:30:00-08:00,TABLE B,10,False
+311,75703,BioBots,match,5,2026-11-22 10:15:00-08:00,TABLE A,10,True
+311,75703,BioBots,match,8,2026-11-22 11:10:00-08:00,TABLE A,10,False
+311,75703,BioBots,match,18,2026-11-22 14:00:00-08:00,TABLE B,10,False
+311,75703,BioBots,match,22,2026-11-22 15:05:00-08:00,TABLE B,10,False
+311,75834,HexForge,match,3,2026-11-22 09:45:00-08:00,TABLE B,10,True
+311,75834,HexForge,match,11,2026-11-22 11:45:00-08:00,TABLE B,10,False
+311,75834,HexForge,match,13,2026-11-22 13:00:00-08:00,TABLE A,10,False
+311,75834,HexForge,match,21,2026-11-22 14:50:00-08:00,TABLE A,10,False
+311,76476,Lego Minions,match,5,2026-11-22 10:15:00-08:00,TABLE B,10,True
+311,76476,Lego Minions,match,7,2026-11-22 11:00:00-08:00,TABLE A,10,False
+311,76476,Lego Minions,match,17,2026-11-22 13:50:00-08:00,TABLE B,10,False
+311,76476,Lego Minions,match,23,2026-11-22 15:15:00-08:00,TABLE A,10,False
+312,7052,BioBees,match,7,2026-11-21 10:20:00-08:00,Blue Table,10,True
+312,7052,BioBees,match,13,2026-11-21 11:35:00-08:00,Red Table,10,False
+312,7052,BioBees,match,26,2026-11-21 14:45:00-08:00,Red Table,10,False
+312,7052,BioBees,match,33,2026-11-21 16:05:00-08:00,Blue Table,10,False
+312,7453,Harmonic Hummingbirds,match,8,2026-11-21 10:30:00-08:00,Red Table,10,True
+312,7453,Harmonic Hummingbirds,match,14,2026-11-21 11:45:00-08:00,Red Table,10,False
+312,7453,Harmonic Hummingbirds,match,26,2026-11-21 14:45:00-08:00,Blue Table,10,False
+312,7453,Harmonic Hummingbirds,match,32,2026-11-21 15:55:00-08:00,Blue Table,10,False
+312,40997,Denman Robotics,match,3,2026-11-21 09:30:00-08:00,Red Table,10,True
+312,40997,Denman Robotics,match,16,2026-11-21 12:05:00-08:00,Blue Table,10,False
+312,40997,Denman Robotics,match,22,2026-11-21 14:00:00-08:00,Red Table,10,False
+312,40997,Denman Robotics,match,28,2026-11-21 15:15:00-08:00,Blue Table,10,False
+312,64638,Brain Bots,match,6,2026-11-21 10:05:00-08:00,Blue Table,10,True
+312,64638,Brain Bots,match,11,2026-11-21 11:10:00-08:00,Blue Table,10,False
+312,64638,Brain Bots,match,27,2026-11-21 14:55:00-08:00,Red Table,10,False
+312,64638,Brain Bots,match,35,2026-11-21 16:25:00-08:00,Red Table,10,False
+312,66137,Robo Pets - SBR,match,7,2026-11-21 10:20:00-08:00,Red Table,10,True
+312,66137,Robo Pets - SBR,match,17,2026-11-21 13:00:00-08:00,Blue Table,10,False
+312,66137,Robo Pets - SBR,match,24,2026-11-21 14:25:00-08:00,Blue Table,10,False
+312,66137,Robo Pets - SBR,match,31,2026-11-21 15:45:00-08:00,Red Table,10,False
+312,70221,Hydrobots - SBR,match,4,2026-11-21 09:45:00-08:00,Red Table,10,True
+312,70221,Hydrobots - SBR,match,10,2026-11-21 11:00:00-08:00,Blue Table,10,False
+312,70221,Hydrobots - SBR,match,27,2026-11-21 14:55:00-08:00,Blue Table,10,False
+312,70221,Hydrobots - SBR,match,34,2026-11-21 16:15:00-08:00,Red Table,10,False
+312,71232,Aura100%,match,2,2026-11-21 09:20:00-08:00,Blue Table,10,True
+312,71232,Aura100%,match,15,2026-11-21 11:55:00-08:00,Red Table,10,False
+312,71232,Aura100%,match,22,2026-11-21 14:00:00-08:00,Blue Table,10,False
+312,71232,Aura100%,match,30,2026-11-21 15:35:00-08:00,Red Table,10,False
+312,71598,Bobstormers,match,9,2026-11-21 10:40:00-08:00,Blue Table,10,True
+312,71598,Bobstormers,match,18,2026-11-21 13:10:00-08:00,Blue Table,10,False
+312,71598,Bobstormers,match,24,2026-11-21 14:25:00-08:00,Red Table,10,False
+312,71598,Bobstormers,match,32,2026-11-21 15:55:00-08:00,Red Table,10,False
+312,72207,Digital Circuits,match,3,2026-11-21 09:30:00-08:00,Blue Table,10,True
+312,72207,Digital Circuits,match,14,2026-11-21 11:45:00-08:00,Blue Table,10,False
+312,72207,Digital Circuits,match,21,2026-11-21 13:50:00-08:00,Red Table,10,False
+312,72207,Digital Circuits,match,29,2026-11-21 15:25:00-08:00,Red Table,10,False
+312,72371,Blue Macaws - SBR,match,1,2026-11-21 09:10:00-08:00,Red Table,10,True
+312,72371,Blue Macaws - SBR,match,15,2026-11-21 11:55:00-08:00,Blue Table,10,False
+312,72371,Blue Macaws - SBR,match,21,2026-11-21 13:50:00-08:00,Blue Table,10,False
+312,72371,Blue Macaws - SBR,match,28,2026-11-21 15:15:00-08:00,Red Table,10,False
+312,72379,Bamboo Bots - SBR,match,6,2026-11-21 10:05:00-08:00,Red Table,10,True
+312,72379,Bamboo Bots - SBR,match,12,2026-11-21 11:20:00-08:00,Blue Table,10,False
+312,72379,Bamboo Bots - SBR,match,19,2026-11-21 13:30:00-08:00,Red Table,10,False
+312,72379,Bamboo Bots - SBR,match,34,2026-11-21 16:15:00-08:00,Blue Table,10,False
+312,72979,Space Invaders,match,8,2026-11-21 10:30:00-08:00,Blue Table,10,True
+312,72979,Space Invaders,match,18,2026-11-21 13:10:00-08:00,Red Table,10,False
+312,72979,Space Invaders,match,25,2026-11-21 14:35:00-08:00,Blue Table,10,False
+312,72979,Space Invaders,match,33,2026-11-21 16:05:00-08:00,Red Table,10,False
+312,73059,Robotic Chicken,match,5,2026-11-21 09:55:00-08:00,Red Table,10,True
+312,73059,Robotic Chicken,match,12,2026-11-21 11:20:00-08:00,Red Table,10,False
+312,73059,Robotic Chicken,match,20,2026-11-21 13:40:00-08:00,Blue Table,10,False
+312,73059,Robotic Chicken,match,35,2026-11-21 16:25:00-08:00,Blue Table,10,False
+312,75135,Robotic Dragons - SBR,match,9,2026-11-21 10:40:00-08:00,Red Table,10,True
+312,75135,Robotic Dragons - SBR,match,13,2026-11-21 11:35:00-08:00,Blue Table,10,False
+312,75135,Robotic Dragons - SBR,match,25,2026-11-21 14:35:00-08:00,Red Table,10,False
+312,75135,Robotic Dragons - SBR,match,31,2026-11-21 15:45:00-08:00,Blue Table,10,False
+312,75632,F1FIFA,match,2,2026-11-21 09:20:00-08:00,Red Table,10,True
+312,75632,F1FIFA,match,16,2026-11-21 12:05:00-08:00,Red Table,10,False
+312,75632,F1FIFA,match,23,2026-11-21 14:10:00-08:00,Blue Table,10,False
+312,75632,F1FIFA,match,29,2026-11-21 15:25:00-08:00,Blue Table,10,False
+312,76167,THE Bots,match,1,2026-11-21 09:10:00-08:00,Blue Table,10,True
+312,76167,THE Bots,match,17,2026-11-21 13:00:00-08:00,Red Table,10,False
+312,76167,THE Bots,match,23,2026-11-21 14:10:00-08:00,Red Table,10,False
+312,76167,THE Bots,match,30,2026-11-21 15:35:00-08:00,Blue Table,10,False
+312,76308,Eco Explorers,match,5,2026-11-21 09:55:00-08:00,Blue Table,10,True
+312,76308,Eco Explorers,match,10,2026-11-21 11:00:00-08:00,Red Table,10,False
+312,76308,Eco Explorers,match,19,2026-11-21 13:30:00-08:00,Blue Table,10,False
+312,76308,Eco Explorers,match,36,2026-11-21 16:35:00-08:00,Red Table,10,False
+313,60502,CodeBreakerz,match,3,2026-11-14 09:30:00-08:00,Red Table,10,True
+313,60502,CodeBreakerz,match,16,2026-11-14 12:05:00-08:00,Blue Table,10,False
+313,60502,CodeBreakerz,match,22,2026-11-14 14:00:00-08:00,Red Table,10,False
+313,60502,CodeBreakerz,match,28,2026-11-14 15:15:00-08:00,Blue Table,10,False
+313,60514,CodeMasterz,match,8,2026-11-14 10:30:00-08:00,Red Table,10,True
+313,60514,CodeMasterz,match,14,2026-11-14 11:45:00-08:00,Red Table,10,False
+313,60514,CodeMasterz,match,26,2026-11-14 14:45:00-08:00,Blue Table,10,False
+313,60514,CodeMasterz,match,32,2026-11-14 15:55:00-08:00,Blue Table,10,False
+313,65685,Existential BREAD (65685),match,7,2026-11-14 10:20:00-08:00,Red Table,10,True
+313,65685,Existential BREAD (65685),match,17,2026-11-14 13:00:00-08:00,Blue Table,10,False
+313,65685,Existential BREAD (65685),match,24,2026-11-14 14:25:00-08:00,Blue Table,10,False
+313,65685,Existential BREAD (65685),match,31,2026-11-14 15:45:00-08:00,Red Table,10,False
+313,66163,Dino Nuggets (Ketchup),match,1,2026-11-14 09:10:00-08:00,Red Table,10,True
+313,66163,Dino Nuggets (Ketchup),match,15,2026-11-14 11:55:00-08:00,Blue Table,10,False
+313,66163,Dino Nuggets (Ketchup),match,21,2026-11-14 13:50:00-08:00,Blue Table,10,False
+313,66163,Dino Nuggets (Ketchup),match,28,2026-11-14 15:15:00-08:00,Red Table,10,False
+313,66756,Cryptobots,match,2,2026-11-14 09:20:00-08:00,Red Table,10,True
+313,66756,Cryptobots,match,16,2026-11-14 12:05:00-08:00,Red Table,10,False
+313,66756,Cryptobots,match,23,2026-11-14 14:10:00-08:00,Blue Table,10,False
+313,66756,Cryptobots,match,29,2026-11-14 15:25:00-08:00,Blue Table,10,False
+313,69000,King Khai Robotics,match,3,2026-11-14 09:30:00-08:00,Blue Table,10,True
+313,69000,King Khai Robotics,match,14,2026-11-14 11:45:00-08:00,Blue Table,10,False
+313,69000,King Khai Robotics,match,21,2026-11-14 13:50:00-08:00,Red Table,10,False
+313,69000,King Khai Robotics,match,29,2026-11-14 15:25:00-08:00,Red Table,10,False
+313,69015,Quantum Tacocats,match,5,2026-11-14 09:55:00-08:00,Red Table,10,True
+313,69015,Quantum Tacocats,match,12,2026-11-14 11:20:00-08:00,Red Table,10,False
+313,69015,Quantum Tacocats,match,20,2026-11-14 13:40:00-08:00,Blue Table,10,False
+313,69015,Quantum Tacocats,match,35,2026-11-14 16:25:00-08:00,Blue Table,10,False
+313,71748,Volt Vipers,match,6,2026-11-14 10:05:00-08:00,Blue Table,10,True
+313,71748,Volt Vipers,match,11,2026-11-14 11:10:00-08:00,Blue Table,10,False
+313,71748,Volt Vipers,match,27,2026-11-14 14:55:00-08:00,Red Table,10,False
+313,71748,Volt Vipers,match,35,2026-11-14 16:25:00-08:00,Red Table,10,False
+313,72257,Lego Benders,match,6,2026-11-14 10:05:00-08:00,Red Table,10,True
+313,72257,Lego Benders,match,12,2026-11-14 11:20:00-08:00,Blue Table,10,False
+313,72257,Lego Benders,match,19,2026-11-14 13:30:00-08:00,Red Table,10,False
+313,72257,Lego Benders,match,34,2026-11-14 16:15:00-08:00,Blue Table,10,False
+313,72884,FLL-C 72884 Cyber Cookies,match,1,2026-11-14 09:10:00-08:00,Blue Table,10,True
+313,72884,FLL-C 72884 Cyber Cookies,match,17,2026-11-14 13:00:00-08:00,Red Table,10,False
+313,72884,FLL-C 72884 Cyber Cookies,match,23,2026-11-14 14:10:00-08:00,Red Table,10,False
+313,72884,FLL-C 72884 Cyber Cookies,match,30,2026-11-14 15:35:00-08:00,Blue Table,10,False
+313,73516,Dino Nuggets (BBQ),match,2,2026-11-14 09:20:00-08:00,Blue Table,10,True
+313,73516,Dino Nuggets (BBQ),match,15,2026-11-14 11:55:00-08:00,Red Table,10,False
+313,73516,Dino Nuggets (BBQ),match,22,2026-11-14 14:00:00-08:00,Blue Table,10,False
+313,73516,Dino Nuggets (BBQ),match,30,2026-11-14 15:35:00-08:00,Red Table,10,False
+313,74260,EcoSpark,match,7,2026-11-14 10:20:00-08:00,Blue Table,10,True
+313,74260,EcoSpark,match,13,2026-11-14 11:35:00-08:00,Red Table,10,False
+313,74260,EcoSpark,match,26,2026-11-14 14:45:00-08:00,Red Table,10,False
+313,74260,EcoSpark,match,33,2026-11-14 16:05:00-08:00,Blue Table,10,False
+313,75064,Dolphin1,match,5,2026-11-14 09:55:00-08:00,Blue Table,10,True
+313,75064,Dolphin1,match,10,2026-11-14 11:00:00-08:00,Red Table,10,False
+313,75064,Dolphin1,match,19,2026-11-14 13:30:00-08:00,Blue Table,10,False
+313,75064,Dolphin1,match,36,2026-11-14 16:35:00-08:00,Red Table,10,False
+313,75563,Team AVA,match,9,2026-11-14 10:40:00-08:00,Blue Table,10,True
+313,75563,Team AVA,match,18,2026-11-14 13:10:00-08:00,Blue Table,10,False
+313,75563,Team AVA,match,24,2026-11-14 14:25:00-08:00,Red Table,10,False
+313,75563,Team AVA,match,32,2026-11-14 15:55:00-08:00,Red Table,10,False
+313,75758,Gryffindor Lions,match,4,2026-11-14 09:45:00-08:00,Blue Table,10,True
+313,75758,Gryffindor Lions,match,11,2026-11-14 11:10:00-08:00,Red Table,10,False
+313,75758,Gryffindor Lions,match,20,2026-11-14 13:40:00-08:00,Red Table,10,False
+313,75758,Gryffindor Lions,match,36,2026-11-14 16:35:00-08:00,Blue Table,10,False
+313,75957,PieceGalore,match,9,2026-11-14 10:40:00-08:00,Red Table,10,True
+313,75957,PieceGalore,match,13,2026-11-14 11:35:00-08:00,Blue Table,10,False
+313,75957,PieceGalore,match,25,2026-11-14 14:35:00-08:00,Red Table,10,False
+313,75957,PieceGalore,match,31,2026-11-14 15:45:00-08:00,Blue Table,10,False
+313,76254,Chocolate Frogs,match,4,2026-11-14 09:45:00-08:00,Red Table,10,True
+313,76254,Chocolate Frogs,match,10,2026-11-14 11:00:00-08:00,Blue Table,10,False
+313,76254,Chocolate Frogs,match,27,2026-11-14 14:55:00-08:00,Blue Table,10,False
+313,76254,Chocolate Frogs,match,34,2026-11-14 16:15:00-08:00,Red Table,10,False
+313,77089,Team Ocean Reef,match,8,2026-11-14 10:30:00-08:00,Blue Table,10,True
+313,77089,Team Ocean Reef,match,18,2026-11-14 13:10:00-08:00,Red Table,10,False
+313,77089,Team Ocean Reef,match,25,2026-11-14 14:35:00-08:00,Blue Table,10,False
+313,77089,Team Ocean Reef,match,33,2026-11-14 16:05:00-08:00,Red Table,10,False
+314,4506,Techno Cavs,match,3,2026-11-15 09:20:00-08:00,BLUE TABLE B,10,True
+314,4506,Techno Cavs,match,15,2026-11-15 11:45:00-08:00,BLUE TABLE B,10,False
+314,4506,Techno Cavs,match,19,2026-11-15 13:25:00-08:00,RED TABLE A,10,False
+314,4506,Techno Cavs,match,26,2026-11-15 14:55:00-08:00,RED TABLE A,10,False
+314,52305,Master Oogway,match,7,2026-11-15 10:05:00-08:00,BLUE TABLE B,10,True
+314,52305,Master Oogway,match,13,2026-11-15 11:25:00-08:00,RED TABLE A,10,False
+314,52305,Master Oogway,match,18,2026-11-15 13:15:00-08:00,BLUE TABLE B,10,False
+314,52305,Master Oogway,match,30,2026-11-15 15:35:00-08:00,BLUE TABLE B,10,False
+314,60507,Team Prime,match,6,2026-11-15 09:55:00-08:00,BLUE TABLE B,10,True
+314,60507,Team Prime,match,9,2026-11-15 10:40:00-08:00,RED TABLE A,10,False
+314,60507,Team Prime,match,22,2026-11-15 14:00:00-08:00,RED TABLE A,10,False
+314,60507,Team Prime,match,29,2026-11-15 15:25:00-08:00,BLUE TABLE B,10,False
+314,61351,RRR Rockets,match,1,2026-11-15 09:00:00-08:00,RED TABLE A,10,True
+314,61351,RRR Rockets,match,14,2026-11-15 11:35:00-08:00,BLUE TABLE B,10,False
+314,61351,RRR Rockets,match,19,2026-11-15 13:25:00-08:00,BLUE TABLE B,10,False
+314,61351,RRR Rockets,match,25,2026-11-15 14:45:00-08:00,RED TABLE A,10,False
+314,64898,Circuit Breakers,match,4,2026-11-15 09:30:00-08:00,BLUE TABLE B,10,True
+314,64898,Circuit Breakers,match,11,2026-11-15 11:00:00-08:00,BLUE TABLE B,10,False
+314,64898,Circuit Breakers,match,24,2026-11-15 14:20:00-08:00,RED TABLE A,10,False
+314,64898,Circuit Breakers,match,29,2026-11-15 15:25:00-08:00,RED TABLE A,10,False
+314,66342,CheddarRaptors,match,3,2026-11-15 09:20:00-08:00,RED TABLE A,10,True
+314,66342,CheddarRaptors,match,16,2026-11-15 11:55:00-08:00,BLUE TABLE B,10,False
+314,66342,CheddarRaptors,match,20,2026-11-15 13:35:00-08:00,RED TABLE A,10,False
+314,66342,CheddarRaptors,match,28,2026-11-15 15:15:00-08:00,BLUE TABLE B,10,False
+314,67074,Rad_Robos,match,5,2026-11-15 09:45:00-08:00,BLUE TABLE B,10,True
+314,67074,Rad_Robos,match,10,2026-11-15 10:50:00-08:00,RED TABLE A,10,False
+314,67074,Rad_Robos,match,23,2026-11-15 14:10:00-08:00,BLUE TABLE B,10,False
+314,67074,Rad_Robos,match,30,2026-11-15 15:35:00-08:00,RED TABLE A,10,False
+314,72683,Team Samurai,match,2,2026-11-15 09:10:00-08:00,RED TABLE A,10,True
+314,72683,Team Samurai,match,16,2026-11-15 11:55:00-08:00,RED TABLE A,10,False
+314,72683,Team Samurai,match,21,2026-11-15 13:50:00-08:00,BLUE TABLE B,10,False
+314,72683,Team Samurai,match,26,2026-11-15 14:55:00-08:00,BLUE TABLE B,10,False
+314,72699,Fantastic Four,match,6,2026-11-15 09:55:00-08:00,RED TABLE A,10,True
+314,72699,Fantastic Four,match,13,2026-11-15 11:25:00-08:00,BLUE TABLE B,10,False
+314,72699,Fantastic Four,match,23,2026-11-15 14:10:00-08:00,RED TABLE A,10,False
+314,72699,Fantastic Four,match,31,2026-11-15 15:45:00-08:00,BLUE TABLE B,10,False
+314,73742,Sphere Scavengers,match,7,2026-11-15 10:05:00-08:00,RED TABLE A,10,True
+314,73742,Sphere Scavengers,match,11,2026-11-15 11:00:00-08:00,RED TABLE A,10,False
+314,73742,Sphere Scavengers,match,17,2026-11-15 13:05:00-08:00,BLUE TABLE B,10,False
+314,73742,Sphere Scavengers,match,32,2026-11-15 15:55:00-08:00,RED TABLE A,10,False
+314,75631,Master Oogway,match,2,2026-11-15 09:10:00-08:00,BLUE TABLE B,10,True
+314,75631,Master Oogway,match,14,2026-11-15 11:35:00-08:00,RED TABLE A,10,False
+314,75631,Master Oogway,match,20,2026-11-15 13:35:00-08:00,BLUE TABLE B,10,False
+314,75631,Master Oogway,match,27,2026-11-15 15:05:00-08:00,RED TABLE A,10,False
+314,75809,CyberBots,match,1,2026-11-15 09:00:00-08:00,BLUE TABLE B,10,True
+314,75809,CyberBots,match,15,2026-11-15 11:45:00-08:00,RED TABLE A,10,False
+314,75809,CyberBots,match,21,2026-11-15 13:50:00-08:00,RED TABLE A,10,False
+314,75809,CyberBots,match,27,2026-11-15 15:05:00-08:00,BLUE TABLE B,10,False
+314,75874,ABotTime,match,4,2026-11-15 09:30:00-08:00,RED TABLE A,10,True
+314,75874,ABotTime,match,10,2026-11-15 10:50:00-08:00,BLUE TABLE B,10,False
+314,75874,ABotTime,match,22,2026-11-15 14:00:00-08:00,BLUE TABLE B,10,False
+314,75874,ABotTime,match,28,2026-11-15 15:15:00-08:00,RED TABLE A,10,False
+314,75882,Rainforest Rangers,match,5,2026-11-15 09:45:00-08:00,RED TABLE A,10,True
+314,75882,Rainforest Rangers,match,12,2026-11-15 11:10:00-08:00,RED TABLE A,10,False
+314,75882,Rainforest Rangers,match,24,2026-11-15 14:20:00-08:00,BLUE TABLE B,10,False
+314,75882,Rainforest Rangers,match,32,2026-11-15 15:55:00-08:00,BLUE TABLE B,10,False
+314,76170,Rocking Creators,match,8,2026-11-15 10:15:00-08:00,BLUE TABLE B,10,True
+314,76170,Rocking Creators,match,12,2026-11-15 11:10:00-08:00,BLUE TABLE B,10,False
+314,76170,Rocking Creators,match,18,2026-11-15 13:15:00-08:00,RED TABLE A,10,False
+314,76170,Rocking Creators,match,31,2026-11-15 15:45:00-08:00,RED TABLE A,10,False

@@ -6,7 +6,7 @@
   "program_abbreviation": "fll68",
   "description": "",
   "capacity": 12,
-  "total_registered": 10,
+  "total_registered": 11,
   "level": {
     "id": 173,
     "name": "NorCal FLL Future 6-8 Edition 2026 Event Level",
@@ -19,21 +19,253 @@
     "standard_model": true,
     "season": 115
   },
-  "event_status": "open",
-  "event_status_display": "Open",
-  "status_v2": "open",
+  "event_status": "closed",
+  "event_status_display": "Closed",
+  "status_v2": "closed",
   "event_day_phase": "check_in",
   "get_event_day_phase_display": "Check-in / Pre-start",
-  "registered": 10,
+  "registered": 11,
   "total_reserved": 0,
   "start_time": "2026-11-21T08:00:00-08:00",
   "end_time": "2026-11-21T18:00:00-08:00",
   "all_details": [],
   "downloads": [],
   "web_links": [],
-  "agenda_group": null,
+  "agenda_group": 121,
   "agenda_items": [],
-  "public_agenda_items": [],
+  "public_agenda_items": [
+    {
+      "id": 4350,
+      "title": "Doors open for key volunteers",
+      "description": "TD, JA, HR, Pit Admin, and Check-in folks",
+      "start_time": "07:30:00",
+      "end_time": "07:55:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4351,
+      "title": "Lead Coach - Check-in Team & Team Setup Pit Area",
+      "description": "Must show a copy of the current FIRST Team Roster for check-in; Person checking in the team must be an Adult listed on the roster (with a completed online consent and release waiver).   After checking in the team,  this adult will help the team get their pit area all setup.  Typically this is one of the two Lead Coaches for the team.   It is not the same person that is attending the Coaches Meeting.",
+      "start_time": "08:00:00",
+      "end_time": "08:30:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4352,
+      "title": "Coaches Meeting",
+      "description": "A 2nd Adult from each team will meet with the Tournament Director, Judge Advisor and Head Referee.  The Judge Advisor will cover any Judging questions.The Head Referee will answer Robot Game questions.  The Tournament Director go through any site specific announcement or reminders.  Typically this is one of the Lead Coaches but is not the same person as checking in the team.  This adult does not need to be listed on the FIRST Team Roster.",
+      "start_time": "08:15:00",
+      "end_time": "08:40:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4353,
+      "title": "Referee Volunteers Arrive",
+      "description": "Game Referees must be in place by this time.   If possible they are welcome to attend the Coaches Meeting   (but then should arrive earlier)",
+      "start_time": "08:30:00",
+      "end_time": "08:45:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4354,
+      "title": "Opening Ceremony",
+      "description": "All attend",
+      "start_time": "08:45:00",
+      "end_time": "09:00:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4355,
+      "title": "Judge Volunteers Arrive",
+      "description": "Judges must have arrived by this time at the latest.",
+      "start_time": "09:00:00",
+      "end_time": "09:15:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4356,
+      "title": "Pits Open to Public",
+      "description": "",
+      "start_time": "09:00:00",
+      "end_time": "16:00:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4357,
+      "title": "Practice Round - All Teams Networking Session",
+      "description": "The event is expected to give teams 10 minutes for each game round to work with their partner team on game strategy before their match.   This is the networking (sync) session for the Practice Matches  [Matches 1 - 3]",
+      "start_time": "09:10:00",
+      "end_time": "09:20:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4358,
+      "title": "Practice Round - Extra Networking Session",
+      "description": "This extra networking session is for the 2 teams where one of the teams is a surrogate (so they have 2 teams that they need to arrange strategy with)",
+      "start_time": "09:25:00",
+      "end_time": "09:35:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4359,
+      "title": "Robot Game Matches & Judging",
+      "description": "",
+      "start_time": "09:30:00",
+      "end_time": "16:05:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4360,
+      "title": "Round 1 - All Teams Networking Session",
+      "description": "The event is expected to give teams 10 minutes for each game round to work with their partner team on game strategy before their match.   This is the networking (sync) session for the Round 1 Matches  [Matches 4 - 6]",
+      "start_time": "10:40:00",
+      "end_time": "10:50:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4361,
+      "title": "Round 1 - Extra Networking Session",
+      "description": "This extra networking session is for the 2 teams where one of the teams is a surrogate (so they have 2 teams that they need to arrange strategy with)",
+      "start_time": "10:55:00",
+      "end_time": "11:05:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4362,
+      "title": "Lunch Break",
+      "description": "",
+      "start_time": "12:15:00",
+      "end_time": "12:55:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4363,
+      "title": "Round 2 - All Teams Networking Session",
+      "description": "The event is expected to give teams 10 minutes for each game round to work with their partner team on game strategy before their match.   This is the networking (sync) session for the Round 2 Matches  [Matches 7 - 9]",
+      "start_time": "13:00:00",
+      "end_time": "13:10:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4364,
+      "title": "Round 2 - Extra Networking Session",
+      "description": "This extra networking session is for the 2 teams where one of the teams is a surrogate (so they have 2 teams that they need to arrange strategy with)",
+      "start_time": "13:25:00",
+      "end_time": "13:35:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4365,
+      "title": "Round 3 - All Teams Networking Session",
+      "description": "The event is expected to give teams 10 minutes for each game round to work with their partner team on game strategy before their match.   This is the networking (sync) session for the Round 3 Matches  [Matches 10 - 12]",
+      "start_time": "14:45:00",
+      "end_time": "14:55:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4366,
+      "title": "Round 3 - Extra Networking Session",
+      "description": "This extra networking session is for the 2 teams where one of the teams is a surrogate (so they have 2 teams that they need to arrange strategy with)",
+      "start_time": "15:00:00",
+      "end_time": "15:10:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4367,
+      "title": "Pit Cleanup / Tear Down",
+      "description": "Teams should pick up belongings and clean up their pit area.",
+      "start_time": "16:15:00",
+      "end_time": "16:30:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4368,
+      "title": "Host Fun Activity  (TBA)",
+      "description": "Watch for announcements of what fun activities that the tournament has planned.  Note that this time may be shortened if the judges finish their deliberations quickly",
+      "start_time": "16:30:00",
+      "end_time": "17:00:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4369,
+      "title": "Closing Ceremony",
+      "description": "All attend -  Each team will receive their team participation pin in closing ceremony.   Note this could be earlier than the posted time if the Judges finish their decisions earlier than plan",
+      "start_time": "17:00:00",
+      "end_time": "17:15:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    },
+    {
+      "id": 4370,
+      "title": "Award Ceremony",
+      "description": "All attend -  note this could be earlier than the posted time if the Judges finish their decisions earlier than plan",
+      "start_time": "17:15:00",
+      "end_time": "17:45:00",
+      "location": "",
+      "display_activities": false,
+      "category": null,
+      "category_display": null
+    }
+  ],
   "venue": {
     "name": "St. Ignatius College Prep",
     "city": "San Francisco",
@@ -45,8 +277,8 @@
   "website_uri": "/en/event/316/",
   "volunteer_website": "https://mylumi.playingatlearning.org/en/event/316/#volunteer",
   "team_stats": {
-    "teams": 10,
-    "students": 59,
+    "teams": 11,
+    "students": 68,
     "cities": [
       "san ramon",
       "pleasanton",
@@ -57,9 +289,10 @@
       "milpitas",
       "san francisco"
     ],
-    "rookies": 10
+    "rookies": 11
   },
   "event_day_visible": false,
+  "event_in_progress": false,
   "season_public": {
     "id": 115,
     "info": {
