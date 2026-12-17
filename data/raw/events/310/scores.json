@@ -2,347 +2,327 @@
   "status": "ok",
   "scores": [
     {
-      "ranking": "",
-      "number": 4416,
-      "name": "F1L Racers",
-      "judging_lane_name": "Green Pod 3",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 58666,
-      "name": "Allstars Jaguars",
-      "judging_lane_name": "Red Pod 2",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
+      "ranking": 1,
       "number": 60085,
       "name": "Lego Artisans",
       "judging_lane_name": "Yellow Pod 1",
-      "highest": 0,
-      "highest_display": 0,
+      "highest": 460,
+      "highest_display": 460,
       "rounds": [
-        "",
-        "",
-        ""
+        460,
+        415,
+        410
       ],
-      "has_scores": false,
+      "has_scores": true,
       "rounds_sorted": [
-        0,
-        0,
-        0
+        460,
+        415,
+        410
       ],
-      "ordinal": ""
+      "ordinal": "1st"
     },
     {
-      "ranking": "",
+      "ranking": 2,
       "number": 65020,
       "name": "The Golden Huskies",
       "judging_lane_name": "Green Pod 3",
-      "highest": 0,
-      "highest_display": 0,
+      "highest": 410,
+      "highest_display": 410,
       "rounds": [
-        "",
-        "",
-        ""
+        370,
+        410,
+        325
       ],
-      "has_scores": false,
+      "has_scores": true,
       "rounds_sorted": [
-        0,
-        0,
-        0
+        410,
+        370,
+        325
       ],
-      "ordinal": ""
+      "ordinal": "2nd"
     },
     {
-      "ranking": "",
-      "number": 68575,
-      "name": "Titan-Botics",
-      "judging_lane_name": "Red Pod 2",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 70148,
-      "name": "TerraKnights",
-      "judging_lane_name": "Yellow Pod 1",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 71606,
-      "name": "Lego Legends",
-      "judging_lane_name": "Green Pod 3",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 72540,
-      "name": "Brickers",
-      "judging_lane_name": "Yellow Pod 1",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
+      "ranking": 3,
       "number": 72906,
       "name": "Argo Leafy Cats",
       "judging_lane_name": "Yellow Pod 1",
-      "highest": 0,
-      "highest_display": 0,
+      "highest": 360,
+      "highest_display": 360,
       "rounds": [
-        "",
-        "",
-        ""
+        360,
+        330,
+        300
       ],
-      "has_scores": false,
+      "has_scores": true,
       "rounds_sorted": [
-        0,
-        0,
-        0
+        360,
+        330,
+        300
       ],
-      "ordinal": ""
+      "ordinal": "3rd"
     },
     {
-      "ranking": "",
-      "number": 72908,
-      "name": "Argo RAD 2.0",
-      "judging_lane_name": "Red Pod 2",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 73068,
-      "name": "Tracy Tech Titans",
-      "judging_lane_name": "Red Pod 2",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 75933,
-      "name": "The Square Roots",
-      "judging_lane_name": "Yellow Pod 1",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 76109,
-      "name": "Battle Bots",
-      "judging_lane_name": "Red Pod 2",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 76187,
-      "name": "TechnoElite",
-      "judging_lane_name": "Green Pod 3",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 76237,
-      "name": "PentaBotz1",
-      "judging_lane_name": "Yellow Pod 1",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
+      "ranking": 4,
       "number": 76717,
       "name": "Sapphire",
       "judging_lane_name": "Red Pod 2",
-      "highest": 0,
-      "highest_display": 0,
+      "highest": 350,
+      "highest_display": 350,
       "rounds": [
-        "",
-        "",
-        ""
+        350,
+        255,
+        285
       ],
-      "has_scores": false,
+      "has_scores": true,
       "rounds_sorted": [
-        0,
-        0,
-        0
+        350,
+        285,
+        255
       ],
-      "ordinal": ""
+      "ordinal": "4th"
     },
     {
-      "ranking": "",
+      "ranking": 5,
+      "number": 72540,
+      "name": "Brickers",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 340,
+      "highest_display": 340,
+      "rounds": [
+        320,
+        340,
+        340
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        340,
+        340,
+        320
+      ],
+      "ordinal": "5th"
+    },
+    {
+      "ranking": 6,
+      "number": 68575,
+      "name": "Titan-Botics",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 330,
+      "highest_display": 330,
+      "rounds": [
+        330,
+        330,
+        310
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        330,
+        330,
+        310
+      ],
+      "ordinal": "6th"
+    },
+    {
+      "ranking": 7,
+      "number": 76109,
+      "name": "Battle Bots",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 320,
+      "highest_display": 320,
+      "rounds": [
+        215,
+        315,
+        320
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        320,
+        315,
+        215
+      ],
+      "ordinal": "7th"
+    },
+    {
+      "ranking": 8,
       "number": 77156,
       "name": "Gear Grinders",
       "judging_lane_name": "Green Pod 3",
-      "highest": 0,
-      "highest_display": 0,
+      "highest": 320,
+      "highest_display": 320,
       "rounds": [
-        "",
-        "",
-        ""
+        245,
+        320,
+        295
       ],
-      "has_scores": false,
+      "has_scores": true,
       "rounds_sorted": [
-        0,
-        0,
-        0
+        320,
+        295,
+        245
       ],
-      "ordinal": ""
+      "ordinal": "8th"
+    },
+    {
+      "ranking": 9,
+      "number": 72908,
+      "name": "Argo RAD 2.0",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 320,
+      "highest_display": 320,
+      "rounds": [
+        320,
+        235,
+        230
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        320,
+        235,
+        230
+      ],
+      "ordinal": "9th"
+    },
+    {
+      "ranking": 10,
+      "number": 70148,
+      "name": "TerraKnights",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 310,
+      "highest_display": 310,
+      "rounds": [
+        310,
+        175,
+        250
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        310,
+        250,
+        175
+      ],
+      "ordinal": "10th"
+    },
+    {
+      "ranking": 11,
+      "number": 71606,
+      "name": "Lego Legends",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 305,
+      "highest_display": 305,
+      "rounds": [
+        225,
+        305,
+        300
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        305,
+        300,
+        225
+      ],
+      "ordinal": "11th"
+    },
+    {
+      "ranking": 12,
+      "number": 75933,
+      "name": "The Square Roots",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 280,
+      "highest_display": 280,
+      "rounds": [
+        280,
+        215,
+        230
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        280,
+        230,
+        215
+      ],
+      "ordinal": "12th"
+    },
+    {
+      "ranking": 13,
+      "number": 73068,
+      "name": "Tracy Tech Titans",
+      "judging_lane_name": "Red Pod 2",
+      "highest": 280,
+      "highest_display": 280,
+      "rounds": [
+        220,
+        205,
+        280
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        280,
+        220,
+        205
+      ],
+      "ordinal": "13th"
+    },
+    {
+      "ranking": 14,
+      "number": 76187,
+      "name": "TechnoElite",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 250,
+      "highest_display": 250,
+      "rounds": [
+        155,
+        145,
+        250
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        250,
+        155,
+        145
+      ],
+      "ordinal": "14th"
+    },
+    {
+      "ranking": 15,
+      "number": 76237,
+      "name": "PentaBotz1",
+      "judging_lane_name": "Yellow Pod 1",
+      "highest": 215,
+      "highest_display": 215,
+      "rounds": [
+        215,
+        145,
+        150
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        215,
+        150,
+        145
+      ],
+      "ordinal": "15th"
+    },
+    {
+      "ranking": 16,
+      "number": 4416,
+      "name": "F1L Racers",
+      "judging_lane_name": "Green Pod 3",
+      "highest": 155,
+      "highest_display": 155,
+      "rounds": [
+        135,
+        155,
+        115
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        155,
+        135,
+        115
+      ],
+      "ordinal": "16th"
     }
   ],
   "number_of_rounds": 3,
-  "show_results": false,
+  "show_results": true,
   "show_gp": false
 }

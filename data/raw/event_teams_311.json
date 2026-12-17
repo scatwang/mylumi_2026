@@ -1,6 +1,6 @@
 {
   "event_id": 311,
-  "event_name": "2026 NorCal FLL Challenge BIOGLOW QT - Girl Scouts at EPA Center, East Palo Alto",
+  "event_name": "2026 Girl Scouts at EPA Center",
   "count": 12,
   "teams": [
     {
@@ -24,7 +24,7 @@
         "city": "San Jose",
         "org_name": "Family/Community"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -48,7 +48,7 @@
         "city": "Cupertino",
         "org_name": "Leadways School"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -84,7 +84,7 @@
         "city": "Mountain View",
         "org_name": "Family/Community"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -144,7 +144,7 @@
         "city": "SAN JOSE",
         "org_name": "Family/Community"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     }
   ]

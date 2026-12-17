@@ -194,7 +194,7 @@
       },
       {
         "number": 66137,
-        "name": "Robo Pets - SBR",
+        "name": "BioBots - SBR",
         "matches": [
           {
             "number": 7,
@@ -698,7 +698,7 @@
       },
       {
         "number": 76308,
-        "name": "Eco Explorers",
+        "name": "The Banana Bunch!",
         "matches": [
           {
             "number": 5,
@@ -879,7 +879,7 @@
         "length": 10,
         "tables": [
           "#73059 - Robotic Chicken",
-          "#76308 - Eco Explorers"
+          "#76308 - The Banana Bunch!"
         ],
         "round": "P",
         "practice": true
@@ -900,7 +900,7 @@
         "start_time": "2026-11-21 10:20:00-08:00",
         "length": 10,
         "tables": [
-          "#66137 - Robo Pets - SBR",
+          "#66137 - BioBots - SBR",
           "#7052 - BioBees"
         ],
         "round": "P",
@@ -933,7 +933,7 @@
         "start_time": "2026-11-21 11:00:00-08:00",
         "length": 10,
         "tables": [
-          "#76308 - Eco Explorers",
+          "#76308 - The Banana Bunch!",
           "#70221 - Hydrobots - SBR"
         ],
         "round": "1",
@@ -1011,7 +1011,7 @@
         "length": 10,
         "tables": [
           "#76167 - THE Bots",
-          "#66137 - Robo Pets - SBR"
+          "#66137 - BioBots - SBR"
         ],
         "round": "1",
         "practice": false
@@ -1033,7 +1033,7 @@
         "length": 10,
         "tables": [
           "#72379 - Bamboo Bots - SBR",
-          "#76308 - Eco Explorers"
+          "#76308 - The Banana Bunch!"
         ],
         "round": "2",
         "practice": false
@@ -1088,7 +1088,7 @@
         "length": 10,
         "tables": [
           "#71598 - Bobstormers",
-          "#66137 - Robo Pets - SBR"
+          "#66137 - BioBots - SBR"
         ],
         "round": "2",
         "practice": false
@@ -1164,7 +1164,7 @@
         "start_time": "2026-11-21 15:45:00-08:00",
         "length": 10,
         "tables": [
-          "#66137 - Robo Pets - SBR",
+          "#66137 - BioBots - SBR",
           "#75135 - Robotic Dragons - SBR"
         ],
         "round": "3",
@@ -1219,7 +1219,7 @@
         "start_time": "2026-11-21 16:35:00-08:00",
         "length": 10,
         "tables": [
-          "#76308 - Eco Explorers",
+          "#76308 - The Banana Bunch!",
           ""
         ],
         "round": "3",
@@ -1234,5 +1234,23 @@
   "season_flags": {
     "is_fll_challenge": true
   },
-  "teams_with_results": []
+  "teams_with_results": [
+    2496,
+    2436,
+    2437,
+    2438,
+    2439,
+    2440,
+    2315,
+    2445,
+    2322,
+    2460,
+    2461,
+    2272,
+    2275,
+    2534,
+    2472,
+    2357,
+    2495
+  ]
 }

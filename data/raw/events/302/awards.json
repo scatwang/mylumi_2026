@@ -2,7 +2,200 @@
   "status": "ok",
   "awards": {
     "champions": [],
-    "core": [],
+    "core": [
+      {
+        "id": 824,
+        "award_type": {
+          "id": 8,
+          "name": "Coach/Mentor Award",
+          "display_name": "Coach/Mentor Award",
+          "category": "core",
+          "has_place": false,
+          "color": "info",
+          "icon": {
+            "style": "fa-duotone",
+            "name": "fa-award"
+          }
+        },
+        "number": 0,
+        "recipient_name": "David Wang",
+        "organization_name": "",
+        "city": "",
+        "state": "",
+        "event_id": 302,
+        "team": {
+          "number": 75126,
+          "name": "Cyberx Mutants",
+          "org_name": "Union City Robotics",
+          "org": {
+            "name": "Union City Robotics"
+          },
+          "city": "Union City",
+          "state": "CA"
+        },
+        "name": ""
+      },
+      {
+        "id": 825,
+        "award_type": {
+          "id": 3,
+          "name": "Core Values Award",
+          "display_name": "Core Values Award",
+          "category": "core",
+          "has_place": true,
+          "color": "danger",
+          "icon": {
+            "style": "fa-duotone",
+            "name": "fa-trophy"
+          }
+        },
+        "number": 0,
+        "recipient_name": "",
+        "organization_name": "",
+        "city": "",
+        "state": "",
+        "event_id": 302,
+        "team": {
+          "number": 71427,
+          "name": "Shark Masters",
+          "org_name": "Family/Community",
+          "org": {
+            "name": "Family/Community"
+          },
+          "city": "Pleasanton",
+          "state": "CA"
+        },
+        "name": ""
+      },
+      {
+        "id": 826,
+        "award_type": {
+          "id": 4,
+          "name": "Innovation Project Award",
+          "display_name": "Innovation Project Award",
+          "category": "core",
+          "has_place": true,
+          "color": "primary",
+          "icon": {
+            "style": "fa-duotone",
+            "name": "fa-trophy"
+          }
+        },
+        "number": 0,
+        "recipient_name": "",
+        "organization_name": "",
+        "city": "",
+        "state": "",
+        "event_id": 302,
+        "team": {
+          "number": 71804,
+          "name": "Astrobot",
+          "org_name": "Family/Community",
+          "org": {
+            "name": "Family/Community"
+          },
+          "city": "Mountain House",
+          "state": "CA"
+        },
+        "name": ""
+      },
+      {
+        "id": 827,
+        "award_type": {
+          "id": 5,
+          "name": "Robot Design Award",
+          "display_name": "Robot Design Award",
+          "category": "core",
+          "has_place": true,
+          "color": "success",
+          "icon": {
+            "style": "fa-duotone",
+            "name": "fa-trophy"
+          }
+        },
+        "number": 0,
+        "recipient_name": "",
+        "organization_name": "",
+        "city": "",
+        "state": "",
+        "event_id": 302,
+        "team": {
+          "number": 74706,
+          "name": "Hexa-Gears",
+          "org_name": "Family/Community",
+          "org": {
+            "name": "Family/Community"
+          },
+          "city": "Newark",
+          "state": "CA"
+        },
+        "name": ""
+      },
+      {
+        "id": 828,
+        "award_type": {
+          "id": 2,
+          "name": "Robot Performance Award",
+          "display_name": "Robot Performance Award",
+          "category": "core",
+          "has_place": true,
+          "color": "teal",
+          "icon": {
+            "style": "fa-duotone",
+            "name": "fa-trophy"
+          }
+        },
+        "number": 0,
+        "recipient_name": "",
+        "organization_name": "",
+        "city": "",
+        "state": "",
+        "event_id": 302,
+        "team": {
+          "number": 66292,
+          "name": "CookieBots",
+          "org_name": "Girl Scouts",
+          "org": {
+            "name": "Girl Scouts"
+          },
+          "city": "Danville",
+          "state": "CA"
+        },
+        "name": ""
+      },
+      {
+        "id": 829,
+        "award_type": {
+          "id": 1,
+          "name": "Champion's Award",
+          "display_name": "Champion's Award",
+          "category": "core",
+          "has_place": true,
+          "color": "purple",
+          "icon": {
+            "style": "fa-solid",
+            "name": "fa-trophy-star"
+          }
+        },
+        "number": 0,
+        "recipient_name": "",
+        "organization_name": "",
+        "city": "",
+        "state": "",
+        "event_id": 302,
+        "team": {
+          "number": 66292,
+          "name": "CookieBots",
+          "org_name": "Girl Scouts",
+          "org": {
+            "name": "Girl Scouts"
+          },
+          "city": "Danville",
+          "state": "CA"
+        },
+        "name": ""
+      }
+    ],
     "other": []
   }
 }

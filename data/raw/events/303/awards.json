@@ -2,7 +2,200 @@
   "status": "ok",
   "awards": {
     "champions": [],
-    "core": [],
+    "core": [
+      {
+        "id": 830,
+        "award_type": {
+          "id": 8,
+          "name": "Coach/Mentor Award",
+          "display_name": "Coach/Mentor Award",
+          "category": "core",
+          "has_place": false,
+          "color": "info",
+          "icon": {
+            "style": "fa-duotone",
+            "name": "fa-award"
+          }
+        },
+        "number": 0,
+        "recipient_name": "Raghar Aravindham",
+        "organization_name": "",
+        "city": "",
+        "state": "",
+        "event_id": 303,
+        "team": {
+          "number": 72684,
+          "name": "ThunderBots",
+          "org_name": "Family/Community",
+          "org": {
+            "name": "Family/Community"
+          },
+          "city": "Mountain House",
+          "state": "CA"
+        },
+        "name": ""
+      },
+      {
+        "id": 831,
+        "award_type": {
+          "id": 3,
+          "name": "Core Values Award",
+          "display_name": "Core Values Award",
+          "category": "core",
+          "has_place": true,
+          "color": "danger",
+          "icon": {
+            "style": "fa-duotone",
+            "name": "fa-trophy"
+          }
+        },
+        "number": 0,
+        "recipient_name": "",
+        "organization_name": "",
+        "city": "",
+        "state": "",
+        "event_id": 303,
+        "team": {
+          "number": 61139,
+          "name": "Lightning Squad",
+          "org_name": "Family/Community",
+          "org": {
+            "name": "Family/Community"
+          },
+          "city": "Folsom",
+          "state": "CA"
+        },
+        "name": ""
+      },
+      {
+        "id": 832,
+        "award_type": {
+          "id": 4,
+          "name": "Innovation Project Award",
+          "display_name": "Innovation Project Award",
+          "category": "core",
+          "has_place": true,
+          "color": "primary",
+          "icon": {
+            "style": "fa-duotone",
+            "name": "fa-trophy"
+          }
+        },
+        "number": 0,
+        "recipient_name": "",
+        "organization_name": "",
+        "city": "",
+        "state": "",
+        "event_id": 303,
+        "team": {
+          "number": 17494,
+          "name": "BioBots",
+          "org_name": "Cabrillo Middle School",
+          "org": {
+            "name": "Cabrillo Middle School"
+          },
+          "city": "Santa Clara",
+          "state": "CA"
+        },
+        "name": ""
+      },
+      {
+        "id": 833,
+        "award_type": {
+          "id": 5,
+          "name": "Robot Design Award",
+          "display_name": "Robot Design Award",
+          "category": "core",
+          "has_place": true,
+          "color": "success",
+          "icon": {
+            "style": "fa-duotone",
+            "name": "fa-trophy"
+          }
+        },
+        "number": 0,
+        "recipient_name": "",
+        "organization_name": "",
+        "city": "",
+        "state": "",
+        "event_id": 303,
+        "team": {
+          "number": 71252,
+          "name": "CrossWired",
+          "org_name": "Big Valley Christian",
+          "org": {
+            "name": "Big Valley Christian"
+          },
+          "city": "Modesto",
+          "state": "CA"
+        },
+        "name": ""
+      },
+      {
+        "id": 834,
+        "award_type": {
+          "id": 2,
+          "name": "Robot Performance Award",
+          "display_name": "Robot Performance Award",
+          "category": "core",
+          "has_place": true,
+          "color": "teal",
+          "icon": {
+            "style": "fa-duotone",
+            "name": "fa-trophy"
+          }
+        },
+        "number": 0,
+        "recipient_name": "",
+        "organization_name": "",
+        "city": "",
+        "state": "",
+        "event_id": 303,
+        "team": {
+          "number": 72684,
+          "name": "ThunderBots",
+          "org_name": "Family/Community",
+          "org": {
+            "name": "Family/Community"
+          },
+          "city": "Mountain House",
+          "state": "CA"
+        },
+        "name": ""
+      },
+      {
+        "id": 835,
+        "award_type": {
+          "id": 1,
+          "name": "Champion's Award",
+          "display_name": "Champion's Award",
+          "category": "core",
+          "has_place": true,
+          "color": "purple",
+          "icon": {
+            "style": "fa-solid",
+            "name": "fa-trophy-star"
+          }
+        },
+        "number": 0,
+        "recipient_name": "",
+        "organization_name": "",
+        "city": "",
+        "state": "",
+        "event_id": 303,
+        "team": {
+          "number": 68040,
+          "name": "MH Quantum",
+          "org_name": "Family/Community",
+          "org": {
+            "name": "Family/Community"
+          },
+          "city": "Mountain House",
+          "state": "CA"
+        },
+        "name": ""
+      }
+    ],
     "other": []
   }
 }

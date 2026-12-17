@@ -1,13 +1,17 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NorCal FLL 全部参赛队伍全景看板 & 统计分析 (Public Teams Analytics)</title>
-  <meta name="description" content="NorCal FIRST LEGO League 2026 全部注册队伍（Public Teams）全景看板，涵盖 519 支队伍的项目分布、合规审查漏斗、城市机构分布及交互式检索。">
+  <meta name="description"
+    content="NorCal FIRST LEGO League 2026 全部注册队伍（Public Teams）全景看板，涵盖 519 支队伍的项目分布、合规审查漏斗、城市机构分布及交互式检索。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="auth.js"></script>
   <style>
@@ -17,6 +21,7 @@
       gap: 12px;
       margin-left: 20px;
     }
+
     .nav-link {
       color: var(--text-muted);
       text-decoration: none;
@@ -27,11 +32,13 @@
       transition: all var(--transition-fast);
       background: rgba(255, 255, 255, 0.03);
     }
+
     .nav-link:hover {
       color: var(--text-main);
       border-color: var(--cyan-neon);
       background: rgba(0, 242, 254, 0.08);
     }
+
     .nav-link.active {
       color: #0a0d17;
       background: var(--cyan-neon);
@@ -55,6 +62,7 @@
       backdrop-filter: var(--glass-blur);
       box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
     }
+
     .board-filter-label {
       display: flex;
       align-items: center;
@@ -64,6 +72,7 @@
       color: var(--text-main);
       font-family: var(--font-heading);
     }
+
     .pulse-indicator {
       width: 10px;
       height: 10px;
@@ -72,15 +81,27 @@
       box-shadow: 0 0 10px var(--cyan-neon);
       animation: pulse 2s infinite;
     }
+
     @keyframes pulse {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.3); opacity: 0.6; }
+
+      0%,
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+
+      50% {
+        transform: scale(1.3);
+        opacity: 0.6;
+      }
     }
+
     .board-filter-pills {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
     }
+
     .board-pill {
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid var(--border-subtle);
@@ -95,12 +116,14 @@
       align-items: center;
       gap: 6px;
     }
+
     .board-pill:hover {
       color: var(--text-main);
       border-color: rgba(255, 255, 255, 0.3);
       background: rgba(255, 255, 255, 0.08);
       transform: translateY(-1px);
     }
+
     .board-pill.active {
       color: #0a0d17;
       background: var(--cyan-neon);
@@ -108,32 +131,38 @@
       font-weight: 700;
       box-shadow: 0 0 16px var(--cyan-glow);
     }
+
     .board-pill.highlight {
       border-color: rgba(0, 242, 254, 0.4);
       background: rgba(0, 242, 254, 0.08);
       color: #38bdf8;
     }
+
     .board-pill.highlight:hover {
       border-color: var(--cyan-neon);
       color: #fff;
     }
+
     .board-pill.highlight.active {
       color: #0a0d17;
       background: linear-gradient(135deg, #00f2fe 0%, #38bdf8 100%);
       border-color: #00f2fe;
       box-shadow: 0 0 20px rgba(0, 242, 254, 0.5);
     }
+
     .board-pill.ready-pill {
       border-color: rgba(16, 185, 129, 0.4);
       background: rgba(16, 185, 129, 0.08);
       color: #34d399;
       margin-left: auto;
     }
+
     .board-pill.ready-pill:hover {
       border-color: #10b981;
       background: rgba(16, 185, 129, 0.16);
       color: #fff;
     }
+
     .board-pill.ready-pill.active {
       color: #0a0d17;
       background: linear-gradient(135deg, #10b981 0%, #34d399 100%);
@@ -141,6 +170,7 @@
       box-shadow: 0 0 20px rgba(16, 185, 129, 0.5);
       font-weight: 700;
     }
+
     .btn-ready-toggle {
       background: rgba(16, 185, 129, 0.1);
       border: 1px solid rgba(16, 185, 129, 0.35);
@@ -155,17 +185,20 @@
       gap: 6px;
       transition: all var(--transition-fast);
     }
+
     .btn-ready-toggle:hover {
       background: rgba(16, 185, 129, 0.2);
       border-color: #10b981;
       color: #fff;
     }
+
     .btn-ready-toggle.active {
       background: #10b981;
       color: #0a0d17;
       border-color: #10b981;
       box-shadow: 0 0 14px rgba(16, 185, 129, 0.4);
     }
+
     .region-bar-item {
       cursor: pointer;
       padding: 6px 10px;
@@ -174,15 +207,18 @@
       transition: all var(--transition-fast);
       margin-bottom: 8px;
     }
+
     .region-bar-item:hover {
       background: rgba(255, 255, 255, 0.04);
       border-color: rgba(255, 255, 255, 0.15);
     }
+
     .region-bar-item.active {
       background: rgba(0, 242, 254, 0.12);
       border-color: var(--cyan-neon);
       box-shadow: 0 0 14px rgba(0, 242, 254, 0.3);
     }
+
     .btn-reset-region {
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid var(--border-subtle);
@@ -193,11 +229,13 @@
       cursor: pointer;
       transition: all var(--transition-fast);
     }
+
     .btn-reset-region:hover {
       color: var(--text-main);
       border-color: var(--cyan-neon);
       background: rgba(0, 242, 254, 0.15);
     }
+
     .board-scope-tag {
       display: inline-block;
       font-size: 0.76rem;
@@ -225,10 +263,12 @@
       box-shadow: var(--shadow-card);
       transition: transform var(--transition-smooth), border-color var(--transition-smooth);
     }
+
     .chart-card:hover {
       border-color: var(--border-glow);
       transform: translateY(-2px);
     }
+
     .chart-title {
       font-family: var(--font-heading);
       font-size: 1.15rem;
@@ -239,6 +279,7 @@
       align-items: center;
       justify-content: space-between;
     }
+
     .chart-subtitle {
       font-size: 0.82rem;
       color: var(--text-dim);
@@ -249,21 +290,25 @@
     .bar-item {
       margin-bottom: 14px;
     }
+
     .bar-label-group {
       display: flex;
       justify-content: space-between;
       font-size: 0.85rem;
       margin-bottom: 5px;
     }
+
     .bar-label {
       color: var(--text-main);
       font-weight: 500;
     }
+
     .bar-value {
       color: var(--text-muted);
       font-family: monospace;
       font-size: 0.85rem;
     }
+
     .bar-track {
       width: 100%;
       height: 8px;
@@ -272,17 +317,36 @@
       overflow: hidden;
       position: relative;
     }
+
     .bar-fill {
       height: 100%;
       border-radius: 999px;
       transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
     }
-    .bg-cyan { background: linear-gradient(90deg, #00c6ff, #0072ff); }
-    .bg-emerald { background: linear-gradient(90deg, #10b981, #059669); }
-    .bg-purple { background: linear-gradient(90deg, #c084fc, #9333ea); }
-    .bg-amber { background: linear-gradient(90deg, #fbbf24, #d97706); }
-    .bg-rose { background: linear-gradient(90deg, #f43f5e, #be123c); }
-    .bg-blue { background: linear-gradient(90deg, #38bdf8, #0284c7); }
+
+    .bg-cyan {
+      background: linear-gradient(90deg, #00c6ff, #0072ff);
+    }
+
+    .bg-emerald {
+      background: linear-gradient(90deg, #10b981, #059669);
+    }
+
+    .bg-purple {
+      background: linear-gradient(90deg, #c084fc, #9333ea);
+    }
+
+    .bg-amber {
+      background: linear-gradient(90deg, #fbbf24, #d97706);
+    }
+
+    .bg-rose {
+      background: linear-gradient(90deg, #f43f5e, #be123c);
+    }
+
+    .bg-blue {
+      background: linear-gradient(90deg, #38bdf8, #0284c7);
+    }
 
     /* Funnel check cards */
     .funnel-step {
@@ -295,6 +359,7 @@
       border: 1px solid var(--border-subtle);
       border-radius: 10px;
     }
+
     .funnel-name {
       font-size: 0.88rem;
       color: var(--text-main);
@@ -302,6 +367,7 @@
       align-items: center;
       gap: 8px;
     }
+
     .funnel-stat {
       font-size: 0.85rem;
       font-weight: 600;
@@ -317,10 +383,30 @@
       font-size: 0.75rem;
       font-weight: 600;
     }
-    .badge-good { background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
-    .badge-warn { background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); }
-    .badge-danger { background: rgba(244, 63, 94, 0.15); color: #f87171; border: 1px solid rgba(244, 63, 94, 0.3); }
-    .badge-info { background: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3); }
+
+    .badge-good {
+      background: rgba(16, 185, 129, 0.15);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+
+    .badge-warn {
+      background: rgba(245, 158, 11, 0.15);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.3);
+    }
+
+    .badge-danger {
+      background: rgba(244, 63, 94, 0.15);
+      color: #f87171;
+      border: 1px solid rgba(244, 63, 94, 0.3);
+    }
+
+    .badge-info {
+      background: rgba(56, 189, 248, 0.15);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
 
     /* Filter Controls */
     .filter-section {
@@ -336,10 +422,12 @@
       align-items: center;
       justify-content: space-between;
     }
+
     .search-box {
       flex: 1 1 280px;
       position: relative;
     }
+
     .search-input {
       width: 100%;
       background: var(--bg-surface);
@@ -351,10 +439,12 @@
       outline: none;
       transition: border-color var(--transition-fast);
     }
+
     .search-input:focus {
       border-color: var(--cyan-neon);
       box-shadow: 0 0 10px var(--cyan-glow);
     }
+
     .search-icon {
       position: absolute;
       left: 12px;
@@ -370,6 +460,7 @@
       flex-wrap: wrap;
       align-items: center;
     }
+
     .filter-select {
       background: var(--bg-surface);
       border: 1px solid var(--border-subtle);
@@ -380,6 +471,7 @@
       outline: none;
       cursor: pointer;
     }
+
     .filter-select:focus {
       border-color: var(--cyan-neon);
     }
@@ -393,12 +485,14 @@
       overflow-x: auto;
       box-shadow: var(--shadow-card);
     }
+
     .teams-table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.88rem;
       text-align: left;
     }
+
     .teams-table th {
       background: rgba(18, 24, 42, 0.95);
       color: var(--text-muted);
@@ -407,20 +501,24 @@
       border-bottom: 1px solid var(--border-subtle);
       white-space: nowrap;
     }
+
     .teams-table th.sortable {
       cursor: pointer;
       user-select: none;
       transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
     }
+
     .teams-table th.sortable:hover {
       background: rgba(0, 242, 254, 0.08);
       color: var(--cyan-neon);
     }
+
     .teams-table th.sortable.active-sort {
       color: var(--cyan-neon);
       background: rgba(0, 242, 254, 0.12);
       border-bottom: 2px solid var(--cyan-neon);
     }
+
     .sort-icon {
       display: inline-block;
       margin-left: 4px;
@@ -429,24 +527,29 @@
       transition: all 0.2s ease;
       vertical-align: middle;
     }
+
     .teams-table th.sortable:hover .sort-icon {
       color: var(--cyan-neon);
       opacity: 0.9;
     }
+
     .teams-table th.sortable.active-sort .sort-icon {
       color: var(--cyan-neon);
       font-weight: 800;
       opacity: 1;
     }
+
     .teams-table td {
       padding: 14px 16px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.04);
       color: var(--text-main);
       vertical-align: middle;
     }
+
     .teams-table tr:hover td {
       background: rgba(255, 255, 255, 0.02);
     }
+
     .team-num-badge {
       font-family: monospace;
       font-weight: 700;
@@ -455,10 +558,12 @@
       padding: 2px 6px;
       border-radius: 4px;
     }
+
     .team-name-cell {
       font-weight: 600;
       color: var(--text-main);
     }
+
     .team-org-sub {
       font-size: 0.78rem;
       color: var(--text-dim);
@@ -475,6 +580,7 @@
       font-size: 0.85rem;
       color: var(--text-muted);
     }
+
     .pagination-btn {
       background: var(--bg-surface);
       border: 1px solid var(--border-subtle);
@@ -485,10 +591,12 @@
       font-size: 0.82rem;
       transition: all var(--transition-fast);
     }
+
     .pagination-btn:hover:not(:disabled) {
       border-color: var(--cyan-neon);
       color: var(--cyan-neon);
     }
+
     .pagination-btn:disabled {
       opacity: 0.4;
       cursor: not-allowed;
@@ -501,17 +609,20 @@
       border: 1px solid rgba(168, 85, 247, 0.4);
       font-weight: 600;
     }
+
     .badge-experienced {
       background: rgba(14, 165, 233, 0.16);
       color: #38bdf8;
       border: 1px solid rgba(14, 165, 233, 0.35);
       font-weight: 500;
     }
+
     .badge-rookie {
       background: rgba(148, 163, 184, 0.08);
       color: #94a3b8;
       border: 1px solid rgba(148, 163, 184, 0.2);
     }
+
     .badge-score-elite {
       background: linear-gradient(135deg, rgba(245, 158, 11, 0.25), rgba(234, 179, 8, 0.3));
       color: #fef08a;
@@ -519,17 +630,20 @@
       font-weight: 700;
       box-shadow: 0 0 10px rgba(234, 179, 8, 0.3);
     }
+
     .badge-score-high {
       background: rgba(56, 189, 248, 0.15);
       color: #7dd3fc;
       border: 1px solid rgba(56, 189, 248, 0.35);
       font-weight: 600;
     }
+
     .badge-score-mid {
       background: rgba(16, 185, 129, 0.12);
       color: #6ee7b7;
       border: 1px solid rgba(16, 185, 129, 0.3);
     }
+
     .badge-award-cnt {
       background: rgba(245, 158, 11, 0.18);
       color: #fbbf24;
@@ -537,12 +651,14 @@
       font-weight: 600;
       cursor: pointer;
     }
+
     .badge-adv-cnt {
       background: rgba(6, 182, 212, 0.15);
       color: #22d3ee;
       border: 1px solid rgba(6, 182, 212, 0.35);
       font-weight: 600;
     }
+
     .btn-history-detail {
       background: rgba(0, 242, 254, 0.08);
       border: 1px solid rgba(0, 242, 254, 0.3);
@@ -556,11 +672,13 @@
       align-items: center;
       gap: 3px;
     }
+
     .btn-history-detail:hover {
       background: var(--cyan-neon);
       color: #0a0d17;
       box-shadow: 0 0 12px var(--cyan-glow);
     }
+
     .team-past-name-sub {
       font-size: 0.72rem;
       color: #94a3b8;
@@ -570,6 +688,7 @@
       text-overflow: ellipsis;
       max-width: 220px;
     }
+
     .past-name-chip {
       display: inline-flex;
       align-items: center;
@@ -580,10 +699,12 @@
       padding: 4px 10px;
       font-size: 0.82rem;
     }
+
     .past-name-text {
       color: var(--text-main);
       font-weight: 600;
     }
+
     .past-name-season {
       font-size: 0.7rem;
       color: var(--cyan-neon);
@@ -599,6 +720,7 @@
       gap: 3px;
       min-width: 140px;
     }
+
     .season-row {
       display: flex;
       align-items: center;
@@ -606,6 +728,7 @@
       font-size: 0.74rem;
       white-space: nowrap;
     }
+
     .event-type-tag {
       font-size: 0.64rem;
       font-weight: 700;
@@ -617,16 +740,19 @@
       text-align: center;
       display: inline-block;
     }
+
     .event-type-tag.qt {
       background: rgba(0, 242, 254, 0.12);
       color: #38bdf8;
       border: 1px solid rgba(0, 242, 254, 0.3);
     }
+
     .event-type-tag.champ {
       background: rgba(168, 85, 247, 0.15);
       color: #c084fc;
       border: 1px solid rgba(168, 85, 247, 0.35);
     }
+
     .season-empty-row {
       color: var(--text-dim);
       font-size: 0.72rem;
@@ -647,10 +773,12 @@
       pointer-events: none;
       transition: opacity 0.25s ease;
     }
+
     .modal-backdrop.open {
       opacity: 1;
       pointer-events: auto;
     }
+
     .history-modal-dialog {
       background: #0f1526;
       border: 1px solid rgba(0, 242, 254, 0.35);
@@ -664,9 +792,11 @@
       transform: translateY(20px);
       transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
     }
+
     .modal-backdrop.open .history-modal-dialog {
       transform: translateY(0);
     }
+
     .modal-header {
       padding: 20px 24px;
       border-bottom: 1px solid var(--border-subtle);
@@ -674,6 +804,7 @@
       align-items: center;
       justify-content: space-between;
     }
+
     .modal-title {
       font-family: var(--font-heading);
       font-size: 1.25rem;
@@ -682,6 +813,7 @@
       align-items: center;
       gap: 10px;
     }
+
     .modal-close-btn {
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid var(--border-subtle);
@@ -696,21 +828,25 @@
       font-size: 1.1rem;
       transition: all var(--transition-fast);
     }
+
     .modal-close-btn:hover {
       background: rgba(244, 63, 94, 0.2);
       color: #f43f5e;
       border-color: #f43f5e;
     }
+
     .modal-body {
       padding: 24px;
       overflow-y: auto;
     }
+
     .modal-kpi-row {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
       gap: 10px;
       margin-bottom: 22px;
     }
+
     .modal-kpi-box {
       background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--border-subtle);
@@ -718,16 +854,19 @@
       padding: 10px 12px;
       text-align: center;
     }
+
     .modal-kpi-box .val {
       font-size: 1.25rem;
       font-weight: 700;
       font-family: var(--font-heading);
     }
+
     .modal-kpi-box .lbl {
       font-size: 0.72rem;
       color: var(--text-dim);
       margin-top: 2px;
     }
+
     .timeline-event-item {
       padding: 12px 14px;
       background: rgba(255, 255, 255, 0.02);
@@ -736,10 +875,12 @@
       margin-bottom: 10px;
       transition: all var(--transition-fast);
     }
+
     .timeline-event-item:hover {
       border-color: rgba(0, 242, 254, 0.3);
       background: rgba(0, 242, 254, 0.02);
     }
+
     .award-item-tag {
       display: inline-flex;
       align-items: center;
@@ -755,6 +896,7 @@
     }
   </style>
 </head>
+
 <body>
   <div class="glow-orb orb-1"></div>
   <div class="glow-orb orb-2"></div>
@@ -769,7 +911,7 @@
           <p class="subtitle">MyLumi Public Teams 565 支注册队伍深度统计与资质诊断</p>
         </div>
       </div>
-      
+
       <!-- Nav Tabs -->
       <nav class="nav-tabs">
         <a href="index.html" class="nav-link">🏟️ 预选赛横向对比</a>
@@ -847,7 +989,8 @@
           </div>
           <div class="kpi-card">
             <div class="kpi-label" id="kpi-label-maxscore">机器人历史最高分 (Record)</div>
-            <div class="kpi-value text-cyan" id="kpi-maxscore" style="color: #fde047; text-shadow: 0 0 16px rgba(250,204,21,0.4);">540 pts</div>
+            <div class="kpi-value text-cyan" id="kpi-maxscore"
+              style="color: #fde047; text-shadow: 0 0 16px rgba(250,204,21,0.4);">540 pts</div>
             <div class="kpi-sub" id="kpi-sub-maxscore">#64638 Brain Bots (Fremont)</div>
           </div>
           <div class="kpi-card">
@@ -947,7 +1090,8 @@
     <section>
       <div style="margin-bottom: 12px; display: flex; justify-content: space-between; align-items: flex-end;">
         <div>
-          <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--text-main);">🔍 队伍检索与资质名录 (Team Directory)</h3>
+          <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--text-main);">🔍 队伍检索与资质名录 (Team
+            Directory)</h3>
           <p style="font-size: 0.85rem; color: var(--text-dim);">支持即时模糊搜索队号、队名、城市或学校机构，支持按区域、项目、历史资历与状态多维筛选</p>
         </div>
       </div>
@@ -955,7 +1099,8 @@
       <div class="filter-section">
         <div class="search-box">
           <span class="search-icon">🔎</span>
-          <input type="text" id="searchInput" class="search-input" placeholder="搜索队号、队名、城市、学校 (如 445, Oakland, Cabrillo...)">
+          <input type="text" id="searchInput" class="search-input"
+            placeholder="搜索队号、队名、城市、学校 (如 445, Oakland, Cabrillo...)">
         </div>
 
         <div class="filter-group">
@@ -1023,34 +1168,46 @@
         <table class="teams-table">
           <thead>
             <tr>
-              <th class="sortable active-sort" onclick="handleSort('number')" style="width: 85px;" data-col="number" title="点击按队伍编号排序">
+              <th class="sortable active-sort" onclick="handleSort('number')" style="width: 85px;" data-col="number"
+                title="点击按队伍编号排序">
                 队伍编号 <span class="sort-icon" id="sort-icon-number">▲</span>
               </th>
-              <th class="sortable" onclick="handleSort('name')" style="min-width: 170px;" data-col="name" title="点击按队伍名称排序">
+              <th class="sortable" onclick="handleSort('name')" style="min-width: 170px;" data-col="name"
+                title="点击按队伍名称排序">
                 队伍名称 <span class="sort-icon" id="sort-icon-name">↕</span>
               </th>
-              <th class="sortable" onclick="handleSort('program')" style="width: 120px;" data-col="program" title="点击按组别排序">
+              <th class="sortable" onclick="handleSort('program')" style="width: 120px;" data-col="program"
+                title="点击按组别排序">
                 组别 (Program) <span class="sort-icon" id="sort-icon-program">↕</span>
               </th>
               <th class="sortable" onclick="handleSort('city')" style="width: 110px;" data-col="city" title="点击按城市排序">
                 城市 (City) <span class="sort-icon" id="sort-icon-city">↕</span>
               </th>
-              <th class="sortable" onclick="handleSort('power_score')" style="min-width: 135px;" data-col="power_score" title="点击按综合历史战力打分排序">
+              <th class="sortable" onclick="handleSort('power_score')" style="min-width: 135px;" data-col="power_score"
+                title="点击按综合历史战力打分排序">
                 战力评分 / 梯队 <span class="sort-icon" id="sort-icon-power_score">↕</span>
               </th>
-              <th class="sortable" onclick="handleSort('s2025')" style="min-width: 145px;" data-col="s2025" title="点击按2025-26赛季最高分与荣誉排序">
-                2025-26 战绩 <span class="sort-icon" id="sort-icon-s2025">↕</span><br><span style="font-size:0.7rem;font-weight:normal;color:var(--text-dim);">UNEARTHED</span>
+              <th class="sortable" onclick="handleSort('s2025')" style="min-width: 145px;" data-col="s2025"
+                title="点击按2025-26赛季最高分与荣誉排序">
+                2025-26 战绩 <span class="sort-icon" id="sort-icon-s2025">↕</span><br><span
+                  style="font-size:0.7rem;font-weight:normal;color:var(--text-dim);">UNEARTHED</span>
               </th>
-              <th class="sortable" onclick="handleSort('s2024')" style="min-width: 145px;" data-col="s2024" title="点击按2024-25赛季最高分与荣誉排序">
-                2024-25 战绩 <span class="sort-icon" id="sort-icon-s2024">↕</span><br><span style="font-size:0.7rem;font-weight:normal;color:var(--text-dim);">SUBMERGED</span>
+              <th class="sortable" onclick="handleSort('s2024')" style="min-width: 145px;" data-col="s2024"
+                title="点击按2024-25赛季最高分与荣誉排序">
+                2024-25 战绩 <span class="sort-icon" id="sort-icon-s2024">↕</span><br><span
+                  style="font-size:0.7rem;font-weight:normal;color:var(--text-dim);">SUBMERGED</span>
               </th>
-              <th class="sortable" onclick="handleSort('s2023')" style="min-width: 145px;" data-col="s2023" title="点击按2023-24赛季最高分与荣誉排序">
-                2023-24 战绩 <span class="sort-icon" id="sort-icon-s2023">↕</span><br><span style="font-size:0.7rem;font-weight:normal;color:var(--text-dim);">MASTERPIECE</span>
+              <th class="sortable" onclick="handleSort('s2023')" style="min-width: 145px;" data-col="s2023"
+                title="点击按2023-24赛季最高分与荣誉排序">
+                2023-24 战绩 <span class="sort-icon" id="sort-icon-s2023">↕</span><br><span
+                  style="font-size:0.7rem;font-weight:normal;color:var(--text-dim);">MASTERPIECE</span>
               </th>
-              <th class="sortable" onclick="handleSort('status')" style="width: 125px;" data-col="status" title="点击按合规就绪状态排序">
+              <th class="sortable" onclick="handleSort('status')" style="width: 125px;" data-col="status"
+                title="点击按合规就绪状态排序">
                 当前就绪状态 <span class="sort-icon" id="sort-icon-status">↕</span>
               </th>
-              <th class="sortable" onclick="handleSort('compliance')" style="min-width: 170px;" data-col="compliance" title="点击按审核通过项数排序">
+              <th class="sortable" onclick="handleSort('compliance')" style="min-width: 170px;" data-col="compliance"
+                title="点击按审核通过项数排序">
                 审核关键详情 <span class="sort-icon" id="sort-icon-compliance">↕</span>
               </th>
             </tr>
@@ -1059,7 +1216,7 @@
             <!-- Dynamic Injection -->
           </tbody>
         </table>
-        
+
         <div class="table-footer">
           <div id="resultCountInfo">显示 0 / 0 支队伍</div>
           <div style="display: flex; gap: 8px; align-items: center;">
@@ -1089,6 +1246,7 @@
   </div>
 
   <!-- Data Script -->
+  <script src="teams_data.js?v=20261105_sync_v9"></script>
   <script src="teams_data.js?v=20261118_sync_v11"></script>
   <script>
     // State
@@ -1592,7 +1750,7 @@
         document.getElementById("kpi-sub-total").textContent = "北加州各级别全部注册队伍";
       } else {
         document.getElementById("kpi-label-total").textContent = "当前组别队伍数";
-        document.getElementById("kpi-sub-total").textContent = `占全部队伍的 ${Math.round((metrics.total_teams / allTeams.length)*100)}%`;
+        document.getElementById("kpi-sub-total").textContent = `占全部队伍的 ${Math.round((metrics.total_teams / allTeams.length) * 100)}%`;
       }
 
       // 2. Ready %
@@ -1724,7 +1882,7 @@
       const regContainer = document.getElementById("region-bars");
       if (regContainer) {
         const regColors = ["bg-cyan", "bg-purple", "bg-emerald", "bg-amber", "bg-blue"];
-        
+
         let resetHeader = '';
         if (hasRegion) {
           resetHeader = `
@@ -1907,7 +2065,7 @@
             const h = t.history || {};
             const sc = h.max_score || 0;
             const isTop3 = idx < 3;
-            const rankEmoji = idx === 0 ? '🥇' : (idx === 1 ? '🥈' : (idx === 2 ? '🥉' : `#${idx+1}`));
+            const rankEmoji = idx === 0 ? '🥇' : (idx === 1 ? '🥈' : (idx === 2 ? '🥉' : `#${idx + 1}`));
             return `
               <div style="display: flex; align-items: center; justify-content: space-between; padding: 8px 10px; margin-bottom: 6px; background: rgba(255, 255, 255, 0.02); border: 1px solid var(--border-subtle); border-radius: 8px; cursor: pointer; transition: all var(--transition-fast);" onclick="showTeamHistory(${t.number})">
                 <div style="display: flex; align-items: center; gap: 8px;">
@@ -2220,7 +2378,7 @@
       tbody.innerHTML = pageItems.map(t => {
         const stConf = statusMap[t.status_v2] || { cls: "badge-info", text: t.status_v2 };
         const sq = t.status_quickview || {};
-        
+
         // Build mini badges for checks
         const scGood = sq.screening?.good;
         const fpGood = sq.fingerprinting?.good;
@@ -2248,8 +2406,8 @@
         const s2023 = renderSeasonCell(bySeason["2023"], t.number);
 
         const pastNames = t.past_names || t.history?.past_names || [];
-        const pastNameHtml = pastNames.length > 0 
-          ? `<div class="team-past-name-sub" title="历届曾用名: ${escapeHtml(pastNames.join('、'))}">🏷️ 曾用: ${escapeHtml(pastNames.join('、'))}</div>` 
+        const pastNameHtml = pastNames.length > 0
+          ? `<div class="team-past-name-sub" title="历届曾用名: ${escapeHtml(pastNames.join('、'))}">🏷️ 曾用: ${escapeHtml(pastNames.join('、'))}</div>`
           : '';
 
         // Roster count badge
@@ -2309,7 +2467,7 @@
       document.getElementById("modalTeamName").textContent = `${team.name || '未命名'} — 历届战绩与荣誉`;
 
       const body = document.getElementById("modalBodyContent");
-      
+
       const seasonsStr = (h.seasons || []).join('、') || '暂无记录';
       const eventsList = h.events || [];
       const awardsList = h.awards || [];
@@ -2328,14 +2486,14 @@
             </div>
             <div style="display: flex; flex-wrap: wrap; gap: 8px;">
               ${pastNamesDetails.map(pn => {
-                const sStr = (pn.seasons || []).map(s => s.replace(' - ', ' · ').replace(' (Challenge)', '').replace(' (Explore)', '')).join('、') || '以往赛季';
-                return `
+          const sStr = (pn.seasons || []).map(s => s.replace(' - ', ' · ').replace(' (Challenge)', '').replace(' (Explore)', '')).join('、') || '以往赛季';
+          return `
                   <div class="past-name-chip" title="曾用于: ${escapeHtml((pn.seasons || []).join(', '))}">
                     <span class="past-name-text">🏷️ ${escapeHtml(pn.name)}</span>
                     <span class="past-name-season">${escapeHtml(sStr)}</span>
                   </div>
                 `;
-              }).join('')}
+        }).join('')}
             </div>
           </div>
         `;
@@ -2477,4 +2635,5 @@
     }
   </script>
 </body>
+
 </html>

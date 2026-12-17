@@ -6788,10 +6788,6 @@ event_id,team_number,team_name,item_type,session_number,start_time,location_name
 310,4416,F1L Racers,match,18,2026-11-21 13:10:00-08:00,Red Table,10,False
 310,4416,F1L Racers,match,25,2026-11-21 14:35:00-08:00,Blue Table,10,False
 310,4416,F1L Racers,match,33,2026-11-21 16:05:00-08:00,Red Table,10,False
-310,58666,Allstars Jaguars,match,2,2026-11-21 09:20:00-08:00,Red Table,10,True
-310,58666,Allstars Jaguars,match,16,2026-11-21 12:05:00-08:00,Red Table,10,False
-310,58666,Allstars Jaguars,match,23,2026-11-21 14:10:00-08:00,Blue Table,10,False
-310,58666,Allstars Jaguars,match,29,2026-11-21 15:25:00-08:00,Blue Table,10,False
 310,60085,Lego Artisans,match,3,2026-11-21 09:30:00-08:00,Red Table,10,True
 310,60085,Lego Artisans,match,16,2026-11-21 12:05:00-08:00,Blue Table,10,False
 310,60085,Lego Artisans,match,22,2026-11-21 14:00:00-08:00,Red Table,10,False
@@ -6916,10 +6912,10 @@ event_id,team_number,team_name,item_type,session_number,start_time,location_name
 312,64638,Brain Bots,match,11,2026-11-21 11:10:00-08:00,Blue Table,10,False
 312,64638,Brain Bots,match,27,2026-11-21 14:55:00-08:00,Red Table,10,False
 312,64638,Brain Bots,match,35,2026-11-21 16:25:00-08:00,Red Table,10,False
-312,66137,Robo Pets - SBR,match,7,2026-11-21 10:20:00-08:00,Red Table,10,True
-312,66137,Robo Pets - SBR,match,17,2026-11-21 13:00:00-08:00,Blue Table,10,False
-312,66137,Robo Pets - SBR,match,24,2026-11-21 14:25:00-08:00,Blue Table,10,False
-312,66137,Robo Pets - SBR,match,31,2026-11-21 15:45:00-08:00,Red Table,10,False
+312,66137,BioBots - SBR,match,7,2026-11-21 10:20:00-08:00,Red Table,10,True
+312,66137,BioBots - SBR,match,17,2026-11-21 13:00:00-08:00,Blue Table,10,False
+312,66137,BioBots - SBR,match,24,2026-11-21 14:25:00-08:00,Blue Table,10,False
+312,66137,BioBots - SBR,match,31,2026-11-21 15:45:00-08:00,Red Table,10,False
 312,70221,Hydrobots - SBR,match,4,2026-11-21 09:45:00-08:00,Red Table,10,True
 312,70221,Hydrobots - SBR,match,10,2026-11-21 11:00:00-08:00,Blue Table,10,False
 312,70221,Hydrobots - SBR,match,27,2026-11-21 14:55:00-08:00,Blue Table,10,False
@@ -6964,10 +6960,10 @@ event_id,team_number,team_name,item_type,session_number,start_time,location_name
 312,76167,THE Bots,match,17,2026-11-21 13:00:00-08:00,Red Table,10,False
 312,76167,THE Bots,match,23,2026-11-21 14:10:00-08:00,Red Table,10,False
 312,76167,THE Bots,match,30,2026-11-21 15:35:00-08:00,Blue Table,10,False
-312,76308,Eco Explorers,match,5,2026-11-21 09:55:00-08:00,Blue Table,10,True
-312,76308,Eco Explorers,match,10,2026-11-21 11:00:00-08:00,Red Table,10,False
-312,76308,Eco Explorers,match,19,2026-11-21 13:30:00-08:00,Blue Table,10,False
-312,76308,Eco Explorers,match,36,2026-11-21 16:35:00-08:00,Red Table,10,False
+312,76308,The Banana Bunch!,match,5,2026-11-21 09:55:00-08:00,Blue Table,10,True
+312,76308,The Banana Bunch!,match,10,2026-11-21 11:00:00-08:00,Red Table,10,False
+312,76308,The Banana Bunch!,match,19,2026-11-21 13:30:00-08:00,Blue Table,10,False
+312,76308,The Banana Bunch!,match,36,2026-11-21 16:35:00-08:00,Red Table,10,False
 313,60502,CodeBreakerz,match,3,2026-11-14 09:30:00-08:00,Red Table,10,True
 313,60502,CodeBreakerz,match,16,2026-11-14 12:05:00-08:00,Blue Table,10,False
 313,60502,CodeBreakerz,match,22,2026-11-14 14:00:00-08:00,Red Table,10,False

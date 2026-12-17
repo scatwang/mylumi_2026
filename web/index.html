@@ -1,16 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NorCal FLL BIOGLOW 2026 – Qualification Tournaments Comparison Matrix</title>
-  <meta name="description" content="Interactive tournament comparison table for NorCal FLL Challenge BIOGLOW 2026. Benchmark upcoming venues against historical score metrics, cutoffs, and past reports.">
+  <meta name="description"
+    content="Interactive tournament comparison table for NorCal FLL Challenge BIOGLOW 2026. Benchmark upcoming venues against historical score metrics, cutoffs, and past reports.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="auth.js"></script>
 </head>
+
 <body>
   <!-- Ambient background glow elements -->
   <div class="glow-orb orb-1"></div>
@@ -28,10 +33,18 @@
       </div>
       <!-- Nav Tabs -->
       <nav style="display: flex; gap: 10px; margin-left: 20px; flex-wrap: wrap;">
-        <a href="index.html" style="color: #0a0d17; background: var(--cyan-neon); font-weight: 600; text-decoration: none; font-size: 0.88rem; padding: 6px 14px; border-radius: 999px; box-shadow: 0 0 16px var(--cyan-glow);">🏟️ 预选赛横向对比</a>
-        <a href="leaderboard.html" style="color: var(--text-muted); text-decoration: none; font-size: 0.88rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border-subtle); background: rgba(255, 255, 255, 0.03);">🏆 历史战力榜 & 未报名追踪</a>
-        <a href="teams.html" style="color: var(--text-muted); text-decoration: none; font-size: 0.88rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border-subtle); background: rgba(255, 255, 255, 0.03);">👥 全部队伍全景看板</a>
-        <a href="event_teams.html" style="color: var(--text-muted); text-decoration: none; font-size: 0.88rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border-subtle); background: rgba(255, 255, 255, 0.03);">⚔️ 各场参赛队分析</a>
+        <a href="index.html"
+          style="color: #0a0d17; background: var(--cyan-neon); font-weight: 600; text-decoration: none; font-size: 0.88rem; padding: 6px 14px; border-radius: 999px; box-shadow: 0 0 16px var(--cyan-glow);">🏟️
+          预选赛横向对比</a>
+        <a href="leaderboard.html"
+          style="color: var(--text-muted); text-decoration: none; font-size: 0.88rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border-subtle); background: rgba(255, 255, 255, 0.03);">🏆
+          历史战力榜 & 未报名追踪</a>
+        <a href="teams.html"
+          style="color: var(--text-muted); text-decoration: none; font-size: 0.88rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border-subtle); background: rgba(255, 255, 255, 0.03);">👥
+          全部队伍全景看板</a>
+        <a href="event_teams.html"
+          style="color: var(--text-muted); text-decoration: none; font-size: 0.88rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border-subtle); background: rgba(255, 255, 255, 0.03);">⚔️
+          各场参赛队分析</a>
       </nav>
 
       <div class="header-season-tag">
@@ -90,9 +103,12 @@
       <!-- Championship Filter Pills -->
       <div class="weekend-pills" id="championship-pills" style="border-color: rgba(56, 189, 248, 0.3);">
         <button class="pill-btn champ-pill active" data-champ="all" onclick="filterChampionship('all')">🏆 全部赛区</button>
-        <button class="pill-btn champ-pill" data-champ="crane" onclick="filterChampionship('crane')" title="NorCal Delta Sandhill Crane Classic Championship">🦩 沙丘鹤总决赛区 (7)</button>
-        <button class="pill-btn champ-pill" data-champ="checkerspot" onclick="filterChampionship('checkerspot')" title="NorCal Bay Checkerspot Classic Championship">🦋 湾斑蝶总决赛区 (8)</button>
-        <button class="pill-btn champ-pill" data-champ="other" onclick="filterChampionship('other')" title="Future Edition / Explore Festival">🚀 其他组别 (3)</button>
+        <button class="pill-btn champ-pill" data-champ="crane" onclick="filterChampionship('crane')"
+          title="NorCal Delta Sandhill Crane Classic Championship">🦩 沙丘鹤总决赛区 (7)</button>
+        <button class="pill-btn champ-pill" data-champ="checkerspot" onclick="filterChampionship('checkerspot')"
+          title="NorCal Bay Checkerspot Classic Championship">🦋 湾斑蝶总决赛区 (8)</button>
+        <button class="pill-btn champ-pill" data-champ="other" onclick="filterChampionship('other')"
+          title="Future Edition / Explore Festival">🚀 其他组别 (3)</button>
       </div>
 
       <!-- Quick Search & Reset -->
@@ -101,7 +117,8 @@
           <input type="text" id="venue-search" placeholder="搜索赛场、城市、学校、总决赛区..." oninput="handleSearch(this.value)">
           <span class="search-icon">🔍</span>
         </div>
-        <button class="tab-btn" id="btn-toggle-championship" onclick="toggleChampionshipPanel()" style="border-color: rgba(250, 204, 21, 0.45); color: #fde047;">
+        <button class="tab-btn" id="btn-toggle-championship" onclick="toggleChampionshipPanel()"
+          style="border-color: rgba(250, 204, 21, 0.45); color: #fde047;">
           <span class="tab-icon">🏆</span> 总决赛分组与晋级规则
         </button>
         <button class="tab-btn" id="btn-toggle-progression" onclick="toggleProgressionPanel()">
@@ -118,10 +135,12 @@
   <main class="main-container">
     <!-- Collapsible Championship Grouping & Advancement Rules Panel -->
     <div id="championship-panel" class="progression-panel" style="display: block; margin-bottom: 1.5rem;">
-      <div class="progression-panel-inner" style="border: 1px solid rgba(56, 189, 248, 0.3); background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.9));">
+      <div class="progression-panel-inner"
+        style="border: 1px solid rgba(56, 189, 248, 0.3); background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.9));">
         <div class="panel-header">
           <div>
-            <div class="panel-badge" style="display:inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; background: rgba(250, 204, 21, 0.15); color: #fde047; border: 1px solid rgba(250, 204, 21, 0.35); margin-bottom: 6px;">
+            <div class="panel-badge"
+              style="display:inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; background: rgba(250, 204, 21, 0.15); color: #fde047; border: 1px solid rgba(250, 204, 21, 0.35); margin-bottom: 6px;">
               2026 BIOGLOW 官方晋级指南 (Advancement to Championship)
             </div>
             <h3>两大 Regional Championship 分组映射与 30%+ 晋级名额分配规则</h3>
@@ -130,14 +149,20 @@
           <button class="btn-close-panel" onclick="toggleChampionshipPanel()">✕</button>
         </div>
 
-        <div class="analysis-cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 14px;">
+        <div class="analysis-cards-grid"
+          style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 14px;">
           <!-- Card 1: Delta Sandhill Crane Classic -->
-          <div class="analysis-card" style="border-color: rgba(244, 114, 182, 0.35); background: rgba(244, 114, 182, 0.05);">
+          <div class="analysis-card"
+            style="border-color: rgba(244, 114, 182, 0.35); background: rgba(244, 114, 182, 0.05);">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
-              <span style="padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; background: rgba(244, 114, 182, 0.18); color: #f472b6; border: 1px solid rgba(244, 114, 182, 0.4);">🦩 沙丘鹤总决赛区 (7 场 QT)</span>
-              <button class="pill-btn" style="padding: 3px 10px; font-size: 0.75rem;" onclick="filterChampionship('crane')">筛选该区 →</button>
+              <span
+                style="padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; background: rgba(244, 114, 182, 0.18); color: #f472b6; border: 1px solid rgba(244, 114, 182, 0.4);">🦩
+                沙丘鹤总决赛区 (7 场 QT)</span>
+              <button class="pill-btn" style="padding: 3px 10px; font-size: 0.75rem;"
+                onclick="filterChampionship('crane')">筛选该区 →</button>
             </div>
-            <h4 style="color: #fff; font-size: 1rem; margin-bottom: 6px;">NorCal Delta Sandhill Crane Classic Championship</h4>
+            <h4 style="color: #fff; font-size: 1rem; margin-bottom: 6px;">NorCal Delta Sandhill Crane Classic
+              Championship</h4>
             <div class="metric-row">
               <span class="metric-label">当前已报队伍 / 总容量</span>
               <span class="metric-val text-cyan">100 / 114 队 (87.7%)</span>
@@ -159,12 +184,17 @@
           </div>
 
           <!-- Card 2: Bay Checkerspot Classic -->
-          <div class="analysis-card" style="border-color: rgba(56, 189, 248, 0.35); background: rgba(56, 189, 248, 0.05);">
+          <div class="analysis-card"
+            style="border-color: rgba(56, 189, 248, 0.35); background: rgba(56, 189, 248, 0.05);">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
-              <span style="padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; background: rgba(56, 189, 248, 0.18); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4);">🦋 湾斑蝶总决赛区 (7+1 场 QT)</span>
-              <button class="pill-btn" style="padding: 3px 10px; font-size: 0.75rem;" onclick="filterChampionship('checkerspot')">筛选该区 →</button>
+              <span
+                style="padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; background: rgba(56, 189, 248, 0.18); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4);">🦋
+                湾斑蝶总决赛区 (7+1 场 QT)</span>
+              <button class="pill-btn" style="padding: 3px 10px; font-size: 0.75rem;"
+                onclick="filterChampionship('checkerspot')">筛选该区 →</button>
             </div>
-            <h4 style="color: #fff; font-size: 1rem; margin-bottom: 6px;">NorCal Bay Checkerspot Classic Championship</h4>
+            <h4 style="color: #fff; font-size: 1rem; margin-bottom: 6px;">NorCal Bay Checkerspot Classic Championship
+            </h4>
             <div class="metric-row">
               <span class="metric-label">当前已报队伍 / 总容量</span>
               <span class="metric-val text-cyan">109 / 122 队 (主力7站 99.1%)</span>
@@ -186,9 +216,12 @@
           </div>
 
           <!-- Card 3: Slot Allocation Breakdown & Rules -->
-          <div class="analysis-card" style="border-color: rgba(250, 204, 21, 0.35); background: rgba(250, 204, 21, 0.04);">
+          <div class="analysis-card"
+            style="border-color: rgba(250, 204, 21, 0.35); background: rgba(250, 204, 21, 0.04);">
             <div style="margin-bottom:8px;">
-              <span style="padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; background: rgba(250, 204, 21, 0.18); color: #fde047; border: 1px solid rgba(250, 204, 21, 0.4);">📐 晋级名额阶梯表 (>30% 比例)</span>
+              <span
+                style="padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; background: rgba(250, 204, 21, 0.18); color: #fde047; border: 1px solid rgba(250, 204, 21, 0.4);">📐
+                晋级名额阶梯表 (>30% 比例)</span>
             </div>
             <h4 style="color: #fff; font-size: 1rem; margin-bottom: 8px;">Advancement Slot Allocation Breakdown</h4>
             <div class="metric-row">
@@ -208,7 +241,8 @@
               <span class="metric-val text-amber">晋级 <strong>6 席</strong> (33.3%~35.3%)</span>
             </div>
             <p class="card-insight" style="margin-top: 8px; font-size: 0.76rem; line-height: 1.5;">
-              <strong>核心晋级资格要求</strong>：① 按比赛当日实际到场参赛队数核定最终名额；② 必须完成全部三项评审（创新项目、机器人设计、核心价值观）、至少参加一场正式机器人计分赛，并提供规定成人志愿者；③ 依据 Champions Award 综合排名顺位晋级。
+              <strong>核心晋级资格要求</strong>：① 按比赛当日实际到场参赛队数核定最终名额；② 必须完成全部三项评审（创新项目、机器人设计、核心价值观）、至少参加一场正式机器人计分赛，并提供规定成人志愿者；③
+              依据 Champions Award 综合排名顺位晋级。
             </p>
           </div>
         </div>
@@ -221,7 +255,8 @@
           <div>
             <div class="panel-badge">统计方差分析 (ANOVA) 深度实测</div>
             <h3>大区 (Region) vs 周次 (Weekend) 对中位数分数影响对比归纳</h3>
-            <p class="panel-desc">定量分析 2025 赛季（UNEARTHED）全部 20 场资格赛实测得分数据：分别按五大地理大区（Region）和按比赛周末（Weekend）进行分组归纳，评估哪个因素对中位数（Median）起决定性影响。</p>
+            <p class="panel-desc">定量分析 2025 赛季（UNEARTHED）全部 20
+              场资格赛实测得分数据：分别按五大地理大区（Region）和按比赛周末（Weekend）进行分组归纳，评估哪个因素对中位数（Median）起决定性影响。</p>
           </div>
           <button class="btn-close-panel" onclick="toggleInductionPanel()">✕</button>
         </div>
@@ -250,8 +285,10 @@
           <div class="verdict-body">
             <h4 id="verdict-banner-title">核心结论：按大区（Region）分区后，【大区】对中位数分数的影响仍然远大于【周次】！</h4>
             <p id="verdict-banner-text">
-              在单因素方差分析（ANOVA）中，<strong>大区（Region）解释了 18.1% 的中位数方差</strong>，而<strong>周次（Weekend）仅解释了 1.6%</strong>，大区的影响力是周次的 <strong>11.3 倍</strong>！
-              大区之间平均中位数落差达 <strong>47.5 分</strong>（东湾 230.0 分 vs 萨克拉门托与中央谷地 277.5 分）；而跨周末的平均中位数极差仅为 <strong>14.7 分</strong>（Week 2 与 Week 3 几乎完全持平，仅差 1.3 分）。
+              在单因素方差分析（ANOVA）中，<strong>大区（Region）解释了 18.1% 的中位数方差</strong>，而<strong>周次（Weekend）仅解释了
+                1.6%</strong>，大区的影响力是周次的 <strong>11.3 倍</strong>！
+              大区之间平均中位数落差达 <strong>47.5 分</strong>（东湾 230.0 分 vs 萨克拉门托与中央谷地 277.5 分）；而跨周末的平均中位数极差仅为 <strong>14.7
+                分</strong>（Week 2 与 Week 3 几乎完全持平，仅差 1.3 分）。
               <strong>周次的核心影响在于拉高单场最高分上限（Max / Top 3），而大区直接决定了参赛群体的技术底盘和中位数基准。</strong>
             </p>
           </div>
@@ -367,7 +404,8 @@
         <div class="induction-tab-content" id="tab-content-weekend" style="display: none;">
           <div class="table-clarification-note">
             ℹ️ <strong>指标口径说明</strong>：
-            各周的<strong>「场次中位数均值」</strong>与<strong>「全体队伍真中位数」</strong>在 Week 2 与 Week 3 均稳定在 257~265 分之间，跨周末波动极小；但单场最高分从 Week 1 的 315 分飙升至 Week 3 的 510 分。
+            各周的<strong>「场次中位数均值」</strong>与<strong>「全体队伍真中位数」</strong>在 Week 2 与 Week 3 均稳定在 257~265 分之间，跨周末波动极小；但单场最高分从
+            Week 1 的 315 分飙升至 Week 3 的 510 分。
           </div>
           <div class="table-responsive">
             <table class="induction-sub-table" id="table-induction-weekend">
@@ -635,7 +673,10 @@
   </div>
 
   <!-- Scripts -->
+  <script src="data.js?v=20261105_champ_v10"></script>
+  <script src="app.js?v=20261105_champ_v10"></script>
   <script src="data.js?v=20261118_sync_v11"></script>
   <script src="app.js?v=20261118_sync_v11"></script>
 </body>
+
 </html>

@@ -1,12 +1,30 @@
 [
   {
+    "id": 110,
+    "year": 2026,
+    "name": "BIOGLOW (Explore)",
+    "program_abbreviation": "fll_explore",
+    "season_logo_path": "images/season_logos/2026_fll_explore.png",
+    "program_logo_path": "images/program_logos/fll_explore_logo.png",
+    "event_count": 1
+  },
+  {
+    "id": 115,
+    "year": 2026,
+    "name": "BIOGLOW (Future 6-8)",
+    "program_abbreviation": "fll68",
+    "season_logo_path": "images/season_logos/2026_fll68.png",
+    "program_logo_path": "images/program_logos/fll68_logo.png",
+    "event_count": 2
+  },
+  {
     "id": 109,
     "year": 2026,
     "name": "BIOGLOW (Challenge)",
     "program_abbreviation": "fll_challenge",
     "season_logo_path": "images/season_logos/2026_fll_challenge.png",
     "program_logo_path": "images/program_logos/fll_challenge_logo.png",
-    "event_count": 11
+    "event_count": 14
   },
   {
     "id": 41,
@@ -45,15 +63,6 @@
     "event_count": 30
   },
   {
-    "id": 3,
-    "year": 2023,
-    "name": "MASTERPIECE (Explore)",
-    "program_abbreviation": "fll_explore",
-    "season_logo_path": "images/season_logos/2023_fll_explore.png",
-    "program_logo_path": "images/program_logos/fll_explore_logo.png",
-    "event_count": 9
-  },
-  {
     "id": 1,
     "year": 2023,
     "name": "MASTERPIECE (Challenge)",
@@ -61,5 +70,14 @@
     "season_logo_path": "images/season_logos/2023_fll_challenge.png",
     "program_logo_path": "images/program_logos/fll_challenge_logo.png",
     "event_count": 26
+  },
+  {
+    "id": 3,
+    "year": 2023,
+    "name": "MASTERPIECE (Explore)",
+    "program_abbreviation": "fll_explore",
+    "season_logo_path": "images/season_logos/2023_fll_explore.png",
+    "program_logo_path": "images/program_logos/fll_explore_logo.png",
+    "event_count": 9
   }
 ]

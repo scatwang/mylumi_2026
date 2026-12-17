@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,9 +8,12 @@
   <meta name="description" content="NorCal FLL 历史全量 1,379 支队伍战力排行榜，多维评分与生涯档案，实时透视 2026 BIOGLOW 赛季哪些老牌强队与夺冠热门尚未报名。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="auth.js"></script>
+  <script src="leaderboard_data.js?v=20261105_sync_v9"></script>
   <script src="leaderboard_data.js?v=20261118_sync_v11"></script>
   <style>
     /* Leaderboard Special Enhancements */
@@ -19,6 +23,7 @@
       margin-left: 20px;
       flex-wrap: wrap;
     }
+
     .nav-tab-item {
       color: var(--text-muted);
       text-decoration: none;
@@ -32,11 +37,13 @@
       align-items: center;
       gap: 6px;
     }
+
     .nav-tab-item:hover {
       color: var(--text-main);
       border-color: var(--cyan-neon);
       background: rgba(0, 242, 254, 0.08);
     }
+
     .nav-tab-item.active {
       color: #0a0d17;
       background: var(--cyan-neon);
@@ -57,12 +64,17 @@
       position: relative;
       overflow: hidden;
     }
+
     .radar-alert-banner::before {
       content: '';
       position: absolute;
-      top: 0; left: 0; width: 4px; height: 100%;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
       background: linear-gradient(to bottom, #f43f5e, #a855f7);
     }
+
     .radar-alert-header {
       display: flex;
       align-items: center;
@@ -71,6 +83,7 @@
       gap: 12px;
       margin-bottom: 12px;
     }
+
     .radar-alert-title {
       display: flex;
       align-items: center;
@@ -80,6 +93,7 @@
       font-weight: 700;
       color: #fff;
     }
+
     .radar-pulse-dot {
       width: 12px;
       height: 12px;
@@ -88,9 +102,19 @@
       box-shadow: 0 0 12px #f43f5e;
       animation: alertPulse 1.5s infinite;
     }
+
     @keyframes alertPulse {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.35); opacity: 0.5; }
+
+      0%,
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+
+      50% {
+        transform: scale(1.35);
+        opacity: 0.5;
+      }
     }
 
     /* Radar Powerhouse Showcase Cards */
@@ -100,6 +124,7 @@
       gap: 14px;
       margin-top: 14px;
     }
+
     .powerhouse-card {
       background: rgba(18, 24, 42, 0.85);
       border: 1px solid rgba(255, 255, 255, 0.1);
@@ -109,24 +134,28 @@
       transition: all var(--transition-smooth);
       position: relative;
     }
+
     .powerhouse-card:hover {
       border-color: #f43f5e;
       transform: translateY(-3px);
       box-shadow: 0 8px 24px rgba(244, 63, 94, 0.25);
       background: rgba(26, 36, 62, 0.95);
     }
+
     .powerhouse-card-top {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
       margin-bottom: 8px;
     }
+
     .powerhouse-team-num {
       font-family: 'JetBrains Mono', monospace;
       font-size: 1.1rem;
       font-weight: 800;
       color: var(--cyan-neon);
     }
+
     .powerhouse-tier-tag {
       font-size: 0.72rem;
       font-weight: 700;
@@ -136,6 +165,7 @@
       color: #fff;
       box-shadow: 0 0 10px rgba(168, 85, 247, 0.4);
     }
+
     .powerhouse-name {
       font-size: 0.96rem;
       font-weight: 700;
@@ -145,6 +175,7 @@
       text-overflow: ellipsis;
       margin-bottom: 6px;
     }
+
     .powerhouse-meta {
       font-size: 0.78rem;
       color: var(--text-muted);
@@ -152,6 +183,7 @@
       gap: 10px;
       margin-bottom: 10px;
     }
+
     .powerhouse-stats {
       display: flex;
       align-items: center;
@@ -160,11 +192,13 @@
       padding-top: 8px;
       font-size: 0.8rem;
     }
+
     .powerhouse-score {
       font-family: 'JetBrains Mono', monospace;
       color: #f59e0b;
       font-weight: 700;
     }
+
     .powerhouse-unreg-badge {
       font-size: 0.72rem;
       color: #f43f5e;
@@ -185,6 +219,7 @@
       backdrop-filter: var(--glass-blur);
       box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
     }
+
     .filter-main-tabs {
       display: flex;
       flex-wrap: wrap;
@@ -193,6 +228,7 @@
       padding-bottom: 16px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
+
     .filter-tab-btn {
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--border-subtle);
@@ -207,17 +243,20 @@
       align-items: center;
       gap: 8px;
     }
+
     .filter-tab-btn:hover {
       color: var(--text-main);
       background: rgba(255, 255, 255, 0.08);
       border-color: rgba(255, 255, 255, 0.2);
     }
+
     .filter-tab-btn.active-tab {
       background: var(--cyan-neon);
       color: #0a0d17;
       border-color: var(--cyan-neon);
       box-shadow: 0 0 16px var(--cyan-glow);
     }
+
     .filter-tab-btn.tab-alert.active-tab {
       background: linear-gradient(135deg, #f43f5e, #a855f7);
       color: #fff;
@@ -232,12 +271,14 @@
       justify-content: space-between;
       gap: 14px;
     }
+
     .filter-group {
       display: flex;
       align-items: center;
       gap: 10px;
       flex-wrap: wrap;
     }
+
     .select-custom {
       background: rgba(10, 13, 23, 0.8);
       border: 1px solid rgba(255, 255, 255, 0.12);
@@ -249,15 +290,18 @@
       cursor: pointer;
       transition: border-color var(--transition-fast);
     }
+
     .select-custom:focus {
       border-color: var(--cyan-neon);
     }
+
     .search-input-wrap {
       position: relative;
       min-width: 280px;
       flex: 1;
       max-width: 420px;
     }
+
     .search-input-wrap input {
       width: 100%;
       background: rgba(10, 13, 23, 0.8);
@@ -269,10 +313,12 @@
       outline: none;
       transition: all var(--transition-fast);
     }
+
     .search-input-wrap input:focus {
       border-color: var(--cyan-neon);
       box-shadow: 0 0 12px rgba(0, 242, 254, 0.25);
     }
+
     .search-icon-svg {
       position: absolute;
       left: 12px;
@@ -292,6 +338,7 @@
       box-shadow: var(--shadow-card);
       margin-bottom: 24px;
     }
+
     .lb-table {
       width: 100%;
       border-collapse: collapse;
@@ -299,6 +346,7 @@
       font-size: 0.88rem;
       white-space: nowrap;
     }
+
     .lb-table th {
       background: rgba(26, 34, 56, 0.85);
       color: var(--text-muted);
@@ -313,11 +361,20 @@
       user-select: none;
       transition: color var(--transition-fast);
     }
+
     .lb-table th:hover {
       color: var(--cyan-neon);
     }
-    .lb-table th.sorted-asc::after { content: ' ▲'; color: var(--cyan-neon); }
-    .lb-table th.sorted-desc::after { content: ' ▼'; color: var(--cyan-neon); }
+
+    .lb-table th.sorted-asc::after {
+      content: ' ▲';
+      color: var(--cyan-neon);
+    }
+
+    .lb-table th.sorted-desc::after {
+      content: ' ▼';
+      color: var(--cyan-neon);
+    }
 
     .lb-table td {
       padding: 12px 16px;
@@ -325,12 +382,15 @@
       vertical-align: middle;
       transition: background-color var(--transition-fast);
     }
+
     .lb-table tr:hover td {
       background-color: rgba(0, 242, 254, 0.035);
     }
+
     .lb-table tr.row-unregistered-powerhouse {
       background: rgba(244, 63, 94, 0.03);
     }
+
     .lb-table tr.row-unregistered-powerhouse:hover td {
       background: rgba(244, 63, 94, 0.07);
     }
@@ -347,10 +407,29 @@
       font-weight: 700;
       font-size: 0.84rem;
     }
-    .rank-1 { background: linear-gradient(135deg, #ffd700, #ffae00); color: #000; box-shadow: 0 0 12px rgba(255, 215, 0, 0.5); }
-    .rank-2 { background: linear-gradient(135deg, #e0e0e0, #a0a0a0); color: #000; box-shadow: 0 0 12px rgba(200, 200, 200, 0.4); }
-    .rank-3 { background: linear-gradient(135deg, #cd7f32, #a0522d); color: #fff; box-shadow: 0 0 12px rgba(205, 127, 50, 0.4); }
-    .rank-other { color: var(--text-muted); font-size: 0.85rem; }
+
+    .rank-1 {
+      background: linear-gradient(135deg, #ffd700, #ffae00);
+      color: #000;
+      box-shadow: 0 0 12px rgba(255, 215, 0, 0.5);
+    }
+
+    .rank-2 {
+      background: linear-gradient(135deg, #e0e0e0, #a0a0a0);
+      color: #000;
+      box-shadow: 0 0 12px rgba(200, 200, 200, 0.4);
+    }
+
+    .rank-3 {
+      background: linear-gradient(135deg, #cd7f32, #a0522d);
+      color: #fff;
+      box-shadow: 0 0 12px rgba(205, 127, 50, 0.4);
+    }
+
+    .rank-other {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
 
     /* Team Info Block */
     .team-cell {
@@ -358,11 +437,13 @@
       flex-direction: column;
       gap: 3px;
     }
+
     .team-header-line {
       display: flex;
       align-items: center;
       gap: 8px;
     }
+
     .team-num-link {
       font-family: 'JetBrains Mono', monospace;
       font-weight: 700;
@@ -370,15 +451,18 @@
       color: var(--cyan-neon);
       text-decoration: none;
     }
+
     .team-name-title {
       font-weight: 600;
       color: var(--text-main);
       cursor: pointer;
     }
+
     .team-name-title:hover {
       color: var(--cyan-neon);
       text-decoration: underline;
     }
+
     .team-past-tag {
       font-size: 0.72rem;
       color: var(--text-dim);
@@ -391,6 +475,7 @@
       text-overflow: ellipsis;
       white-space: nowrap;
     }
+
     .team-sub-loc {
       font-size: 0.78rem;
       color: var(--text-muted);
@@ -409,16 +494,19 @@
       padding: 4px 10px;
       border-radius: 999px;
     }
+
     .status-reg {
       background: rgba(16, 185, 129, 0.12);
       border: 1px solid rgba(16, 185, 129, 0.35);
       color: #34d399;
     }
+
     .status-unreg-active {
       background: rgba(245, 158, 11, 0.12);
       border: 1px solid rgba(245, 158, 11, 0.35);
       color: #fbbf24;
     }
+
     .status-unreg-hist {
       background: rgba(244, 63, 94, 0.12);
       border: 1px solid rgba(244, 63, 94, 0.35);
@@ -435,27 +523,32 @@
       padding: 3px 9px;
       border-radius: 6px;
     }
+
     .tier-s {
       background: linear-gradient(135deg, rgba(168, 85, 247, 0.25), rgba(244, 63, 94, 0.25));
       border: 1px solid rgba(244, 63, 94, 0.45);
       color: #ff7ebb;
       box-shadow: 0 0 10px rgba(244, 63, 94, 0.25);
     }
+
     .tier-a {
       background: rgba(0, 242, 254, 0.12);
       border: 1px solid rgba(0, 242, 254, 0.4);
       color: #38bdf8;
     }
+
     .tier-b {
       background: rgba(16, 185, 129, 0.12);
       border: 1px solid rgba(16, 185, 129, 0.3);
       color: #34d399;
     }
+
     .tier-c {
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid rgba(255, 255, 255, 0.12);
       color: var(--text-muted);
     }
+
     .tier-rookie {
       background: rgba(255, 255, 255, 0.03);
       border: 1px dashed rgba(255, 255, 255, 0.15);
@@ -469,12 +562,14 @@
       gap: 4px;
       min-width: 110px;
     }
+
     .score-val {
       font-family: 'JetBrains Mono', monospace;
       font-weight: 700;
       font-size: 0.92rem;
       color: #fff;
     }
+
     .score-progress-bg {
       width: 100%;
       height: 5px;
@@ -482,6 +577,7 @@
       border-radius: 3px;
       overflow: hidden;
     }
+
     .score-progress-fill {
       height: 100%;
       background: linear-gradient(90deg, #00f2fe, #a855f7);
@@ -495,6 +591,7 @@
       gap: 5px;
       max-width: 220px;
     }
+
     .honor-pill {
       font-size: 0.72rem;
       font-weight: 600;
@@ -504,9 +601,24 @@
       align-items: center;
       gap: 3px;
     }
-    .honor-champ { background: rgba(255, 215, 0, 0.15); border: 1px solid rgba(255, 215, 0, 0.4); color: #ffd700; }
-    .honor-adv { background: rgba(168, 85, 247, 0.15); border: 1px solid rgba(168, 85, 247, 0.35); color: #c084fc; }
-    .honor-award { background: rgba(0, 242, 254, 0.1); border: 1px solid rgba(0, 242, 254, 0.25); color: #38bdf8; }
+
+    .honor-champ {
+      background: rgba(255, 215, 0, 0.15);
+      border: 1px solid rgba(255, 215, 0, 0.4);
+      color: #ffd700;
+    }
+
+    .honor-adv {
+      background: rgba(168, 85, 247, 0.15);
+      border: 1px solid rgba(168, 85, 247, 0.35);
+      color: #c084fc;
+    }
+
+    .honor-award {
+      background: rgba(0, 242, 254, 0.1);
+      border: 1px solid rgba(0, 242, 254, 0.25);
+      color: #38bdf8;
+    }
 
     /* Pagination */
     .pagination-bar {
@@ -520,14 +632,17 @@
       border: 1px solid var(--border-subtle);
       border-radius: 12px;
     }
+
     .pagination-info {
       font-size: 0.85rem;
       color: var(--text-muted);
     }
+
     .pagination-controls {
       display: flex;
       gap: 6px;
     }
+
     .page-btn {
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid var(--border-subtle);
@@ -538,15 +653,18 @@
       cursor: pointer;
       transition: all var(--transition-fast);
     }
+
     .page-btn:hover:not(:disabled) {
       background: var(--cyan-neon);
       color: #0a0d17;
       border-color: var(--cyan-neon);
     }
+
     .page-btn:disabled {
       opacity: 0.4;
       cursor: not-allowed;
     }
+
     .page-btn.active-page {
       background: var(--cyan-neon);
       color: #0a0d17;
@@ -557,7 +675,10 @@
     /* Modal / Drawer */
     .modal-overlay {
       position: fixed;
-      top: 0; left: 0; width: 100%; height: 100%;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
       background: rgba(0, 0, 0, 0.75);
       backdrop-filter: blur(8px);
       z-index: 1000;
@@ -566,9 +687,11 @@
       justify-content: center;
       padding: 20px;
     }
+
     .modal-overlay.open {
       display: flex;
     }
+
     .modal-box {
       background: #121829;
       border: 1px solid rgba(0, 242, 254, 0.35);
@@ -581,13 +704,16 @@
       box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
       position: relative;
     }
+
     .modal-close-btn {
       position: absolute;
-      top: 20px; right: 20px;
+      top: 20px;
+      right: 20px;
       background: rgba(255, 255, 255, 0.08);
       border: none;
       color: var(--text-muted);
-      width: 32px; height: 32px;
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
       cursor: pointer;
       font-size: 1.2rem;
@@ -596,12 +722,14 @@
       justify-content: center;
       transition: all var(--transition-fast);
     }
+
     .modal-close-btn:hover {
       background: #f43f5e;
       color: #fff;
     }
   </style>
 </head>
+
 <body>
   <!-- Ambient background glow elements -->
   <div class="glow-orb orb-1"></div>
@@ -635,12 +763,14 @@
   <!-- Hero & KPIs -->
   <section class="hero-section">
     <div class="hero-content">
-      <div class="hero-badge" style="background: rgba(244, 63, 94, 0.15); border-color: rgba(244, 63, 94, 0.4); color: #fb7185;">
+      <div class="hero-badge"
+        style="background: rgba(244, 63, 94, 0.15); border-color: rgba(244, 63, 94, 0.4); color: #fb7185;">
         ⚡ 深度洞察：未报名老牌强队实时雷达
       </div>
       <h2>全量队伍历史战力排行榜 & 未报名强队雷达</h2>
       <p class="hero-desc">
-        汇聚 2023 ~ 2026 赛季共 <strong>1,379 支历史队伍</strong> 的全量赛场成绩。独家打造综合战力评分模型（机器人巅峰得分、均分、Champions Award 冠军大奖、四大核心奖项、总决赛晋级资格与赛季底蕴），<strong>全面透视哪些往年霸主与争冠强队尚未报名 2026 BIOGLOW 预选赛！</strong>
+        汇聚 2023 ~ 2026 赛季共 <strong>1,379 支历史队伍</strong> 的全量赛场成绩。独家打造综合战力评分模型（机器人巅峰得分、均分、Champions Award
+        冠军大奖、四大核心奖项、总决赛晋级资格与赛季底蕴），<strong>全面透视哪些往年霸主与争冠强队尚未报名 2026 BIOGLOW 预选赛！</strong>
       </p>
 
       <!-- KPI Grid -->
@@ -705,19 +835,29 @@
       <!-- Quick Filter Tabs -->
       <div class="filter-main-tabs" id="quick-filter-tabs">
         <button class="filter-tab-btn tab-alert active-tab" data-filter="unregistered_powerhouse">
-          🔥 未报名强队 (Tier S & A) <span style="background: rgba(0,0,0,0.3); padding: 1px 7px; border-radius: 999px; font-size: 0.78rem;" id="badge-unreg-power">149</span>
+          🔥 未报名强队 (Tier S & A) <span
+            style="background: rgba(0,0,0,0.3); padding: 1px 7px; border-radius: 999px; font-size: 0.78rem;"
+            id="badge-unreg-power">149</span>
         </button>
         <button class="filter-tab-btn" data-filter="unregistered_all">
-          🔴 所有未报名队伍 <span style="background: rgba(255,255,255,0.15); padding: 1px 7px; border-radius: 999px; font-size: 0.78rem;" id="badge-unreg-all">1218</span>
+          🔴 所有未报名队伍 <span
+            style="background: rgba(255,255,255,0.15); padding: 1px 7px; border-radius: 999px; font-size: 0.78rem;"
+            id="badge-unreg-all">1218</span>
         </button>
         <button class="filter-tab-btn" data-filter="unregistered_champions">
-          🏆 未报名冠军奖得主 <span style="background: rgba(255,255,255,0.15); padding: 1px 7px; border-radius: 999px; font-size: 0.78rem;" id="badge-unreg-champs">52</span>
+          🏆 未报名冠军奖得主 <span
+            style="background: rgba(255,255,255,0.15); padding: 1px 7px; border-radius: 999px; font-size: 0.78rem;"
+            id="badge-unreg-champs">52</span>
         </button>
         <button class="filter-tab-btn" data-filter="registered_only">
-          🟢 2026 已报名队伍 <span style="background: rgba(255,255,255,0.15); padding: 1px 7px; border-radius: 999px; font-size: 0.78rem;" id="badge-reg-all">119</span>
+          🟢 2026 已报名队伍 <span
+            style="background: rgba(255,255,255,0.15); padding: 1px 7px; border-radius: 999px; font-size: 0.78rem;"
+            id="badge-reg-all">119</span>
         </button>
         <button class="filter-tab-btn" data-filter="club_400">
-          ⚡ 400+ 分俱乐部 <span style="background: rgba(255,255,255,0.15); padding: 1px 7px; border-radius: 999px; font-size: 0.78rem;" id="badge-club-400">75</span>
+          ⚡ 400+ 分俱乐部 <span
+            style="background: rgba(255,255,255,0.15); padding: 1px 7px; border-radius: 999px; font-size: 0.78rem;"
+            id="badge-club-400">75</span>
         </button>
         <button class="filter-tab-btn" data-filter="all">
           🌐 显示全部 1,337 支战队
@@ -764,7 +904,8 @@
 
         <!-- Search Bar -->
         <div class="search-input-wrap">
-          <svg class="search-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg class="search-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
@@ -773,7 +914,8 @@
 
         <!-- Export CSV Button -->
         <div>
-          <button id="btn-export-csv" class="select-custom" style="background: rgba(0, 242, 254, 0.1); border-color: var(--cyan-neon); color: var(--cyan-neon); font-weight: 600; display: flex; align-items: center; gap: 6px;">
+          <button id="btn-export-csv" class="select-custom"
+            style="background: rgba(0, 242, 254, 0.1); border-color: var(--cyan-neon); color: var(--cyan-neon); font-weight: 600; display: flex; align-items: center; gap: 6px;">
             📥 导出当前筛选表格 CSV
           </button>
         </div>
@@ -781,7 +923,8 @@
     </div>
 
     <!-- Results Count Bar -->
-    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 0.88rem; color: var(--text-muted);">
+    <div
+      style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 0.88rem; color: var(--text-muted);">
       <div>
         当前呈现队伍: <strong style="color: var(--cyan-neon);" id="current-display-count">0</strong> 支
       </div>
@@ -837,7 +980,7 @@
 
   <!-- Interactive JavaScript Logic -->
   <script>
-    (function() {
+    (function () {
       // Global Data
       const dataset = window.LEADERBOARD_DATA || { summary: {}, teams: [] };
       const allTeams = dataset.teams || [];
@@ -1023,7 +1166,7 @@
 
           // Past names
           const pastNameStr = (team.past_names && team.past_names.length)
-            ? `<div class="team-past-tag" title="曾用名: ${team.past_names.map(p=>p.name).join(', ')}">曾用名: ${team.past_names[0].name}</div>`
+            ? `<div class="team-past-tag" title="曾用名: ${team.past_names.map(p => p.name).join(', ')}">曾用名: ${team.past_names[0].name}</div>`
             : '';
 
           // Score bar
@@ -1153,14 +1296,14 @@
       }
 
       // Window functions for modal and pagination
-      window.changePage = function(page) {
+      window.changePage = function (page) {
         currentPage = page;
         renderTable();
         window.scrollTo({ top: 500, behavior: 'smooth' });
       };
 
       // Modal Drawer Open
-      window.openTeamModal = function(teamNum) {
+      window.openTeamModal = function (teamNum) {
         const team = allTeams.find(t => t.team_number === teamNum);
         if (!team) return;
 
@@ -1439,4 +1582,5 @@
     })();
   </script>
 </body>
+
 </html>

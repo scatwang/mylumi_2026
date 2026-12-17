@@ -36,7 +36,7 @@
         "city": "Cupertino",
         "org_name": "Family/Community"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -48,7 +48,7 @@
         "city": "Palo Alto",
         "org_name": "Family/Community"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -58,9 +58,9 @@
         "number": 68575,
         "name": "Titan-Botics",
         "city": "San Jose",
-        "org_name": "Santa Teresa Elementary, Stratford School - San Jose, Thornton Middle School, Patterson Elementary School"
+        "org_name": "Fremont"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -120,7 +120,7 @@
         "city": "Saratoga",
         "org_name": "Argonaut Elementary"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -180,7 +180,7 @@
         "city": "El Dorado Hills",
         "org_name": "Sutter Middle, Winston Churchill Middle"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -204,7 +204,7 @@
         "city": "Sunnyvale",
         "org_name": "Stratford Middle School"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     }
   ]

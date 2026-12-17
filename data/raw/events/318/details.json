@@ -6,7 +6,7 @@
   "program_abbreviation": "fll_explore",
   "description": "",
   "capacity": 9,
-  "total_registered": 7,
+  "total_registered": 9,
   "level": {
     "id": 175,
     "name": "NorCal FLL Explore Festivals 2026/2007",
@@ -19,12 +19,12 @@
     "standard_model": true,
     "season": 110
   },
-  "event_status": "open",
-  "event_status_display": "Open",
-  "status_v2": "open",
-  "event_day_phase": "check_in",
-  "get_event_day_phase_display": "Check-in / Pre-start",
-  "registered": 7,
+  "event_status": "closed",
+  "event_status_display": "Closed",
+  "status_v2": "complete",
+  "event_day_phase": "complete",
+  "get_event_day_phase_display": "Event is Complete",
+  "registered": 9,
   "total_reserved": 0,
   "start_time": "2026-12-06T10:15:00-08:00",
   "end_time": "2026-12-06T12:15:00-08:00",
@@ -45,15 +45,15 @@
   "website_uri": "/en/event/318/",
   "volunteer_website": "https://mylumi.playingatlearning.org/en/event/318/#volunteer",
   "team_stats": {
-    "teams": 7,
-    "students": 27,
+    "teams": 9,
+    "students": 37,
     "cities": [
       "el cerrito",
       "castro valley",
       "elk grove",
       "fremont"
     ],
-    "rookies": 4
+    "rookies": 6
   },
   "event_day_visible": false,
   "event_in_progress": false,
@@ -69,19 +69,26 @@
         "previous_program": 3,
         "get_abbreviation_display": "FIRST LEGO League: Explore",
         "get_logo_path": "images/program_logos/fll_explore_logo.png",
-        "enable_team_profile": false
+        "enable_team_profile": true,
+        "team_profile_fields": [
+          "team_information",
+          "team_shirt_color",
+          "core_values_favorite",
+          "team_name_pronunciation",
+          "team_picture"
+        ]
       },
       "season_begins": "2026-04-10",
       "get_logo_path": "images/season_logos/2026_fll_explore.png"
     },
     "tableau_import_start": "2026-07-13T07:08:00-07:00",
     "active": true,
-    "jotform": "no",
-    "jotform_url": "",
+    "jotform": "link",
+    "jotform_url": "https://form.jotform.com/263276057152962?fllteam={team_number}",
     "has_team_profile": false
   },
   "role_template": null,
   "timezone": "America/Los_Angeles",
   "needs_volunteers": false,
-  "is_complete": false
+  "is_complete": true
 }

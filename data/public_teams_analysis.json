@@ -1,105 +1,105 @@
 {
-  "total_teams": 566,
+  "total_teams": 569,
   "total_unique_cities": 81,
-  "total_unique_orgs": 124,
+  "total_unique_orgs": 125,
   "program_stats": [
     {
       "program": "FIRST LEGO League: Challenge",
       "count": 371,
-      "pct": 65.55
+      "pct": 65.2
     },
     {
       "program": "FIRST LEGO League: Explore",
-      "count": 130,
-      "pct": 22.97
+      "count": 131,
+      "pct": 23.02
     },
     {
       "program": "FIRST LEGO League: Future Edition 3-5",
       "count": 32,
-      "pct": 5.65
+      "pct": 5.62
     },
     {
       "program": "FIRST LEGO League: Future Edition 6-8",
-      "count": 27,
-      "pct": 4.77
+      "count": 28,
+      "pct": 4.92
     },
     {
       "program": "FIRST LEGO League: Future Edition K-2",
-      "count": 6,
-      "pct": 1.06
+      "count": 7,
+      "pct": 1.23
     }
   ],
   "status_stats": [
     {
       "status": "good",
       "count": 269,
-      "pct": 47.53
+      "pct": 47.28
     },
     {
       "status": "waiting_invites",
-      "count": 179,
+      "count": 180,
       "pct": 31.63
     },
     {
       "status": "pending_fingerprinting",
-      "count": 59,
-      "pct": 10.42
+      "count": 56,
+      "pct": 9.84
     },
     {
       "status": "waiting_members",
-      "count": 26,
-      "pct": 4.59
+      "count": 23,
+      "pct": 4.04
+    },
+    {
+      "status": "waiting_jotform",
+      "count": 20,
+      "pct": 3.51
     },
     {
       "status": "pending_national_screening",
       "count": 14,
-      "pct": 2.47
-    },
-    {
-      "status": "waiting_jotform",
-      "count": 13,
-      "pct": 2.3
+      "pct": 2.46
     },
     {
       "status": "roster_overload",
-      "count": 6,
-      "pct": 1.06
+      "count": 7,
+      "pct": 1.23
     }
   ],
   "compliance_stats": {
     "screening": {
-      "good_count": 389,
-      "good_pct": 68.73,
-      "fail_count": 177,
-      "fail_pct": 31.27,
+      "good_count": 400,
+      "good_pct": 70.3,
+      "fail_count": 169,
+      "fail_pct": 29.7,
       "other_count": 0
     },
     "fingerprinting": {
-      "good_count": 341,
-      "good_pct": 60.25,
-      "fail_count": 225,
-      "fail_pct": 39.75,
+      "good_count": 348,
+      "good_pct": 61.16,
+      "fail_count": 221,
+      "fail_pct": 38.84,
       "other_count": 0
     },
     "coaches": {
-      "good_count": 468,
-      "good_pct": 82.69,
-      "fail_count": 98,
-      "fail_pct": 17.31,
+      "good_count": 469,
+      "good_pct": 82.43,
+      "fail_count": 100,
+      "fail_pct": 17.57,
       "other_count": 0
     },
     "roster_status": {
-      "good_count": 314,
-      "good_pct": 55.48,
-      "fail_count": 252,
-      "fail_pct": 44.52,
+      "good_count": 323,
+      "good_pct": 56.77,
+      "fail_count": 246,
+      "fail_pct": 43.23,
       "other_count": 0
     },
     "agreements": {
-      "good_count": 409,
-      "good_pct": 72.26,
-      "fail_count": 157,
-      "fail_pct": 27.74,
+      "good_count": 285,
+      "good_pct": 50.09,
+      "fail_count": 284,
+      "fail_pct": 49.91,
       "other_count": 0
     }
   },
@@ -107,95 +107,95 @@
     {
       "city": "Oakland",
       "count": 84,
-      "pct": 14.84
+      "pct": 14.76
     },
     {
       "city": "Piedmont",
       "count": 70,
-      "pct": 12.37
+      "pct": 12.3
     },
     {
       "city": "Fremont",
       "count": 57,
-      "pct": 10.07
+      "pct": 10.02
     },
     {
       "city": "San Jose",
       "count": 57,
-      "pct": 10.07
+      "pct": 10.02
     },
     {
       "city": "Santa Clara",
       "count": 27,
-      "pct": 4.77
+      "pct": 4.75
     },
     {
       "city": "San Francisco",
-      "count": 23,
-      "pct": 4.06
+      "count": 24,
+      "pct": 4.22
     },
     {
       "city": "Mountain View",
       "count": 22,
-      "pct": 3.89
+      "pct": 3.87
     },
     {
       "city": "Dublin",
-      "count": 17,
-      "pct": 3.0
+      "count": 18,
+      "pct": 3.16
     },
     {
       "city": "Sunnyvale",
       "count": 16,
-      "pct": 2.83
+      "pct": 2.81
     },
     {
       "city": "Saratoga",
       "count": 16,
-      "pct": 2.83
+      "pct": 2.81
     },
     {
       "city": "Cupertino",
       "count": 15,
-      "pct": 2.65
+      "pct": 2.64
     },
     {
       "city": "Folsom",
       "count": 12,
-      "pct": 2.12
+      "pct": 2.11
     },
     {
       "city": "Pleasanton",
       "count": 11,
-      "pct": 1.94
+      "pct": 1.93
     },
     {
       "city": "Los Altos",
       "count": 7,
-      "pct": 1.24
+      "pct": 1.23
     },
     {
       "city": "San Ramon",
       "count": 7,
-      "pct": 1.24
+      "pct": 1.23
+    },
+    {
+      "city": "El Dorado Hills",
+      "count": 6,
+      "pct": 1.05
     },
     {
       "city": "Mountain House",
       "count": 6,
-      "pct": 1.06
+      "pct": 1.05
     },
     {
       "city": "Palo Alto",
       "count": 6,
-      "pct": 1.06
+      "pct": 1.05
     },
     {
       "city": "Sacramento",
-      "count": 5,
-      "pct": 0.88
-    },
-    {
-      "city": "El Dorado Hills",
       "count": 5,
       "pct": 0.88
     },
@@ -208,28 +208,28 @@
   "region_summary": [
     {
       "region": "东湾 (East Bay)",
-      "count": 280,
-      "pct": 49.47
+      "count": 281,
+      "pct": 49.38
     },
     {
       "region": "南湾 / 硅谷 (South Bay)",
       "count": 184,
-      "pct": 32.51
+      "pct": 32.34
     },
     {
       "region": "半岛与旧金山 (Peninsula & SF)",
-      "count": 49,
-      "pct": 8.66
+      "count": 50,
+      "pct": 8.79
     },
     {
       "region": "首府圈与中谷 (Sacramento & Valley)",
-      "count": 43,
-      "pct": 7.6
+      "count": 44,
+      "pct": 7.73
     },
     {
       "region": "其他 / 外围区域 (Other)",
       "count": 9,
-      "pct": 1.59
+      "pct": 1.58
     },
     {
       "region": "北湾 (North Bay)",
@@ -272,18 +272,18 @@
   "top_orgs": [
     {
       "org_name": "Family/Community",
-      "count": 225,
-      "pct": 39.75
+      "count": 227,
+      "pct": 39.89
     },
     {
       "org_name": "Piedmont Makers",
       "count": 136,
-      "pct": 24.03
+      "pct": 23.9
     },
     {
       "org_name": "Cabrillo Middle School",
       "count": 12,
-      "pct": 2.12
+      "pct": 2.11
     },
     {
       "org_name": "Town School for Boys",
@@ -303,12 +303,12 @@
     {
       "org_name": "Tom Matsumoto Elementary",
       "count": 7,
-      "pct": 1.24
+      "pct": 1.23
     },
     {
       "org_name": "San Francisco Day School",
-      "count": 5,
-      "pct": 0.88
+      "count": 6,
+      "pct": 1.05
     },
     {
       "org_name": "Foothill Elementary",
@@ -318,12 +318,12 @@
     {
       "org_name": "Nueva School",
       "count": 4,
-      "pct": 0.71
+      "pct": 0.7
     },
     {
       "org_name": "Piedmont makers",
       "count": 4,
-      "pct": 0.71
+      "pct": 0.7
     },
     {
       "org_name": "Ohlone Elementary",
@@ -366,7 +366,7 @@
       "pct": 0.35
     },
     {
-      "org_name": "Mckinley Elementary",
+      "org_name": "Athenian School",
       "count": 2,
       "pct": 0.35
     }
@@ -374,140 +374,141 @@
   "org_category_stats": [
     {
       "category": "Family/Community",
-      "count": 233,
-      "pct": 41.17
+      "count": 235,
+      "pct": 41.3
     },
     {
       "category": "Piedmont Makers",
       "count": 146,
-      "pct": 25.8
+      "pct": 25.66
     },
     {
       "category": "School / Academic Institution",
       "count": 158,
-      "pct": 27.92
+      "pct": 27.77
     },
     {
       "category": "Other / Private Org",
-      "count": 29,
-      "pct": 5.12
+      "count": 30,
+      "pct": 5.27
     }
   ],
   "coaches_stats": [
     {
       "coaches_count": 0,
       "teams": 11,
-      "pct": 1.94
+      "pct": 1.93
     },
     {
       "coaches_count": 1,
       "teams": 67,
-      "pct": 11.84
+      "pct": 11.78
     },
     {
       "coaches_count": 2,
-      "teams": 471,
-      "pct": 83.22
+      "teams": 472,
+      "pct": 82.95
     },
     {
       "coaches_count": 3,
-      "teams": 17,
-      "pct": 3.0
+      "teams": 19,
+      "pct": 3.34
     }
   ],
   "number_stats": {
     "min": 445,
-    "max": 600807,
-    "median": 68871,
-    "mean": 95524.0
+    "max": 600991,
+    "median": 68910,
+    "mean": 96315.2
   },
   "number_buckets": [
     {
       "range_label": "< 10,000 (Veteran/Early Teams)",
       "count": 17,
-      "pct": 3.0
+      "pct": 2.99
     },
     {
       "range_label": "10,000 - 29,999 (Established Teams)",
       "count": 62,
-      "pct": 10.95
+      "pct": 10.9
     },
     {
       "range_label": "30,000 - 49,999 (Mid-Era Teams)",
-      "count": 109,
-      "pct": 19.26
+      "count": 110,
+      "pct": 19.33
     },
     {
       "range_label": "50,000 - 64,999 (Recent Teams 2021-2023)",
       "count": 48,
-      "pct": 8.48
+      "pct": 8.44
     },
     {
       "range_label": "65,000 - 74,999 (New Teams 2024-2025)",
       "count": 144,
-      "pct": 25.44
+      "pct": 25.31
     },
     {
       "range_label": ">= 75,000 (Brand New Teams 2025-2026)",
-      "count": 186,
-      "pct": 32.86
+      "count": 188,
+      "pct": 33.04
     }
   ],
   "prog_status_breakdown": {
     "FIRST LEGO League: Challenge": {
       "total": 371,
-      "ready_good": 227,
-      "ready_good_pct": 61.19,
+      "ready_good": 226,
+      "ready_good_pct": 60.92,
       "status_details": {
         "pending_national_screening": 12,
-        "good": 227,
-        "roster_overload": 5,
-        "waiting_invites": 79,
-        "pending_fingerprinting": 22,
-        "waiting_members": 17,
-        "waiting_jotform": 9
+        "good": 226,
+        "roster_overload": 6,
+        "waiting_invites": 80,
+        "pending_fingerprinting": 21,
+        "waiting_members": 16,
+        "waiting_jotform": 10
       }
     },
     "FIRST LEGO League: Explore": {
-      "total": 130,
-      "ready_good": 9,
-      "ready_good_pct": 6.92,
+      "total": 131,
+      "ready_good": 10,
+      "ready_good_pct": 7.63,
       "status_details": {
-        "waiting_invites": 82,
-        "pending_fingerprinting": 30,
-        "waiting_members": 7,
+        "waiting_invites": 81,
+        "pending_fingerprinting": 28,
+        "waiting_members": 5,
         "pending_national_screening": 2,
-        "good": 9
+        "waiting_jotform": 5,
+        "good": 10
       }
     },
     "FIRST LEGO League: Future Edition K-2": {
-      "total": 6,
-      "ready_good": 1,
-      "ready_good_pct": 16.67,
+      "total": 7,
+      "ready_good": 0,
+      "ready_good_pct": 0.0,
       "status_details": {
+        "waiting_jotform": 2,
         "waiting_invites": 4,
-        "good": 1,
         "pending_fingerprinting": 1
       }
     },
     "FIRST LEGO League: Future Edition 3-5": {
       "total": 32,
-      "ready_good": 10,
-      "ready_good_pct": 31.25,
+      "ready_good": 11,
+      "ready_good_pct": 34.38,
       "status_details": {
-        "good": 10,
-        "pending_fingerprinting": 5,
-        "waiting_invites": 12,
+        "good": 11,
+        "pending_fingerprinting": 4,
+        "waiting_invites": 13,
         "waiting_members": 2,
-        "waiting_jotform": 3
+        "waiting_jotform": 2
       }
     },
     "FIRST LEGO League: Future Edition 6-8": {
-      "total": 27,
+      "total": 28,
       "ready_good": 22,
-      "ready_good_pct": 81.48,
+      "ready_good_pct": 78.57,
       "status_details": {
-        "pending_fingerprinting": 1,
+        "pending_fingerprinting": 2,
         "good": 22,
         "waiting_jotform": 1,
         "waiting_invites": 2,
@@ -531,30 +532,30 @@
       }
     },
     "Other / Private Org": {
-      "total": 29,
-      "ready_good": 15,
-      "ready_good_pct": 51.72,
+      "total": 30,
+      "ready_good": 16,
+      "ready_good_pct": 53.33,
       "status_details": {
-        "good": 15,
+        "good": 16,
         "pending_national_screening": 2,
-        "waiting_members": 3,
+        "waiting_jotform": 2,
         "waiting_invites": 7,
-        "waiting_jotform": 1,
+        "waiting_members": 2,
         "pending_fingerprinting": 1
       }
     },
     "Family/Community": {
-      "total": 233,
-      "ready_good": 147,
-      "ready_good_pct": 63.09,
+      "total": 235,
+      "ready_good": 146,
+      "ready_good_pct": 62.13,
       "status_details": {
-        "good": 147,
-        "waiting_members": 12,
-        "waiting_invites": 31,
-        "pending_fingerprinting": 21,
+        "good": 146,
+        "waiting_members": 10,
+        "waiting_invites": 33,
+        "pending_fingerprinting": 17,
+        "waiting_jotform": 16,
         "pending_national_screening": 8,
-        "waiting_jotform": 10,
-        "roster_overload": 4
+        "roster_overload": 5
       }
     },
     "Piedmont Makers": {
@@ -562,67 +563,68 @@
       "ready_good": 4,
       "ready_good_pct": 2.74,
       "status_details": {
-        "waiting_invites": 118,
-        "pending_fingerprinting": 24,
+        "waiting_invites": 117,
+        "pending_fingerprinting": 25,
         "good": 4
       }
     }
   },
-  "registered_events_teams": 238,
+  "registered_events_teams": 240,
   "advancements_breakdown": {
-    "none": 566
+    "none": 497,
+    "advancing": 72
   },
   "history_summary": {
-    "teams_with_history_count": 321,
-    "teams_with_history_pct": 56.71,
-    "teams_with_scores_count": 269,
-    "teams_with_scores_pct": 47.53,
-    "teams_with_awards_count": 87,
-    "teams_with_awards_pct": 15.37,
-    "teams_with_advancements_count": 70,
+    "teams_with_history_count": 324,
+    "teams_with_history_pct": 56.94,
+    "teams_with_scores_count": 264,
+    "teams_with_scores_pct": 46.4,
+    "teams_with_awards_count": 130,
+    "teams_with_awards_pct": 22.85,
+    "teams_with_advancements_count": 115,
     "teams_with_championship_count": 73,
     "experience_tier_stats": [
       {
         "tier": "Rookie (新队伍)",
         "count": 245,
-        "pct": 43.29
+        "pct": 43.06
       },
       {
         "tier": "Veteran (老牌强队)",
         "count": 189,
-        "pct": 33.39
+        "pct": 33.22
       },
       {
         "tier": "Experienced (有参赛经验)",
-        "count": 132,
-        "pct": 23.32
+        "count": 135,
+        "pct": 23.73
       }
     ],
     "score_tier_stats": [
       {
         "tier": "暂无得分记录",
-        "count": 297,
-        "pct": 52.47
+        "count": 305,
+        "pct": 53.6
       },
       {
         "tier": "<300 (入门发展)",
-        "count": 165,
-        "pct": 29.15
+        "count": 153,
+        "pct": 26.89
       },
       {
         "tier": "300-399 (中坚晋级)",
-        "count": 82,
-        "pct": 14.49
+        "count": 88,
+        "pct": 15.47
       },
       {
         "tier": "400-499 (一档强队)",
-        "count": 18,
-        "pct": 3.18
+        "count": 19,
+        "pct": 3.34
       },
       {
         "tier": "500+ (争冠顶尖)",
         "count": 4,
-        "pct": 0.71
+        "pct": 0.7
       }
     ],
     "top_scoring_teams": [
@@ -633,10 +635,10 @@
         "region": "南湾 / 硅谷 (South Bay)",
         "program": "FIRST LEGO League: Challenge",
         "max_score": 540.0,
-        "avg_score": 384.0,
+        "avg_score": 471.0,
         "best_ranking": 1,
-        "awards_count": 11,
-        "advancements_count": 2,
+        "awards_count": 13,
+        "advancements_count": 3,
         "seasons": [
           "2023 - MASTERPIECE (Challenge)",
           "2024 - SUBMERGED (Challenge)",
@@ -652,10 +654,10 @@
         "region": "南湾 / 硅谷 (South Bay)",
         "program": "FIRST LEGO League: Challenge",
         "max_score": 515.0,
-        "avg_score": 336.0,
+        "avg_score": 428.0,
         "best_ranking": 1,
-        "awards_count": 6,
-        "advancements_count": 2,
+        "awards_count": 8,
+        "advancements_count": 3,
         "seasons": [
           "2023 - MASTERPIECE (Challenge)",
           "2024 - SUBMERGED (Challenge)",
@@ -673,8 +675,8 @@
         "max_score": 515.0,
         "avg_score": 365.8,
         "best_ranking": 1,
-        "awards_count": 14,
-        "advancements_count": 3,
+        "awards_count": 15,
+        "advancements_count": 4,
         "seasons": [
           "2023 - MASTERPIECE (Challenge)",
           "2024 - SUBMERGED (Challenge)",
@@ -692,7 +694,7 @@
         "max_score": 505.0,
         "avg_score": 330.0,
         "best_ranking": 1,
-        "awards_count": 1,
+        "awards_count": 2,
         "advancements_count": 0,
         "seasons": [
           "2023 - MASTERPIECE (Challenge)",
@@ -711,8 +713,8 @@
         "max_score": 485.0,
         "avg_score": 420.0,
         "best_ranking": 1,
-        "awards_count": 2,
-        "advancements_count": 1,
+        "awards_count": 4,
+        "advancements_count": 2,
         "seasons": [
           "2024 - SUBMERGED (Challenge)",
           "2025 - UNEARTHED (Challenge)",
@@ -727,7 +729,7 @@
         "region": "东湾 (East Bay)",
         "program": "FIRST LEGO League: Challenge",
         "max_score": 480.0,
-        "avg_score": 300.0,
+        "avg_score": 401.7,
         "best_ranking": 2,
         "awards_count": 0,
         "advancements_count": 1,
@@ -780,8 +782,8 @@
         "max_score": 465.0,
         "avg_score": 266.7,
         "best_ranking": 1,
-        "awards_count": 1,
-        "advancements_count": 0,
+        "awards_count": 2,
+        "advancements_count": 1,
         "seasons": [
           "2024 - SUBMERGED (Challenge)",
           "2025 - UNEARTHED (Challenge)",
@@ -815,10 +817,10 @@
         "region": "南湾 / 硅谷 (South Bay)",
         "program": "FIRST LEGO League: Challenge",
         "max_score": 450.0,
-        "avg_score": 245.0,
-        "best_ranking": 4,
-        "awards_count": 2,
-        "advancements_count": 1,
+        "avg_score": 315.0,
+        "best_ranking": 2,
+        "awards_count": 3,
+        "advancements_count": 2,
         "seasons": [
           "2024 - SUBMERGED (Challenge)",
           "2025 - UNEARTHED (Challenge)",
@@ -833,10 +835,10 @@
         "region": "南湾 / 硅谷 (South Bay)",
         "program": "FIRST LEGO League: Challenge",
         "max_score": 440.0,
-        "avg_score": 273.3,
+        "avg_score": 370.0,
         "best_ranking": 1,
-        "awards_count": 1,
-        "advancements_count": 1,
+        "awards_count": 2,
+        "advancements_count": 2,
         "seasons": [
           "2025 - UNEARTHED (Challenge)",
           "2026 - BIOGLOW (Challenge)"
@@ -852,8 +854,8 @@
         "max_score": 440.0,
         "avg_score": 405.0,
         "best_ranking": 1,
-        "awards_count": 0,
-        "advancements_count": 0,
+        "awards_count": 1,
+        "advancements_count": 1,
         "seasons": [
           "2025 - UNEARTHED (Challenge)",
           "2026 - BIOGLOW (Challenge)"
@@ -869,8 +871,8 @@
         "max_score": 435.0,
         "avg_score": 372.0,
         "best_ranking": 2,
-        "awards_count": 3,
-        "advancements_count": 2,
+        "awards_count": 4,
+        "advancements_count": 3,
         "seasons": [
           "2023 - MASTERPIECE (Challenge)",
           "2024 - SUBMERGED (Challenge)",
@@ -903,9 +905,9 @@
         "region": "南湾 / 硅谷 (South Bay)",
         "program": "FIRST LEGO League: Challenge",
         "max_score": 430.0,
-        "avg_score": 256.2,
+        "avg_score": 333.8,
         "best_ranking": 2,
-        "awards_count": 3,
+        "awards_count": 4,
         "advancements_count": 1,
         "seasons": [
           "2024 - SUBMERGED (Challenge)",
@@ -923,8 +925,8 @@
         "max_score": 425.0,
         "avg_score": 362.5,
         "best_ranking": 2,
-        "awards_count": 6,
-        "advancements_count": 3,
+        "awards_count": 8,
+        "advancements_count": 4,
         "seasons": [
           "2023 - MASTERPIECE (Challenge)",
           "2024 - SUBMERGED (Challenge)",
@@ -934,16 +936,34 @@
         "events_count": 7
       },
       {
+        "number": 65020,
+        "name": "The Golden Huskies",
+        "city": "Palo Alto",
+        "region": "南湾 / 硅谷 (South Bay)",
+        "program": "FIRST LEGO League: Challenge",
+        "max_score": 410.0,
+        "avg_score": 350.0,
+        "best_ranking": 1,
+        "awards_count": 4,
+        "advancements_count": 2,
+        "seasons": [
+          "2024 - SUBMERGED (Challenge)",
+          "2025 - UNEARTHED (Challenge)",
+          "2026 - BIOGLOW (Challenge)"
+        ],
+        "events_count": 4
+      },
+      {
         "number": 66820,
         "name": "W Robotics",
         "city": "Cupertino",
         "region": "南湾 / 硅谷 (South Bay)",
         "program": "FIRST LEGO League: Challenge",
         "max_score": 410.0,
-        "avg_score": 270.0,
+        "avg_score": 353.8,
         "best_ranking": 1,
         "awards_count": 3,
-        "advancements_count": 1,
+        "advancements_count": 2,
         "seasons": [
           "2024 - SUBMERGED (Challenge)",
           "2025 - UNEARTHED (Challenge)",
@@ -960,31 +980,12 @@
         "max_score": 410.0,
         "avg_score": 410.0,
         "best_ranking": 1,
-        "awards_count": 0,
-        "advancements_count": 0,
+        "awards_count": 2,
+        "advancements_count": 1,
         "seasons": [
           "2026 - BIOGLOW (Challenge)"
         ],
         "events_count": 1
-      },
-      {
-        "number": 60507,
-        "name": "Team Prime",
-        "city": "Mountain House",
-        "region": "首府圈与中谷 (Sacramento & Valley)",
-        "program": "FIRST LEGO League: Challenge",
-        "max_score": 400.0,
-        "avg_score": 307.0,
-        "best_ranking": 1,
-        "awards_count": 0,
-        "advancements_count": 2,
-        "seasons": [
-          "2023 - MASTERPIECE (Challenge)",
-          "2024 - SUBMERGED (Challenge)",
-          "2025 - UNEARTHED (Challenge)",
-          "2026 - BIOGLOW (Challenge)"
-        ],
-        "events_count": 6
       }
     ],
     "top_awarded_teams": [
@@ -993,9 +994,9 @@
         "name": "iBots",
         "city": "San Jose",
         "region": "南湾 / 硅谷 (South Bay)",
-        "awards_count": 14,
+        "awards_count": 15,
         "max_score": 515.0,
-        "advancements_count": 3,
+        "advancements_count": 4,
         "seasons": [
           "2023 - MASTERPIECE (Challenge)",
           "2024 - SUBMERGED (Challenge)",
@@ -1014,9 +1015,9 @@
         "name": "Brain Bots",
         "city": "San Jose",
         "region": "南湾 / 硅谷 (South Bay)",
-        "awards_count": 11,
+        "awards_count": 13,
         "max_score": 540.0,
-        "advancements_count": 2,
+        "advancements_count": 3,
         "seasons": [
           "2023 - MASTERPIECE (Challenge)",
           "2024 - SUBMERGED (Challenge)",
@@ -1035,9 +1036,9 @@
         "name": "Menlo Park Narleaotters",
         "city": "Menlo Park",
         "region": "半岛与旧金山 (Peninsula & SF)",
-        "awards_count": 6,
+        "awards_count": 8,
         "max_score": 425.0,
-        "advancements_count": 3,
+        "advancements_count": 4,
         "seasons": [
           "2023 - MASTERPIECE (Challenge)",
           "2024 - SUBMERGED (Challenge)",
@@ -1056,9 +1057,9 @@
         "name": "Lego Artisans",
         "city": "Cupertino",
         "region": "南湾 / 硅谷 (South Bay)",
-        "awards_count": 6,
+        "awards_count": 8,
         "max_score": 515.0,
-        "advancements_count": 2,
+        "advancements_count": 3,
         "seasons": [
           "2023 - MASTERPIECE (Challenge)",
           "2024 - SUBMERGED (Challenge)",
@@ -1070,6 +1071,67 @@
           "Robot Performance Award",
           "Robot Performance Award",
           "Champion's Award"
+        ]
+      },
+      {
+        "number": 66292,
+        "name": "CookieBots",
+        "city": "Danville",
+        "region": "东湾 (East Bay)",
+        "awards_count": 6,
+        "max_score": 380.0,
+        "advancements_count": 3,
+        "seasons": [
+          "2024 - SUBMERGED (Challenge)",
+          "2025 - UNEARTHED (Challenge)",
+          "2026 - BIOGLOW (Challenge)"
+        ],
+        "sample_awards": [
+          "Robot Design Award",
+          "Coach/Mentor Award",
+          "Core Values Award",
+          "CT Kids Choice Award:  Best team giveaway"
+        ]
+      },
+      {
+        "number": 40997,
+        "name": "Denman Robotics",
+        "city": "San Francisco",
+        "region": "半岛与旧金山 (Peninsula & SF)",
+        "awards_count": 5,
+        "max_score": 230.0,
+        "advancements_count": 2,
+        "seasons": [
+          "2023 - MASTERPIECE (Challenge)",
+          "2024 - SUBMERGED (Challenge)",
+          "2025 - UNEARTHED (Challenge)",
+          "2026 - BIOGLOW (Challenge)"
+        ],
+        "sample_awards": [
+          "Innovation Project Award",
+          "CT Kids Choice Award:  Coolest Innovation Project",
+          "Innovation Project Award",
+          "Coach/Mentor Award"
+        ]
+      },
+      {
+        "number": 68202,
+        "name": "Curious Earthlings",
+        "city": "Fremont",
+        "region": "东湾 (East Bay)",
+        "awards_count": 5,
+        "max_score": 375.0,
+        "advancements_count": 2,
+        "seasons": [
+          "2024 - SUBMERGED (Challenge)",
+          "2025 - UNEARTHED (Challenge)",
+          "2026 - BIOGLOW (Challenge)"
+        ],
+        "sample_awards": [
+          "Robot Design Award",
+          "CT Kids Choice Award:  Favorite team chant",
+          "Champion's Award",
+          "Innovation Project Award"
         ]
       },
       {
@@ -1134,142 +1196,24 @@
         ]
       },
       {
-        "number": 66292,
-        "name": "CookieBots",
-        "city": "Danville",
-        "region": "东湾 (East Bay)",
+        "number": 52943,
+        "name": "Some Assembly Required",
+        "city": "San Francisco",
+        "region": "半岛与旧金山 (Peninsula & SF)",
         "awards_count": 4,
-        "max_score": 380.0,
-        "advancements_count": 2,
+        "max_score": 270.0,
+        "advancements_count": 3,
         "seasons": [
+          "2023 - MASTERPIECE (Challenge)",
           "2024 - SUBMERGED (Challenge)",
           "2025 - UNEARTHED (Challenge)",
           "2026 - BIOGLOW (Challenge)"
         ],
         "sample_awards": [
+          "Core Values Award",
           "Robot Design Award",
           "Coach/Mentor Award",
-          "Core Values Award",
-          "CT Kids Choice Award:  Best team giveaway"
-        ]
-      },
-      {
-        "number": 68202,
-        "name": "Curious Earthlings",
-        "city": "Fremont",
-        "region": "东湾 (East Bay)",
-        "awards_count": 4,
-        "max_score": 375.0,
-        "advancements_count": 2,
-        "seasons": [
-          "2024 - SUBMERGED (Challenge)",
-          "2025 - UNEARTHED (Challenge)",
-          "2026 - BIOGLOW (Challenge)"
-        ],
-        "sample_awards": [
-          "Robot Design Award",
-          "CT Kids Choice Award:  Favorite team chant",
-          "Champion's Award",
-          "Innovation Project Award"
-        ]
-      },
-      {
-        "number": 445,
-        "name": "Matsuyama RoboPines",
-        "city": "Sacramento",
-        "region": "首府圈与中谷 (Sacramento & Valley)",
-        "awards_count": 3,
-        "max_score": 160.0,
-        "advancements_count": 1,
-        "seasons": [
-          "2023 - MASTERPIECE (Challenge)",
-          "2024 - SUBMERGED (Challenge)",
-          "2025 - UNEARTHED (Challenge)"
-        ],
-        "sample_awards": [
-          "Core Values Award",
-          "Core Values Award",
-          "Coach/Mentor Award"
-        ]
-      },
-      {
-        "number": 4416,
-        "name": "F1L Racers",
-        "city": "Santa Clara",
-        "region": "南湾 / 硅谷 (South Bay)",
-        "awards_count": 3,
-        "max_score": 275.0,
-        "advancements_count": 2,
-        "seasons": [
-          "2023 - MASTERPIECE (Challenge)",
-          "2024 - SUBMERGED (Challenge)",
-          "2025 - UNEARTHED (Challenge)",
-          "2026 - BIOGLOW (Challenge)"
-        ],
-        "sample_awards": [
-          "Core Values Award",
-          "Champion's Award",
           "Core Values Award"
-        ]
-      },
-      {
-        "number": 7052,
-        "name": "BioBees",
-        "city": "San Francisco",
-        "region": "半岛与旧金山 (Peninsula & SF)",
-        "awards_count": 3,
-        "max_score": 345.0,
-        "advancements_count": 1,
-        "seasons": [
-          "2023 - MASTERPIECE (Challenge)",
-          "2024 - SUBMERGED (Challenge)",
-          "2025 - UNEARTHED (Challenge)",
-          "2026 - BIOGLOW (Challenge)"
-        ],
-        "sample_awards": [
-          "Champion's Award",
-          "Robot Performance Award",
-          "Innovation Project Award"
-        ]
-      },
-      {
-        "number": 25572,
-        "name": "Team Monkeys",
-        "city": "Santa Clara",
-        "region": "南湾 / 硅谷 (South Bay)",
-        "awards_count": 3,
-        "max_score": 320.0,
-        "advancements_count": 2,
-        "seasons": [
-          "2023 - MASTERPIECE (Challenge)",
-          "2024 - SUBMERGED (Challenge)",
-          "2025 - UNEARTHED (Challenge)",
-          "2026 - BIOGLOW (Challenge)"
-        ],
-        "sample_awards": [
-          "Robot Design Award",
-          "Innovation Project Award",
-          "Rising All-Star Award"
-        ]
-      },
-      {
-        "number": 40997,
-        "name": "Denman Robotics",
-        "city": "San Francisco",
-        "region": "半岛与旧金山 (Peninsula & SF)",
-        "awards_count": 3,
-        "max_score": 230.0,
-        "advancements_count": 1,
-        "seasons": [
-          "2023 - MASTERPIECE (Challenge)",
-          "2024 - SUBMERGED (Challenge)",
-          "2025 - UNEARTHED (Challenge)",
-          "2026 - BIOGLOW (Challenge)"
-        ],
-        "sample_awards": [
-          "Innovation Project Award",
-          "CT Kids Choice Award:  Coolest Innovation Project",
-          "Innovation Project Award"
         ]
       },
       {
@@ -1277,9 +1221,9 @@
         "name": "RoboRise",
         "city": "Foster City",
         "region": "半岛与旧金山 (Peninsula & SF)",
-        "awards_count": 3,
+        "awards_count": 4,
         "max_score": 435.0,
-        "advancements_count": 2,
+        "advancements_count": 3,
         "seasons": [
           "2023 - MASTERPIECE (Challenge)",
           "2024 - SUBMERGED (Challenge)",
@@ -1289,33 +1233,94 @@
         "sample_awards": [
           "Rising All-Star Award",
           "Champion's Award",
+          "Innovation Project Award",
           "Innovation Project Award"
+        ]
+      },
+      {
+        "number": 65020,
+        "name": "The Golden Huskies",
+        "city": "Palo Alto",
+        "region": "南湾 / 硅谷 (South Bay)",
+        "awards_count": 4,
+        "max_score": 410.0,
+        "advancements_count": 2,
+        "seasons": [
+          "2024 - SUBMERGED (Challenge)",
+          "2025 - UNEARTHED (Challenge)",
+          "2026 - BIOGLOW (Challenge)"
+        ],
+        "sample_awards": [
+          "Champion's Award",
+          "Robot Performance Award",
+          "CT Kids Choice Award:  Favorite Team Costume",
+          "Champion's Award"
+        ]
+      },
+      {
+        "number": 65258,
+        "name": "CrypticButterflies",
+        "city": "San Jose",
+        "region": "南湾 / 硅谷 (South Bay)",
+        "awards_count": 4,
+        "max_score": 485.0,
+        "advancements_count": 2,
+        "seasons": [
+          "2024 - SUBMERGED (Challenge)",
+          "2025 - UNEARTHED (Challenge)",
+          "2026 - BIOGLOW (Challenge)"
+        ],
+        "sample_awards": [
+          "Robot Performance Award",
+          "Robot Performance Award",
+          "Robot Performance Award",
+          "Champion's Award"
+        ]
+      },
+      {
+        "number": 70148,
+        "name": "TerraKnights",
+        "city": "San Jose",
+        "region": "南湾 / 硅谷 (South Bay)",
+        "awards_count": 4,
+        "max_score": 430.0,
+        "advancements_count": 1,
+        "seasons": [
+          "2024 - SUBMERGED (Challenge)",
+          "2025 - UNEARTHED (Challenge)",
+          "2026 - BIOGLOW (Challenge)"
+        ],
+        "sample_awards": [
+          "Innovation Project Award",
+          "Core Values Award",
+          "Coach/Mentor Award",
+          "Coach/Mentor Award"
         ]
       }
     ],
     "readiness_by_exp": {
       "Veteran (老牌强队)": {
         "total": 189,
-        "ready_count": 152,
-        "ready_pct": 80.42
+        "ready_count": 151,
+        "ready_pct": 79.89
       },
       "Experienced (有参赛经验)": {
-        "total": 132,
-        "ready_count": 98,
-        "ready_pct": 74.24
+        "total": 135,
+        "ready_count": 97,
+        "ready_pct": 71.85
       },
       "Rookie (新队伍)": {
         "total": 245,
-        "ready_count": 19,
-        "ready_pct": 7.76
+        "ready_count": 21,
+        "ready_pct": 8.57
       }
     },
     "regional_history_summary": [
       {
         "region": "东湾 (East Bay)",
-        "total_teams": 280,
+        "total_teams": 281,
         "veterans": 66,
-        "veteran_pct": 23.57,
+        "veteran_pct": 23.49,
         "elite_scorers_400plus": 2
       },
       {
@@ -1323,20 +1328,20 @@
         "total_teams": 184,
         "veterans": 71,
         "veteran_pct": 38.59,
-        "elite_scorers_400plus": 12
+        "elite_scorers_400plus": 13
       },
       {
         "region": "半岛与旧金山 (Peninsula & SF)",
-        "total_teams": 49,
+        "total_teams": 50,
         "veterans": 29,
-        "veteran_pct": 59.18,
+        "veteran_pct": 58.0,
         "elite_scorers_400plus": 3
       },
       {
         "region": "首府圈与中谷 (Sacramento & Valley)",
-        "total_teams": 43,
+        "total_teams": 44,
         "veterans": 22,
-        "veteran_pct": 51.16,
+        "veteran_pct": 50.0,
         "elite_scorers_400plus": 5
       },
       {

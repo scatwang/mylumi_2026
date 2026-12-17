@@ -46,7 +46,7 @@
         "city": "Mountain House",
         "org_name": "Family/Community"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -58,7 +58,7 @@
         "city": "Modesto",
         "org_name": "Big Valley Christian"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -94,7 +94,7 @@
         "city": "Mountain House",
         "org_name": "Family/Community"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     }
   ]

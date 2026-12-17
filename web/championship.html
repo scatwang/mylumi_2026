@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NorCal FLL BIOGLOW 2026 · 决赛赛区实力与晋级全景分析</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="auth.js"></script>
+  <style>
+    :root {
+      --bg-base: #060810;
+      --bg-surface: rgba(16, 22, 38, 0.78);
+      --bg-surface-hover: rgba(24, 32, 56, 0.88);
+      --border-subtle: rgba(0, 242, 254, 0.14);
+      --border-strong: rgba(0, 242, 254, 0.35);
+
+      --cyan-neon: #00f2fe;
+      --cyan-glow: rgba(0, 242, 254, 0.32);
+      --purple-neon: #a855f7;
+      --emerald-neon: #10b981;
+      --amber-neon: #f59e0b;
+      --rose-neon: #f43f5e;
+      --crane-color: #f472b6;
+      --crane-bg: rgba(244, 114, 182, 0.14);
+      --crane-border: rgba(244, 114, 182, 0.38);
+      --bay-color: #38bdf8;
+      --bay-bg: rgba(56, 189, 248, 0.14);
+      --bay-border: rgba(56, 189, 248, 0.38);
+
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+
+      --font-heading: 'Outfit', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.5;
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(244, 114, 182, 0.06) 0%, transparent 38%),
+        radial-gradient(circle at 88% 22%, rgba(56, 189, 248, 0.07) 0%, transparent 40%),
+        radial-gradient(circle at 50% 85%, rgba(168, 85, 247, 0.05) 0%, transparent 45%);
+      background-attachment: fixed;
+    }
+
+    .glow-orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(140px);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .orb-1 { top: -110px; left: 12%; width: 420px; height: 420px; background: rgba(244, 114, 182, 0.08); }
+    .orb-2 { bottom: -140px; right: 10%; width: 520px; height: 520px; background: rgba(56, 189, 248, 0.08); }
+
+    /* Sticky Header */
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(16px);
+      background: rgba(6, 8, 16, 0.88);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 14px 28px;
+    }
+    .header-inner {
+      max-width: 1600px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo-badge {
+      background: linear-gradient(135deg, var(--cyan-neon), var(--purple-neon));
+      color: #060810;
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 1.15rem;
+      padding: 6px 12px;
+      border-radius: 8px;
+      box-shadow: 0 0 18px var(--cyan-glow);
+    }
+    .title-group h1 {
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .title-group .subtitle {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+    .nav-tabs {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .nav-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.86rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.03);
+      transition: all 0.18s ease;
+    }
+    .nav-link:hover {
+      color: var(--text-main);
+      border-color: var(--border-strong);
+      background: rgba(0, 242, 254, 0.08);
+    }
+    .nav-link.active {
+      color: #0a0d17;
+      background: var(--cyan-neon);
+      font-weight: 600;
+      border-color: transparent;
+      box-shadow: 0 0 16px var(--cyan-glow);
+    }
+    .header-season-tag {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald-neon);
+      box-shadow: 0 0 10px var(--emerald-neon);
+    }
+
+    /* Main Layout */
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 28px 28px 64px;
+    }
+
+    /* Hero & KPIs */
+    .hero {
+      margin-bottom: 24px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #fde047;
+      background: rgba(250, 204, 21, 0.12);
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      margin-bottom: 10px;
+    }
+    .hero h2 {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      max-width: 960px;
+      margin-bottom: 16px;
+    }
+    .status-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: rgba(245, 158, 11, 0.09);
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      color: #fcd34d;
+      font-size: 0.85rem;
+      margin-bottom: 20px;
+    }
+    .status-banner.official {
+      background: rgba(16, 185, 129, 0.1);
+      border-color: rgba(16, 185, 129, 0.35);
+      color: #6ee7b7;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .kpi-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 18px 20px;
+      backdrop-filter: blur(12px);
+    }
+    .kpi-label { font-size: 0.78rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .kpi-value { font-family: var(--font-heading); font-size: 1.9rem; font-weight: 800; margin: 4px 0; }
+    .kpi-sub { font-size: 0.8rem; color: var(--text-dim); }
+    .text-cyan { color: var(--cyan-neon); }
+    .text-emerald { color: var(--emerald-neon); }
+    .text-amber { color: var(--amber-neon); }
+    .text-purple { color: var(--purple-neon); }
+    .text-crane { color: var(--crane-color); }
+    .text-bay { color: var(--bay-color); }
+
+    /* Section Header */
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 28px 0 14px;
+    }
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: 1.3rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-sub {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Dual Division Comparison */
+    .division-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .div-card {
+      background: var(--bg-surface);
+      border-radius: 16px;
+      padding: 22px;
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(12px);
+    }
+    .div-card.crane { border-color: var(--crane-border); box-shadow: inset 0 1px 0 rgba(244, 114, 182, 0.25); }
+    .div-card.checkerspot { border-color: var(--bay-border); box-shadow: inset 0 1px 0 rgba(56, 189, 248, 0.25); }
+
+    .div-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .div-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+    .div-badge.crane { background: var(--crane-bg); color: var(--crane-color); border: 1px solid var(--crane-border); }
+    .div-badge.checkerspot { background: var(--bay-bg); color: var(--bay-color); border: 1px solid var(--bay-border); }
+    .div-en-name { font-size: 0.82rem; color: var(--text-muted); margin-top: 6px; }
+    .div-region { font-size: 0.78rem; color: var(--text-dim); margin-top: 2px; }
+
+    .div-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+    .mini-stat {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .mini-stat .lbl { font-size: 0.72rem; color: var(--text-muted); }
+    .mini-stat .val { font-family: var(--font-mono); font-size: 1.15rem; font-weight: 700; margin-top: 2px; }
+    .mini-stat .hint { font-size: 0.7rem; color: var(--text-dim); }
+
+    /* Score Histogram Bars */
+    .hist-box {
+      margin-top: 12px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .hist-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+    .hist-row {
+      display: grid;
+      grid-template-columns: 62px 1fr 34px;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+      font-size: 0.78rem;
+    }
+    .hist-label { font-family: var(--font-mono); color: var(--text-muted); text-align: right; }
+    .hist-track {
+      height: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .hist-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+    .hist-fill.crane { background: linear-gradient(90deg, #ec4899, #f472b6); }
+    .hist-fill.checkerspot { background: linear-gradient(90deg, #0284c7, #38bdf8); }
+    .hist-count { font-family: var(--font-mono); color: var(--text-main); font-weight: 600; }
+
+    /* Top 5 Seeds inside division card */
+    .seeds-list {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .seed-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 8px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .seed-item:hover { background: rgba(255, 255, 255, 0.05); }
+    .seed-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .seed-rank {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .seed-score { font-family: var(--font-mono); font-weight: 700; }
+
+    /* QT Feeder Table */
+    .qt-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+      margin-top: 8px;
+    }
+    .qt-table th {
+      text-align: left;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      padding: 8px 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .qt-table td {
+      padding: 9px 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .qt-table tbody tr {
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .qt-table tbody tr:hover { background: rgba(255, 255, 255, 0.05); }
+    .qt-table tbody tr.selected-qt { background: rgba(0, 242, 254, 0.12); }
+
+    /* Controls & Pills */
+    .controls-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .controls-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .pill-group {
+      display: inline-flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 4px;
+      border-radius: 999px;
+    }
+    .pill-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-family: var(--font-body);
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pill-btn:hover { color: var(--text-main); background: rgba(255, 255, 255, 0.06); }
+    .pill-btn.active {
+      background: var(--cyan-neon);
+      color: #060810;
+      font-weight: 700;
+      box-shadow: 0 0 12px var(--cyan-glow);
+    }
+    .pill-btn.active.crane { background: var(--crane-color); box-shadow: 0 0 12px rgba(244, 114, 182, 0.45); }
+    .pill-btn.active.checkerspot { background: var(--bay-color); box-shadow: 0 0 12px rgba(56, 189, 248, 0.45); }
+
+    .search-input, .select-input {
+      background: rgba(6, 8, 16, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      font-size: 0.84rem;
+      padding: 8px 12px;
+      border-radius: 10px;
+      outline: none;
+    }
+    .search-input:focus, .select-input:focus { border-color: var(--cyan-neon); }
+    .search-input { min-width: 240px; }
+
+    .action-btn {
+      background: rgba(250, 204, 21, 0.12);
+      border: 1px solid rgba(250, 204, 21, 0.38);
+      color: #fde047;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .action-btn:hover { background: rgba(250, 204, 21, 0.22); }
+    .action-btn.secondary {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.15);
+      color: var(--text-muted);
+    }
+
+    /* Batch Watchlist Box */
+    .batch-box {
+      display: none;
+      background: rgba(6, 8, 16, 0.82);
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 4px;
+    }
+    .batch-box.open { display: block; }
+    .batch-box textarea {
+      width: 100%;
+      min-height: 76px;
+      background: rgba(16, 22, 38, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      color: var(--text-main);
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      padding: 10px;
+      margin: 8px 0;
+      resize: vertical;
+    }
+
+    /* Main Scouting Table */
+    .table-wrap {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow-x: auto;
+    }
+    .roster-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+    .roster-table th {
+      text-align: left;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 12px 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      white-space: nowrap;
+      cursor: pointer;
+      user-select: none;
+    }
+    .roster-table th:hover { color: var(--cyan-neon); }
+    .roster-table td {
+      padding: 11px 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      vertical-align: middle;
+    }
+    .roster-table tbody tr.team-row {
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .roster-table tbody tr.team-row:hover { background: rgba(255, 255, 255, 0.04); }
+    .roster-table tbody tr.team-row.starred-row { background: rgba(250, 204, 21, 0.06); }
+
+    .star-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.05rem;
+      color: var(--text-dim);
+      padding: 2px 4px;
+    }
+    .star-btn.active { color: #facc15; text-shadow: 0 0 8px rgba(250, 204, 21, 0.5); }
+
+    .mono { font-family: var(--font-mono); }
+    .score-pill {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+    }
+    .score-400 { background: rgba(168, 85, 247, 0.22); color: #e9d5ff; border: 1px solid rgba(168, 85, 247, 0.5); }
+    .score-350 { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.45); }
+    .score-300 { background: rgba(56, 189, 248, 0.18); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.4); }
+    .score-mid { background: rgba(255, 255, 255, 0.06); color: var(--text-main); }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .tag-crane { background: var(--crane-bg); color: var(--crane-color); border: 1px solid var(--crane-border); }
+    .tag-bay { background: var(--bay-bg); color: var(--bay-color); border: 1px solid var(--bay-border); }
+    .tag-official { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.45); }
+    .tag-projected { background: rgba(0, 242, 254, 0.14); color: #67e8f9; border: 1px solid rgba(0, 242, 254, 0.35); }
+    .tag-bubble { background: rgba(245, 158, 11, 0.16); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.38); }
+    .tag-outside { background: rgba(100, 116, 139, 0.18); color: #94a3b8; }
+    .tag-vet { background: rgba(168, 85, 247, 0.16); color: #d8b4fe; }
+    .tag-rookie { background: rgba(255, 255, 255, 0.07); color: #cbd5e1; }
+
+    /* Detail Drawer Row */
+    .detail-row td {
+      background: rgba(6, 10, 22, 0.85);
+      padding: 16px 20px;
+      border-bottom: 1px solid rgba(0, 242, 254, 0.22);
+    }
+    .detail-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .detail-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .detail-card h4 {
+      font-size: 0.78rem;
+      color: var(--cyan-neon);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+    .rounds-strip {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .round-chip {
+      flex: 1;
+      text-align: center;
+      padding: 6px 8px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .round-chip.best {
+      border-color: var(--emerald-neon);
+      background: rgba(16, 185, 129, 0.14);
+    }
+    .round-chip .rlbl { font-size: 0.7rem; color: var(--text-muted); }
+    .round-chip .rval { font-family: var(--font-mono); font-size: 1rem; font-weight: 700; }
+
+    .footer-note {
+      margin-top: 24px;
+      font-size: 0.78rem;
+      color: var(--text-dim);
+      text-align: center;
+    }
+
+    @media (max-width: 1100px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .division-grid { grid-template-columns: 1fr; }
+      .detail-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .container { padding: 18px 14px 48px; }
+      .kpi-grid { grid-template-columns: 1fr; }
+      .div-stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="logo-badge">FLL</div>
+        <div class="title-group">
+          <h1>NorCal FLL BIOGLOW 2026</h1>
+          <p class="subtitle">Regional Championships Division Scouting & Advancement Matrix</p>
+        </div>
+      </div>
+      <nav class="nav-tabs">
+        <a href="index.html" class="nav-link">🏟️ 预选赛横向对比</a>
+        <a href="leaderboard.html" class="nav-link">🏆 历史战力榜 & 未报名追踪</a>
+        <a href="teams.html" class="nav-link">👥 全部队伍全景看板</a>
+        <a href="event_teams.html" class="nav-link">⚔️ 各场参赛队分析</a>
+        <a href="championship.html" class="nav-link active">👑 决赛赛区分析</a>
+      </nav>
+      <div class="header-season-tag">
+        <span class="live-dot"></span>
+        <span id="hdr-updated">2026 BIOGLOW · 决赛分析</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-badge">👑 2026–2027 BIOGLOW · NorCal 双决赛赛区全景情报</div>
+      <h2>北加双决赛赛区实力对比与晋级预测看板</h2>
+      <p class="hero-desc">
+        依据 NorCal FLL 官方 2026 BIOGLOW 晋级规则，全北加 14 场 Challenge 预选赛（QT）固定划入两大决赛赛区：
+        <strong style="color:var(--crane-color);">🦩 沙丘鹤总决赛区 (Delta Sandhill Crane)</strong> 与
+        <strong style="color:var(--bay-color);">🦋 湾斑蝶总决赛区 (Bay Checkerspot)</strong>。
+        本页基于 210 支完赛队伍的实测机器得分、三轮稳定性与历届底蕴，横向对比两大赛区含金量、各场晋级线与潜在夺冠格局。
+      </p>
+
+      <div id="adv-status-banner" class="status-banner"></div>
+
+      <div class="kpi-grid" id="kpi-grid"></div>
+    </section>
+
+    <!-- Section 1: Dual Division Head-to-Head -->
+    <div class="section-header">
+      <div>
+        <h3 class="section-title">⚔️ 双决赛赛区实力对决（沙丘鹤 vs 湾斑蝶）</h3>
+        <p class="section-sub">点击下方切换直方图口径，或点击赛区 Top 5 种子队快速定位分析</p>
+      </div>
+      <div class="pill-group">
+        <button class="pill-btn active" id="hist-mode-all" onclick="setHistMode('all')">全部队伍分布</button>
+        <button class="pill-btn" id="hist-mode-adv" onclick="setHistMode('adv')">模拟晋级池分布</button>
+      </div>
+    </div>
+    <section class="division-grid" id="division-grid"></section>
+
+    <!-- Section 2: QT Feeder Matrix -->
+    <div class="section-header">
+      <div>
+        <h3 class="section-title">🗺️ 14 场预选赛（QT）输送明细与晋级线</h3>
+        <p class="section-sub">按官方名额规则（8–10队给3席、11–13队给4席、14–16队给5席、17–18队给6席）计算；点击任意赛场可筛选下方队伍榜单</p>
+      </div>
+      <button class="action-btn secondary" id="btn-clear-qt" style="display:none;" onclick="selectQT(null)">清除赛场筛选 ✕</button>
+    </div>
+    <section class="division-grid" id="qt-feeder-grid"></section>
+
+    <!-- Section 3: Full Scouting Roster -->
+    <div class="section-header">
+      <div>
+        <h3 class="section-title">📋 决赛赛区战力总榜 & 重点关注对比</h3>
+        <p class="section-sub" id="table-count-sub">加载中...</p>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="action-btn" onclick="toggleBatchBox()">⭐ 批量匹配关注队</button>
+        <button class="action-btn secondary" onclick="clearStars()">清空星标</button>
+      </div>
+    </div>
+
+    <div class="controls-panel">
+      <div class="controls-row">
+        <div class="pill-group" id="div-filter-pills">
+          <button class="pill-btn active" data-div="all" onclick="setDivFilter('all')">全部赛区</button>
+          <button class="pill-btn" data-div="crane" onclick="setDivFilter('crane')">🦩 沙丘鹤</button>
+          <button class="pill-btn" data-div="checkerspot" onclick="setDivFilter('checkerspot')">🦋 湾斑蝶</button>
+        </div>
+
+        <div class="pill-group" id="pool-filter-pills">
+          <button class="pill-btn active" data-pool="projected" onclick="setPoolFilter('projected')">🎯 模拟晋级池</button>
+          <button class="pill-btn" data-pool="bubble" onclick="setPoolFilter('bubble')">🔥 晋级 + 边缘候补</button>
+          <button class="pill-btn" data-pool="all" onclick="setPoolFilter('all')">📋 全量队伍</button>
+          <button class="pill-btn" data-pool="top350" onclick="setPoolFilter('top350')">⚡ 350+ 顶尖强队</button>
+          <button class="pill-btn" data-pool="starred" onclick="setPoolFilter('starred')">⭐ 重点关注 (<span id="star-count">0</span>)</button>
+        </div>
+      </div>
+
+      <div class="controls-row">
+        <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+          <input type="text" class="search-input" id="search-input" placeholder="搜索队号、队名、学校、城市、赛场..." oninput="renderTable()">
+          <select class="select-input" id="qt-select" onchange="selectQT(this.value ? Number(this.value) : null)">
+            <option value="">全部 14 场 QT</option>
+          </select>
+          <select class="select-input" id="exp-select" onchange="renderTable()">
+            <option value="all">全部资历（老队+新军）</option>
+            <option value="veteran">仅老牌队伍 (有往届记录)</option>
+            <option value="rookie">仅新军队伍 (今年首秀)</option>
+          </select>
+        </div>
+        <div style="font-size:0.8rem; color:var(--text-dim);">
+          提示：点击任意行展开三轮详情与历史战绩，点击表头排序
+        </div>
+      </div>
+
+      <!-- Batch Watchlist Panel -->
+      <div class="batch-box" id="batch-box">
+        <div style="font-size:0.84rem; color:#fde047; font-weight:600;">
+          ⭐ 批量输入关注队（支持队号或队名，每行一个或逗号分隔，匹配后自动标星并切换至「重点关注」视图）
+        </div>
+        <textarea id="batch-input" placeholder="例如：&#10;W Robotics&#10;BrainBots&#10;SharkBytes&#10;71598&#10;67749"></textarea>
+        <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          <button class="action-btn" onclick="applyBatchMatch()">匹配并标星对比</button>
+          <button class="action-btn secondary" onclick="toggleBatchBox()">收起</button>
+          <span id="batch-msg" style="font-size:0.8rem; color:var(--text-muted);"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="roster-table">
+        <thead>
+          <tr>
+            <th style="width:36px;">⭐</th>
+            <th onclick="setSort('division_rank')">赛区排名 ↕</th>
+            <th onclick="setSort('norcal_rank')">全北加 ↕</th>
+            <th>队伍信息</th>
+            <th>所属决赛赛区</th>
+            <th>晋级状态</th>
+            <th onclick="setSort('highest_score')">最高分 ↕</th>
+            <th onclick="setSort('avg_round_score')">三轮均分 ↕</th>
+            <th onclick="setSort('spread')">波动极差 ↕</th>
+            <th onclick="setSort('qt_rank')">QT 排名 / 赛场 ↕</th>
+            <th>资历 / 往届</th>
+          </tr>
+        </thead>
+        <tbody id="roster-tbody"></tbody>
+      </table>
+    </div>
+
+    <div class="footer-note" id="footer-note"></div>
+  </main>
+
+  <script src="championship_data.js"></script>
+  <script>
+    const DATA = window.CHAMPIONSHIP_DATA;
+    const STAR_STORAGE_KEY = 'fll_2026_champ_starred_teams';
+
+    let state = {
+      divFilter: 'all',
+      poolFilter: 'projected',
+      qtFilter: null,
+      histMode: 'all',
+      sortKey: 'highest_score',
+      sortDir: 'desc',
+      expandedTeam: null,
+      starred: new Set(JSON.parse(localStorage.getItem(STAR_STORAGE_KEY) || '[]'))
+    };
+
+    function saveStars() {
+      localStorage.setItem(STAR_STORAGE_KEY, JSON.stringify([...state.starred]));
+      document.getElementById('star-count').textContent = state.starred.size;
+    }
+
+    function fmtScore(v) {
+      if (v === null || v === undefined) return '-';
+      return Number.isInteger(v) ? String(v) : v.toFixed(1);
+    }
+
+    function scoreClass(s) {
+      if (s === null || s === undefined) return 'score-mid';
+      if (s >= 400) return 'score-400';
+      if (s >= 350) return 'score-350';
+      if (s >= 300) return 'score-300';
+      return 'score-mid';
+    }
+
+    function advBadge(t) {
+      if (t.adv_status === 'official') return '<span class="tag tag-official">✓ 官方晋级</span>';
+      if (t.adv_status === 'waitlist') return '<span class="tag tag-bubble">候补名单</span>';
+      if (t.adv_status === 'projected') return '<span class="tag tag-projected">🎯 模拟晋级</span>';
+      if (t.adv_status === 'bubble') return '<span class="tag tag-bubble">🔥 晋级边缘</span>';
+      return '<span class="tag tag-outside">线外</span>';
+    }
+
+    function renderHero() {
+      const s = DATA.summary;
+      const crane = DATA.divisions.crane;
+      const bay = DATA.divisions.checkerspot;
+
+      document.getElementById('hdr-updated').textContent = `数据更新：${DATA.generated_at}`;
+
+      const banner = document.getElementById('adv-status-banner');
+      if (DATA.official_advancement_published) {
+        banner.classList.add('official');
+        const pubQts = DATA.official_advancement_qts || s.total_qts;
+        const pubTeams = DATA.official_advancement_teams || s.total_slots;
+        if (pubQts < s.total_qts) {
+          const pendingNames = DATA.qts.filter(q => !q.official_adv_published).map(q => q.short_name).join('、');
+          banner.innerHTML = `<span>✅ <strong>MyLumi 已公布 ${pubQts}/${s.total_qts} 场官方晋级名单（${pubTeams} 支已确认）</strong>：未公布的 ${s.total_qts - pubQts} 场（${pendingNames}）暂按 Robot Game 排名模拟。</span><span>共 ${s.total_slots} 个决赛席位</span>`;
+        } else {
+          banner.innerHTML = `<span>✅ <strong>MyLumi 已公布全部官方晋级名单（${pubTeams} 支已确认）</strong>：下方晋级状态已自动切换为官方确认结果。</span><span>共 ${s.total_slots} 个决赛席位</span>`;
+        }
+      } else {
+        banner.innerHTML = `<span>ℹ️ <strong>当前为模拟晋级模式</strong>：MyLumi 尚未公布 2026 BIOGLOW 各场奖项与官方晋级名单，当前「🎯 模拟晋级池」按各 QT 机器排名 Top N（官方席位数）估算，实际晋级由 Champions Award 综合评审（机器+项目+设计+核心价值）决定，边缘队（N+1 ~ N+2）均有翻盘可能。</span><span>待官方公布后运行爬虫即可自动切换</span>`;
+      }
+
+      document.getElementById('kpi-grid').innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-label">总决赛官方席位</div>
+          <div class="kpi-value text-cyan">${s.total_slots} 席</div>
+          <div class="kpi-sub">🦩 沙丘鹤 ${crane.total_slots} 席 · 🦋 湾斑蝶 ${bay.total_slots} 席</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">完赛 QT / 队伍总数</div>
+          <div class="kpi-value text-emerald">${s.completed_qts}/${s.total_qts} 场 · ${s.total_teams} 队</div>
+          <div class="kpi-sub">全北加均分 ${s.avg_score} · 中位数 ${s.median_score}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">2026 全北加最高分</div>
+          <div class="kpi-value text-purple">${fmtScore(s.max_score)} pts</div>
+          <div class="kpi-sub">${s.max_score_team} · P90线 ${fmtScore(s.p90_score)}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">高分俱乐部 (400+ / 350+)</div>
+          <div class="kpi-value text-amber">${s.count_400} 队 / ${s.count_350} 队</div>
+          <div class="kpi-sub">400+：🦩 ${crane.count_400} 队 vs 🦋 ${bay.count_400} 队</div>
+        </div>
+      `;
+    }
+
+    function renderDivisions() {
+      const grid = document.getElementById('division-grid');
+      const keys = ['crane', 'checkerspot'];
+
+      // Find global max count in histogram for proportional bars
+      let maxHist = 1;
+      keys.forEach(k => {
+        const arr = state.histMode === 'all' ? DATA.divisions[k].histogram_all : DATA.divisions[k].histogram_adv;
+        arr.forEach(b => { if (b.count > maxHist) maxHist = b.count; });
+      });
+
+      grid.innerHTML = keys.map(k => {
+        const d = DATA.divisions[k];
+        const hist = state.histMode === 'all' ? d.histogram_all : d.histogram_adv;
+        const histTitle = state.histMode === 'all' ? `全赛区得分分布 (${d.total_teams} 队)` : `模拟晋级池得分分布 (${d.total_slots} 席)`;
+        const vetPct = d.total_teams ? Math.round((d.veteran_count / d.total_teams) * 100) : 0;
+
+        return `
+          <div class="div-card ${k}">
+            <div class="div-card-head">
+              <div>
+                <span class="div-badge ${k}">${d.icon} ${d.cn_name}</span>
+                <div class="div-en-name">${d.name}</div>
+                <div class="div-region">${d.region_desc}</div>
+              </div>
+              <button class="pill-btn" style="border:1px solid rgba(255,255,255,0.14);" onclick="focusDivision('${k}')">只看本区 →</button>
+            </div>
+
+            <div class="div-stats-grid">
+              <div class="mini-stat">
+                <div class="lbl">赛区最高分</div>
+                <div class="val ${k === 'crane' ? 'text-crane' : 'text-bay'}">${fmtScore(d.max_score)}</div>
+                <div class="hint">400+ 共 ${d.count_400} 队</div>
+              </div>
+              <div class="mini-stat">
+                <div class="lbl">Top 10 均分</div>
+                <div class="val">${d.top10_avg}</div>
+                <div class="hint">Top 5 均分 ${d.top5_avg}</div>
+              </div>
+              <div class="mini-stat">
+                <div class="lbl">模拟晋级池均分</div>
+                <div class="val text-emerald">${d.adv_pool_avg}</div>
+                <div class="hint">中位数 ${d.adv_pool_median}</div>
+              </div>
+              <div class="mini-stat">
+                <div class="lbl">各场平均晋级线</div>
+                <div class="val text-amber">${d.avg_qt_cutoff}</div>
+                <div class="hint">${d.qt_count} 场共 ${d.total_slots} 席</div>
+              </div>
+              <div class="mini-stat">
+                <div class="lbl">350+ / 300+ 队数</div>
+                <div class="val">${d.count_350} / ${d.count_300}</div>
+                <div class="hint">总参赛 ${d.total_teams} 队</div>
+              </div>
+              <div class="mini-stat">
+                <div class="lbl">老牌 vs 新军</div>
+                <div class="val">${d.veteran_count} / ${d.rookie_count}</div>
+                <div class="hint">老队占比 ${vetPct}%</div>
+              </div>
+            </div>
+
+            <div class="hist-box">
+              <div class="hist-title">
+                <span>${histTitle}</span>
+                <span class="mono">均分 ${d.overall_avg} · 中位 ${d.overall_median}</span>
+              </div>
+              ${hist.map(b => `
+                <div class="hist-row">
+                  <div class="hist-label">${b.label}</div>
+                  <div class="hist-track">
+                    <div class="hist-fill ${k}" style="width:${Math.round((b.count / maxHist) * 100)}%;"></div>
+                  </div>
+                  <div class="hist-count">${b.count}</div>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="seeds-list">
+              <div class="hist-title" style="margin-bottom:6px;">
+                <span>🔥 赛区 Top 5 种子队（点击定位）</span>
+                <span>最高分 / 三轮均分</span>
+              </div>
+              ${d.top_teams.slice(0, 5).map((t, idx) => `
+                <div class="seed-item" onclick="locateTeam(${t.team_number})">
+                  <div class="seed-left">
+                    <span class="seed-rank">${idx + 1}</span>
+                    <span class="mono" style="color:var(--text-muted);">#${t.team_number}</span>
+                    <strong style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${t.team_name}</strong>
+                    <span style="font-size:0.74rem; color:var(--text-dim);">${t.event_short.split(',')[0]}</span>
+                  </div>
+                  <div class="seed-score">
+                    <span class="${k === 'crane' ? 'text-crane' : 'text-bay'}">${fmtScore(t.highest_score)}</span>
+                    <span style="color:var(--text-dim); font-weight:400; font-size:0.76rem;"> / ${fmtScore(t.avg_round_score)}</span>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderQTFeeder() {
+      const grid = document.getElementById('qt-feeder-grid');
+      const keys = ['crane', 'checkerspot'];
+
+      grid.innerHTML = keys.map(k => {
+        const d = DATA.divisions[k];
+        return `
+          <div class="div-card ${k}" style="padding:18px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <span class="div-badge ${k}">${d.icon} ${d.cn_name} · ${d.qt_count} 场 QT</span>
+              <span class="mono" style="font-size:0.8rem; color:var(--text-muted);">${d.total_teams} 队 → ${d.total_slots} 晋级席位</span>
+            </div>
+            <table class="qt-table">
+              <thead>
+                <tr>
+                  <th>日期 / 赛场</th>
+                  <th>队数</th>
+                  <th>席位</th>
+                  <th>最高分</th>
+                  <th>模拟线</th>
+                  <th>场均</th>
+                  <th>场内第 1</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${d.qts.map(q => {
+                  const top1 = q.top3 && q.top3[0] ? `#${q.top3[0].team_number} ${q.top3[0].team_name}` : '-';
+                  const sel = state.qtFilter === q.event_id ? 'selected-qt' : '';
+                  return `
+                    <tr class="${sel}" onclick="selectQT(${q.event_id})">
+                      <td>
+                        <div style="font-weight:600; color:var(--text-main);">${q.short_name}</div>
+                        <div class="mono" style="font-size:0.72rem; color:var(--text-dim);">${q.start_date} · W${q.weekend}</div>
+                      </td>
+                      <td class="mono">${q.team_count}</td>
+                      <td class="mono" style="color:var(--emerald-neon); font-weight:700;">${q.advancing_slots}</td>
+                      <td class="mono" style="font-weight:700;">${fmtScore(q.max_score)}</td>
+                      <td class="mono" style="color:var(--amber-neon);">${fmtScore(q.projected_cutoff_score)}</td>
+                      <td class="mono" style="color:var(--text-muted);">${q.avg_score}</td>
+                      <td style="font-size:0.76rem; color:var(--text-muted); max-width:140px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;" title="${top1}">${top1}</td>
+                    </tr>
+                  `;
+                }).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function populateQTSelect() {
+      const sel = document.getElementById('qt-select');
+      DATA.qts.forEach(q => {
+        const opt = document.createElement('option');
+        opt.value = q.event_id;
+        opt.textContent = `${q.division === 'crane' ? '🦩' : '🦋'} ${q.start_date.slice(5)} ${q.short_name} (${q.team_count}队/${q.advancing_slots}席)`;
+        sel.appendChild(opt);
+      });
+    }
+
+    function getFilteredTeams() {
+      const q = document.getElementById('search-input').value.trim().toLowerCase();
+      const exp = document.getElementById('exp-select').value;
+
+      let list = DATA.teams.filter(t => {
+        if (state.divFilter !== 'all' && t.division !== state.divFilter) return false;
+        if (state.qtFilter && t.event_id !== state.qtFilter) return false;
+
+        if (state.poolFilter === 'projected') {
+          if (t.adv_status !== 'official' && t.adv_status !== 'projected') return false;
+        } else if (state.poolFilter === 'bubble') {
+          if (!['official', 'waitlist', 'projected', 'bubble'].includes(t.adv_status)) return false;
+        } else if (state.poolFilter === 'top350') {
+          if ((t.highest_score || 0) < 350) return false;
+        } else if (state.poolFilter === 'starred') {
+          if (!state.starred.has(t.team_number)) return false;
+        }
+
+        if (exp === 'veteran' && !t.is_veteran) return false;
+        if (exp === 'rookie' && t.is_veteran) return false;
+
+        if (q) {
+          const hay = `${t.team_number} ${t.team_name} ${t.org_name} ${t.city} ${t.event_short} ${(t.past_names || []).join(' ')}`.toLowerCase();
+          const compact = hay.replace(/\s+/g, '');
+          if (!hay.includes(q) && !compact.includes(q.replace(/\s+/g, ''))) return false;
+        }
+        return true;
+      });
+
+      const dir = state.sortDir === 'asc' ? 1 : -1;
+      list.sort((a, b) => {
+        const k = state.sortKey;
+        const va = a[k] === null || a[k] === undefined ? (dir === 1 ? 999999 : -999999) : a[k];
+        const vb = b[k] === null || b[k] === undefined ? (dir === 1 ? 999999 : -999999) : b[k];
+        if (va !== vb) return (va - vb) * dir;
+        return (b.highest_score || 0) - (a.highest_score || 0);
+      });
+
+      return list;
+    }
+
+    function renderTable() {
+      const list = getFilteredTeams();
+      const tbody = document.getElementById('roster-tbody');
+      const craneCnt = list.filter(t => t.division === 'crane').length;
+      const bayCnt = list.filter(t => t.division === 'checkerspot').length;
+
+      document.getElementById('table-count-sub').textContent =
+        `当前筛选显示 ${list.length} 支队伍（🦩 沙丘鹤 ${craneCnt} 队 · 🦋 湾斑蝶 ${bayCnt} 队）`;
+
+      if (!list.length) {
+        tbody.innerHTML = `<tr><td colspan="11" style="text-align:center; padding:36px; color:var(--text-muted);">没有符合当前筛选条件的队伍，试试切换「全量队伍」或清空搜索条件。</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = list.map(t => {
+        const isStar = state.starred.has(t.team_number);
+        const isOpen = state.expandedTeam === t.team_number;
+        const divTag = t.division === 'crane'
+          ? `<span class="tag tag-crane">🦩 沙丘鹤</span>`
+          : `<span class="tag tag-bay">🦋 湾斑蝶</span>`;
+
+        const expTag = t.is_veteran
+          ? `<span class="tag tag-vet">${t.prior_seasons} 届老队</span>`
+          : `<span class="tag tag-rookie">新军首秀</span>`;
+
+        const spreadColor = t.spread === null ? 'var(--text-dim)' : (t.spread <= 45 ? 'var(--emerald-neon)' : (t.spread <= 85 ? 'var(--amber-neon)' : 'var(--rose-neon)'));
+
+        let html = `
+          <tr class="team-row ${isStar ? 'starred-row' : ''}" onclick="toggleExpand(${t.team_number})">
+            <td onclick="event.stopPropagation(); toggleStar(${t.team_number});">
+              <button class="star-btn ${isStar ? 'active' : ''}" title="加入/取消重点关注">${isStar ? '★' : '☆'}</button>
+            </td>
+            <td class="mono" style="font-weight:700;">#${t.division_rank || '-'} <span style="color:var(--text-dim); font-weight:400;">/${t.division_total}</span></td>
+            <td class="mono" style="color:var(--text-muted);">#${t.norcal_rank || '-'}</td>
+            <td>
+              <div style="font-weight:600; color:var(--text-main);"><span class="mono" style="color:var(--cyan-neon); margin-right:6px;">#${t.team_number}</span>${t.team_name}</div>
+              <div style="font-size:0.75rem; color:var(--text-dim);">${t.org_name || '-'} · ${t.city || '-'}</div>
+            </td>
+            <td>${divTag}</td>
+            <td>${advBadge(t)}</td>
+            <td><span class="score-pill ${scoreClass(t.highest_score)}">${fmtScore(t.highest_score)}</span></td>
+            <td class="mono">${fmtScore(t.avg_round_score)}</td>
+            <td class="mono" style="color:${spreadColor};">${t.spread !== null ? '±' + fmtScore(t.spread) : '-'}</td>
+            <td>
+              <div class="mono" style="font-weight:600;">第 ${t.qt_rank || '-'} / ${t.qt_team_count} <span style="color:var(--text-dim); font-weight:400;">(${t.qt_slots}席)</span></div>
+              <div style="font-size:0.74rem; color:var(--text-muted);">${t.event_short}</div>
+            </td>
+            <td>
+              ${expTag}
+              ${t.prior_awards_count ? `<div style="font-size:0.72rem; color:#fde047; margin-top:2px;">🏆 往届 ${t.prior_awards_count} 奖</div>` : ''}
+            </td>
+          </tr>
+        `;
+
+        if (isOpen) {
+          const rVals = [t.round_1, t.round_2, t.round_3];
+          const maxR = Math.max(...rVals.filter(x => x !== null && x !== undefined));
+          const champsHtml = (t.prior_championships && t.prior_championships.length)
+            ? t.prior_championships.map(c => `<div style="font-size:0.78rem; margin-bottom:4px;">🏅 <strong>${c.season.split(' ')[0]}</strong> ${c.event_name.replace(' - 2025/2026 Season','')} (${c.score !== null ? fmtScore(c.score) + '分, 第' + c.ranking : '参赛'})</div>`).join('')
+            : `<div style="font-size:0.78rem; color:var(--text-dim);">暂无往届决赛记录</div>`;
+
+          const top3Html = (t.qt_top3 || []).map(x =>
+            `<div style="font-size:0.78rem; display:flex; justify-content:space-between; margin-bottom:3px; ${x.team_number === t.team_number ? 'color:var(--cyan-neon); font-weight:700;' : 'color:var(--text-muted);'}">
+              <span>第${x.rank}名 #${x.team_number} ${x.team_name}</span>
+              <span class="mono">${fmtScore(x.score)}</span>
+            </div>`
+          ).join('');
+
+          html += `
+            <tr class="detail-row">
+              <td colspan="11">
+                <div class="detail-grid">
+                  <div class="detail-card">
+                    <h4>📊 2026 BIOGLOW 三轮明细</h4>
+                    <div class="rounds-strip">
+                      ${['R1', 'R2', 'R3'].map((lbl, i) => `
+                        <div class="round-chip ${rVals[i] === maxR && maxR > 0 ? 'best' : ''}">
+                          <div class="rlbl">${lbl}</div>
+                          <div class="rval">${fmtScore(rVals[i])}</div>
+                        </div>
+                      `).join('')}
+                    </div>
+                    <div style="font-size:0.78rem; color:var(--text-muted);">
+                      三轮均分 <strong class="mono">${fmtScore(t.avg_round_score)}</strong> · 最低轮 <strong class="mono">${fmtScore(t.min_round_score)}</strong> · 极差 <strong class="mono">${fmtScore(t.spread)}</strong> · 全北加前 <strong class="mono">${(100 - (t.norcal_percentile || 0) + 0.5).toFixed(1)}%</strong>
+                    </div>
+                  </div>
+
+                  <div class="detail-card">
+                    <h4>🏟️ 同场 QT 环境 (${t.event_date})</h4>
+                    <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">
+                      ${t.event_short} · 场均 ${t.qt_avg_score} · 模拟晋级线 ${fmtScore(t.qt_cutoff_score)}
+                    </div>
+                    ${top3Html}
+                  </div>
+
+                  <div class="detail-card">
+                    <h4>📜 历史底蕴与决赛履历</h4>
+                    <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">
+                      ${t.is_veteran ? `往届 ${t.prior_seasons} 赛季 / ${t.prior_events} 场 · 历史最高 ${fmtScore(t.prior_max_score)} · 最佳排名 #${t.prior_best_rank || '-'}` : '2026 新注册队号（MyLumi 无往届记录）'}
+                      ${t.past_names && t.past_names.length ? `<br>曾用名：${t.past_names.join(', ')}` : ''}
+                    </div>
+                    ${champsHtml}
+                  </div>
+                </div>
+              </td>
+            </tr>
+          `;
+        }
+
+        return html;
+      }).join('');
+    }
+
+    function setHistMode(mode) {
+      state.histMode = mode;
+      document.getElementById('hist-mode-all').classList.toggle('active', mode === 'all');
+      document.getElementById('hist-mode-adv').classList.toggle('active', mode === 'adv');
+      renderDivisions();
+    }
+
+    function setDivFilter(div) {
+      state.divFilter = div;
+      document.querySelectorAll('#div-filter-pills .pill-btn').forEach(btn => {
+        const active = btn.dataset.div === div;
+        btn.classList.toggle('active', active);
+        btn.classList.toggle('crane', active && div === 'crane');
+        btn.classList.toggle('checkerspot', active && div === 'checkerspot');
+      });
+      renderTable();
+    }
+
+    function setPoolFilter(pool) {
+      state.poolFilter = pool;
+      document.querySelectorAll('#pool-filter-pills .pill-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.pool === pool);
+      });
+      renderTable();
+    }
+
+    function focusDivision(div) {
+      setDivFilter(div);
+      document.getElementById('div-filter-pills').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function selectQT(eid) {
+      state.qtFilter = (state.qtFilter === eid) ? null : eid;
+      document.getElementById('qt-select').value = state.qtFilter || '';
+      document.getElementById('btn-clear-qt').style.display = state.qtFilter ? 'inline-block' : 'none';
+      if (state.qtFilter) {
+        setPoolFilter('all');
+      }
+      renderQTFeeder();
+      renderTable();
+    }
+
+    function locateTeam(tn) {
+      setDivFilter('all');
+      setPoolFilter('all');
+      state.qtFilter = null;
+      document.getElementById('qt-select').value = '';
+      document.getElementById('search-input').value = String(tn);
+      state.expandedTeam = tn;
+      renderQTFeeder();
+      renderTable();
+      document.getElementById('roster-tbody').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function setSort(key) {
+      if (state.sortKey === key) {
+        state.sortDir = state.sortDir === 'desc' ? 'asc' : 'desc';
+      } else {
+        state.sortKey = key;
+        state.sortDir = ['division_rank', 'norcal_rank', 'qt_rank', 'spread'].includes(key) ? 'asc' : 'desc';
+      }
+      renderTable();
+    }
+
+    function toggleExpand(tn) {
+      state.expandedTeam = (state.expandedTeam === tn) ? null : tn;
+      renderTable();
+    }
+
+    function toggleStar(tn) {
+      if (state.starred.has(tn)) state.starred.delete(tn);
+      else state.starred.add(tn);
+      saveStars();
+      renderTable();
+    }
+
+    function clearStars() {
+      state.starred.clear();
+      saveStars();
+      if (state.poolFilter === 'starred') setPoolFilter('projected');
+      else renderTable();
+    }
+
+    function toggleBatchBox() {
+      document.getElementById('batch-box').classList.toggle('open');
+    }
+
+    function applyBatchMatch() {
+      const raw = document.getElementById('batch-input').value;
+      const tokens = raw.split(/[\n,，;；]+/).map(s => s.trim()).filter(Boolean);
+      if (!tokens.length) return;
+
+      let matched = 0;
+      const unmatched = [];
+      tokens.forEach(tok => {
+        const clean = tok.toLowerCase().replace(/\s+/g, '');
+        const found = DATA.teams.filter(t => {
+          if (/^\d+$/.test(clean)) return String(t.team_number) === clean;
+          const nameClean = t.team_name.toLowerCase().replace(/\s+/g, '');
+          return nameClean.includes(clean) || clean.includes(nameClean);
+        });
+        if (found.length) {
+          found.forEach(f => state.starred.add(f.team_number));
+          matched += found.length;
+        } else {
+          unmatched.push(tok);
+        }
+      });
+
+      saveStars();
+      document.getElementById('batch-msg').textContent =
+        `已匹配 ${matched} 条记录（共 ${state.starred.size} 支标星队）` + (unmatched.length ? ` · 未匹配：${unmatched.join(', ')}` : '');
+      setDivFilter('all');
+      setPoolFilter('starred');
+    }
+
+    // Init
+    (function init() {
+      if (!DATA) {
+        document.body.innerHTML = '<div style="padding:40px;color:#fff;">数据加载失败：请先运行 python3 analyze_championship.py 生成 web/championship_data.js</div>';
+        return;
+      }
+      saveStars();
+      populateQTSelect();
+      renderHero();
+      renderDivisions();
+      renderQTFeeder();
+      renderTable();
+      document.getElementById('footer-note').textContent =
+        `NorCal FLL 2026 BIOGLOW Championship Analytics · 数据源：MyLumi SQLite + NorCal 官方晋级映射规则 · 生成时间：${DATA.generated_at}`;
+    })();
+  </script>
+</body>
+</html>

@@ -10,7 +10,7 @@
         "city": "San Francisco",
         "org_name": "St. Gabriel School"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -22,7 +22,7 @@
         "city": "San Francisco",
         "org_name": "St. Gabriel School"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -34,7 +34,7 @@
         "city": "San Francisco",
         "org_name": "James Denman Middle School"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -46,7 +46,7 @@
         "city": "San Jose",
         "org_name": "Family/Community"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -54,7 +54,7 @@
       "team": {
         "id": 2763,
         "number": 66137,
-        "name": "Robo Pets - SBR",
+        "name": "BioBots - SBR",
         "city": "Sunnyvale",
         "org_name": "Family/Community"
       },
@@ -82,7 +82,7 @@
         "city": "San Jose",
         "org_name": "Family/Community"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -94,7 +94,7 @@
         "city": "San Jose",
         "org_name": "Family/Community"
       },
-      "advancing_to_next_level": false,
+      "advancing_to_next_level": true,
       "advancing_wait_list": false
     },
     {
@@ -198,7 +198,7 @@
       "team": {
         "id": 2646,
         "number": 76308,
-        "name": "Eco Explorers",
+        "name": "The Banana Bunch!",
         "city": "San Jose",
         "org_name": "Family/Community"
       },

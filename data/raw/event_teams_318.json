@@ -1,7 +1,7 @@
 {
   "event_id": 318,
   "event_name": "2026 NorCal FLL-E Festival - San Jose Midday - 12/6",
-  "count": 7,
+  "count": 9,
   "teams": [
     {
       "id": 2524,
@@ -20,7 +20,7 @@
       "team": {
         "id": 2600,
         "number": 34198,
-        "name": "Shadow Hunters",
+        "name": "Fire Ninjas",
         "city": "Castro Valley",
         "org_name": "Proctor Elementary, Family/Community"
       },
@@ -47,6 +47,18 @@
         "name": "Outside the Yellow Box",
         "city": "Fremont",
         "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2544,
+      "team": {
+        "id": 3111,
+        "number": 36553,
+        "name": "Build Squad",
+        "city": "Fremont",
+        "org_name": "John G. Mattos Elementary"
       },
       "advancing_to_next_level": false,
       "advancing_wait_list": false
@@ -81,6 +93,18 @@
         "id": 2872,
         "number": 36815,
         "name": "BrainyBots",
+        "city": "Fremont",
+        "org_name": "Family/Community"
+      },
+      "advancing_to_next_level": false,
+      "advancing_wait_list": false
+    },
+    {
+      "id": 2543,
+      "team": {
+        "id": 2873,
+        "number": 36816,
+        "name": "Infinity Glow Spikers",
         "city": "Fremont",
         "org_name": "Family/Community"
       },

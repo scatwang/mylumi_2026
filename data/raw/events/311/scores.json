@@ -2,247 +2,247 @@
   "status": "ok",
   "scores": [
     {
-      "ranking": "",
-      "number": 5254,
-      "name": "EPAGlow",
-      "judging_lane_name": "GREEN POD 3",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 52363,
-      "name": "TerraBytes",
-      "judging_lane_name": "YELLOW POD 1",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 65018,
-      "name": "Brickbots",
-      "judging_lane_name": "GREEN POD 3",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 66820,
-      "name": "W Robotics",
-      "judging_lane_name": "RED POD 2",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 72123,
-      "name": "Tech Titans",
-      "judging_lane_name": "RED POD 2",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
-      "number": 72968,
-      "name": "robojets",
-      "judging_lane_name": "RED POD 2",
-      "highest": 0,
-      "highest_display": 0,
-      "rounds": [
-        "",
-        "",
-        ""
-      ],
-      "has_scores": false,
-      "rounds_sorted": [
-        0,
-        0,
-        0
-      ],
-      "ordinal": ""
-    },
-    {
-      "ranking": "",
+      "ranking": 1,
       "number": 74190,
       "name": "Vulcan",
       "judging_lane_name": "YELLOW POD 1",
-      "highest": 0,
-      "highest_display": 0,
+      "highest": 380,
+      "highest_display": 380,
       "rounds": [
-        "",
-        "",
-        ""
+        325,
+        380,
+        260
       ],
-      "has_scores": false,
+      "has_scores": true,
       "rounds_sorted": [
-        0,
-        0,
-        0
+        380,
+        325,
+        260
       ],
-      "ordinal": ""
+      "ordinal": "1st"
     },
     {
-      "ranking": "",
-      "number": 75400,
-      "name": "Mission Possible",
-      "judging_lane_name": "GREEN POD 3",
-      "highest": 0,
-      "highest_display": 0,
+      "ranking": 2,
+      "number": 52363,
+      "name": "TerraBytes",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 350,
+      "highest_display": 350,
       "rounds": [
-        "",
-        "",
-        ""
+        290,
+        350,
+        290
       ],
-      "has_scores": false,
+      "has_scores": true,
       "rounds_sorted": [
-        0,
-        0,
-        0
+        350,
+        290,
+        290
       ],
-      "ordinal": ""
+      "ordinal": "2nd"
     },
     {
-      "ranking": "",
+      "ranking": 3,
+      "number": 72123,
+      "name": "Tech Titans",
+      "judging_lane_name": "RED POD 2",
+      "highest": 340,
+      "highest_display": 340,
+      "rounds": [
+        265,
+        320,
+        340
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        340,
+        320,
+        265
+      ],
+      "ordinal": "3rd"
+    },
+    {
+      "ranking": 4,
       "number": 75555,
       "name": "The Block Busters",
       "judging_lane_name": "YELLOW POD 1",
-      "highest": 0,
-      "highest_display": 0,
+      "highest": 340,
+      "highest_display": 340,
       "rounds": [
-        "",
-        "",
-        ""
+        340,
+        280,
+        175
       ],
-      "has_scores": false,
+      "has_scores": true,
       "rounds_sorted": [
-        0,
-        0,
-        0
+        340,
+        280,
+        175
       ],
-      "ordinal": ""
+      "ordinal": "4th"
     },
     {
-      "ranking": "",
-      "number": 75703,
-      "name": "BioBots",
-      "judging_lane_name": "YELLOW POD 1",
-      "highest": 0,
-      "highest_display": 0,
+      "ranking": 5,
+      "number": 66820,
+      "name": "W Robotics",
+      "judging_lane_name": "RED POD 2",
+      "highest": 335,
+      "highest_display": 335,
       "rounds": [
-        "",
-        "",
-        ""
+        315,
+        255,
+        335
       ],
-      "has_scores": false,
+      "has_scores": true,
       "rounds_sorted": [
-        0,
-        0,
-        0
+        335,
+        315,
+        255
       ],
-      "ordinal": ""
+      "ordinal": "5th"
     },
     {
-      "ranking": "",
-      "number": 75834,
-      "name": "HexForge",
+      "ranking": 6,
+      "number": 65018,
+      "name": "Brickbots",
       "judging_lane_name": "GREEN POD 3",
-      "highest": 0,
-      "highest_display": 0,
+      "highest": 330,
+      "highest_display": 330,
       "rounds": [
-        "",
-        "",
-        ""
+        210,
+        330,
+        330
       ],
-      "has_scores": false,
+      "has_scores": true,
       "rounds_sorted": [
-        0,
-        0,
-        0
+        330,
+        330,
+        210
       ],
-      "ordinal": ""
+      "ordinal": "6th"
     },
     {
-      "ranking": "",
+      "ranking": 7,
       "number": 76476,
       "name": "Lego Minions",
       "judging_lane_name": "RED POD 2",
-      "highest": 0,
-      "highest_display": 0,
+      "highest": 290,
+      "highest_display": 290,
       "rounds": [
-        "",
-        "",
-        ""
+        260,
+        290,
+        200
       ],
-      "has_scores": false,
+      "has_scores": true,
       "rounds_sorted": [
-        0,
-        0,
-        0
+        290,
+        260,
+        200
       ],
-      "ordinal": ""
+      "ordinal": "7th"
+    },
+    {
+      "ranking": 8,
+      "number": 72968,
+      "name": "robojets",
+      "judging_lane_name": "RED POD 2",
+      "highest": 280,
+      "highest_display": 280,
+      "rounds": [
+        260,
+        280,
+        225
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        280,
+        260,
+        225
+      ],
+      "ordinal": "8th"
+    },
+    {
+      "ranking": 9,
+      "number": 75834,
+      "name": "HexForge",
+      "judging_lane_name": "GREEN POD 3",
+      "highest": 270,
+      "highest_display": 270,
+      "rounds": [
+        90,
+        270,
+        240
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        270,
+        240,
+        90
+      ],
+      "ordinal": "9th"
+    },
+    {
+      "ranking": 10,
+      "number": 75703,
+      "name": "BioBots",
+      "judging_lane_name": "YELLOW POD 1",
+      "highest": 215,
+      "highest_display": 215,
+      "rounds": [
+        215,
+        185,
+        165
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        215,
+        185,
+        165
+      ],
+      "ordinal": "10th"
+    },
+    {
+      "ranking": 11,
+      "number": 75400,
+      "name": "Mission Possible",
+      "judging_lane_name": "GREEN POD 3",
+      "highest": 190,
+      "highest_display": 190,
+      "rounds": [
+        190,
+        175,
+        185
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        190,
+        185,
+        175
+      ],
+      "ordinal": "11th"
+    },
+    {
+      "ranking": 12,
+      "number": 5254,
+      "name": "EPAGlow",
+      "judging_lane_name": "GREEN POD 3",
+      "highest": 125,
+      "highest_display": 125,
+      "rounds": [
+        125,
+        110,
+        120
+      ],
+      "has_scores": true,
+      "rounds_sorted": [
+        125,
+        120,
+        110
+      ],
+      "ordinal": "12th"
     }
   ],
   "number_of_rounds": 3,
-  "show_results": false,
+  "show_results": true,
   "show_gp": false
 }
